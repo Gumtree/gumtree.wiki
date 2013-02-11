@@ -1,10 +1,24 @@
-### Part I
+## What is Gumtree ?
+Gumtree is a software suite for managing large scale scientific instruments. Its primary roles are:
 
-### Part II
+* Controls and monitors an instrument system
+* Plans and executes experiments on an instrument
+* Retrieves and displays experiment data from the system
+* Reduces and analyses live or archived experiment data
 
-### Part III
+Gumtree runs in two forms.  Firstly, Gumtree Workbench is a desktop application that provides graphical user interface for users to interact with a particular instrument.  The workbench can be run on multiple operating system, including Windows, Linux and OS X. Secondly, Gumtree Server is a headless application that provides access to an instrument via browsers and mobile devices.
 
-### Part IV
+Each Gumtree application is built on an application framework, called the Gumtree Framework.  The goal of this framework is to provide developers with solid building blocks for creating high quality scientific applications. Gumtree is an open source project, and can be distributed freely under the [Eclipse Public License (EPL v1.0)] (http://www.eclipse.org/legal/epl-v10.html.)
 
-### Part V
+## About This Guide
+
+### Part I - Overview
+
+### Part II - Programming Fundamentals
+
+### Part III - Gumtree Framework
+
+### Part IV - Bragg Extensions
+
+### Part V - Advanced Topics
 
