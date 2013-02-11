@@ -1,4 +1,4 @@
-### What is Gumtree ?
+## What is Gumtree ?
 Gumtree is a software suite for managing large scale scientific instruments. Its primary roles are:
 
 * Controls and monitors an instrument system
@@ -6,19 +6,20 @@ Gumtree is a software suite for managing large scale scientific instruments. Its
 * Retrieves and displays experiment data from the system
 * Reduces and analyses live or archived experiment data
 
-Gumtree runs in two forms.  Firstly, Gumtree Workbench is a desktop application that provides graphical user interface for users to interact with a particular instrument.  The workbench can be run on multiple operating system, including Windows, Linux and OS X. Secondly, Gumtree Server is a headless application that provides access to an instrument via browsers and mobile devices.
+Gumtree runs in two forms. Firstly, Gumtree Workbench is a desktop application that provides graphical user interface for users to interact with a particular instrument. The workbench can be run on multiple operating system, including Windows, Linux and OS X. Secondly, Gumtree Server is a headless application that provides access to an instrument via browsers and mobile devices.
 
-Each Gumtree application is built on an application framework, called the Gumtree Framework.  The goal of this framework is to provide developers with solid building blocks for creating high quality scientific applications. Gumtree is an open source project, and can be distributed freely under the [Eclipse Public License (EPL v1.0)] (http://www.eclipse.org/legal/epl-v10.html.)
+Each Gumtree application is built on an application framework, called the Gumtree Framework. The goal of this framework is to provide developers with solid building blocks for creating high quality scientific applications. Gumtree is an open source project, and can be distributed freely under the [Eclipse Public License (EPL v1.0)] (http://www.eclipse.org/legal/epl-v10.html.)
 
-### About This Guide
+## About This Guide
+Gumtree Developer Guide is a definitive reference for people who develop Gumtree based applications. This book is split into the following parts:
 
-**Part I - Overview**
+### Part I - Overview
 
-**Part II - Programming Fundamentals**
+### Part II - Programming Fundamentals
 
-**Part III - Gumtree Framework**
+### Part III - Gumtree Framework
 
-**Part IV - Bragg Extensions**
+### Part IV - Bragg Extensions
 
-**Part V - Advanced Topics**
+### Part V - Advanced Topics
 
