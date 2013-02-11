@@ -1,4 +1,4 @@
-## What is Gumtree ?
+### What is Gumtree ?
 Gumtree is a software suite for managing large scale scientific instruments. Its primary roles are:
 
 * Controls and monitors an instrument system
@@ -10,15 +10,15 @@ Gumtree runs in two forms.  Firstly, Gumtree Workbench is a desktop application 
 
 Each Gumtree application is built on an application framework, called the Gumtree Framework.  The goal of this framework is to provide developers with solid building blocks for creating high quality scientific applications. Gumtree is an open source project, and can be distributed freely under the [Eclipse Public License (EPL v1.0)] (http://www.eclipse.org/legal/epl-v10.html.)
 
-## About This Guide
+### About This Guide
 
-### Part I - Overview
+**Part I - Overview**
 
-### Part II - Programming Fundamentals
+**Part II - Programming Fundamentals**
 
-### Part III - Gumtree Framework
+**Part III - Gumtree Framework**
 
-### Part IV - Bragg Extensions
+**Part IV - Bragg Extensions**
 
-### Part V - Advanced Topics
+**Part V - Advanced Topics**
 
