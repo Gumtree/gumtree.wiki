@@ -18,6 +18,7 @@ Gumtree Developer Guide is a definitive reference for people who develop Gumtree
 ### Part II - Programming Fundamentals
 
 ### Part III - Gumtree Framework
+* [[Core Services]]
 * [[Common Data Model]]
 * [[SICS Control System Support]]
 * [[ANSTO DAE Support]]
