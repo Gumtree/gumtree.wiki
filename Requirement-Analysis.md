@@ -14,3 +14,6 @@ instances of Gumtree.
 * **Access control** - The application may limit its feature based on the role of a user who has signed to the system.
 * **Connectivity with other online services** - Gumtree should leverage other services available from the instrument system, and provide add-on value by mashing up services.
 * **Support for rapid development** - Gumtree should be designed by using modern software engineering techniques, such that code is maintainable and reusable.
+
+## Domain Analysis
+Here we will try to define the domain language used in the Gumtree project.  The essential entity of this model is an experiment.  In a typical experiment, users plans a sequence of instructions to control devices managed by control systems.  An experiment may also require additional metadata from various sources for auditing purpose.  Once an experiment is executed, the control system will create raw data for further reduction. Experiment can be optimised by using this reduced data to make intelligent decision for the next step of the experiment.
