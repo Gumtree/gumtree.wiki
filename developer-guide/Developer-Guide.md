@@ -17,6 +17,7 @@ Gumtree Developer Guide is a definitive reference for people who develop Gumtree
 A glance of the Gumtree project, design and architecture 
 * [[Gumtree Project Overview]]
 * [[Requirement Analysis]]
+* [[Architectural Design]]
 
 ### Part II - Programming Fundamentals
 Basic concepts for developing applications with Gumtree
