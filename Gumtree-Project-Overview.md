@@ -6,11 +6,11 @@ The development of Gumtree follows the agile principle: _"release early, release
 Project Resources
 The following links are useful online resources for the Gumtree Project:
 
-* Home Page - http://gumtree.codehaus.org
-* Download Site - http://gumtree.codehaus.org/downloads
-* Git Repository - https://github.com/Gumtree/gumtree
-* Wiki and Documentation - https://github.com/Gumtree/gumtree/wiki
-* Issue Tracking System - http://jira.codehaus.org/browse/GUMTREE
-* Site Management - http://xircles.codehaus.org/projects/gumtree
-* Mailing List - gumtree@googlegroups.com
-* Mail Archive - https://groups.google.com/forum/?fromgroups#!forum/gumtree
+* **Home Page** - http://gumtree.codehaus.org
+* **Download Site** - http://gumtree.codehaus.org/downloads
+* **Git Repository** - https://github.com/Gumtree/gumtree
+* **Wiki and Documentation** - https://github.com/Gumtree/gumtree/wiki
+* **Issue Tracking System** - http://jira.codehaus.org/browse/GUMTREE
+* **Site Management** - http://xircles.codehaus.org/projects/gumtree
+* **Mailing List** - gumtree@googlegroups.com
+* **Mail Archive** - https://groups.google.com/forum/?fromgroups#!forum/gumtree
