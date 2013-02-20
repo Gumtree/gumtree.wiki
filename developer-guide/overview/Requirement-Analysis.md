@@ -18,5 +18,5 @@ instances of Gumtree.
 ## Domain Analysis
 Here we will try to define the domain language used in the Gumtree project.  The essential entity of this model is an experiment.  In a typical experiment, users plans a sequence of instructions to control devices managed by control systems.  An experiment may also require additional metadata from various sources for auditing purpose.  Once an experiment is executed, the control system will create raw data for further reduction. Experiment can be optimised by using this reduced data to make intelligent decision for the next step of the experiment.
 
-**Domain Model**:
+**Domain Model**
 [[images/Domain_Model.png]]
