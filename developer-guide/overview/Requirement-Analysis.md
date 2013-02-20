@@ -25,4 +25,4 @@ Here we will try to define the domain language used in the Gumtree project.  The
 Gumtree adopts the client-server model for distributed instrument control.  For a typical instrument system, there are a number of physical devices controlled by a central sequencer via some kind of control system software stack.  Along with the centralised server, there are also a number of facility servers like database and access control which provide additional non-control system related services.  There are also a number of front-end systems for accessing instrument system.  Gumtree fills in the gap between the users and the instrument system.
 
 **System Architecture**
-[[images/System Architecture]]
+[[images/System_Architecture]]
