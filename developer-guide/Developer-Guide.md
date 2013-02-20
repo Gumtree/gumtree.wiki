@@ -14,10 +14,16 @@ Each Gumtree application is built on an application framework, called the Gumtre
 Gumtree Developer Guide is a definitive reference for people who develop Gumtree based applications. This book is split into the following parts:
 
 ### Part I - Overview
+A glance of the Gumtree project, design and architecture 
+* [[Gumtree Project Overview]]
 
 ### Part II - Programming Fundamentals
+Basic concepts for developing applications with Gumtree
 
 ### Part III - Gumtree Framework
+In depth coverage of the Gumtree application framework
+* [[Gumtree Framework Overview]]
+* [[Gumtree Server]]
 * [[Core Services]]
 * [[Common Data Model]]
 * [[SICS Control System Support]]
@@ -25,6 +31,7 @@ Gumtree Developer Guide is a definitive reference for people who develop Gumtree
 * [[GumPy Python Library]]
 
 ### Part IV - Bragg Extensions
+Details on supported Bragg Institute instruments
 * [[NBI Common Library]]
 * [[Echidna Instrument Support]]
 * [[Wombat Instrument Support ]]
@@ -39,4 +46,4 @@ Gumtree Developer Guide is a definitive reference for people who develop Gumtree
 * [[Emu Instrument Support]]
 
 ### Part V - Advanced Topics
-
+Advanced topics on build system and software maintenance
