@@ -19,10 +19,12 @@ instances of Gumtree.
 Here we will try to define the domain language used in the Gumtree project.  The essential entity of this model is an experiment.  In a typical experiment, users plans a sequence of instructions to control devices managed by control systems.  An experiment may also require additional metadata from various sources for auditing purpose.  Once an experiment is executed, the control system will create raw data for further reduction. Experiment can be optimised by using this reduced data to make intelligent decision for the next step of the experiment.
 
 **Domain Model**
+
 [[images/Domain_Model.png]]
 
 ## System Analysis
 Gumtree adopts the client-server model for distributed instrument control.  For a typical instrument system, there are a number of physical devices controlled by a central sequencer via some kind of control system software stack.  Along with the centralised server, there are also a number of facility servers like database and access control which provide additional non-control system related services.  There are also a number of front-end systems for accessing instrument system.  Gumtree fills in the gap between the users and the instrument system.
 
 **System Architecture**
+
 [[images/System_Architecture.png]]
