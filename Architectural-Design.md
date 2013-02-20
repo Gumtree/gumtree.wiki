@@ -7,3 +7,5 @@ Gumtree adopts a Java dynamic module system, called [OSGi](http://en.wikipedia.o
 OSGi is a service oriented platform that provides an environment for plug-in to register and to use services from other plug-ins.  Service in OSGi is simple a plain Java object ([POJO](http://en.wikipedia.org/wiki/POJO) )with well defined interface (contract).
 
 The desktop version of Gumtree is built on the [Eclipse Rich Client Platform](http://wiki.eclipse.org/Rich_Client_Platform) (RCP).  Eclipse RCP is a set of graphica user interface plug-ins that runs on top of the OSGi system.  It provides a native look-and-feel workbench container, with lots of additional features like window docking, file editing and help system support.
+
+On the server side, Gumtree uses [Jetty](http://www.eclipse.org/jetty/) web server to serve HTTP requests.  It combines with [Restlet](http://www.restlet.org/) for [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) style web service support and [Vaadin](https://vaadin.com/home) for creating [Rich Internet Applications](http://en.wikipedia.org/wiki/Rich_Internet_application) (RIA).
