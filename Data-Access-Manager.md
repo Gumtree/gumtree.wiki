@@ -12,5 +12,5 @@ import org.gumtree.service.dataaccess.IDataAccessManager;
 // Get data access manager
 IDataAccessManager dam = ServiceUtils.getService(IDataAccessManager.class);
 // Load an online image into a SWT image object
-Image webImage = dam.(URI.create(http://somehost/image.png), Image.class);
+Image webImage = dam.(URI.create("http://somehost/image.png"), Image.class);
 ```
