@@ -8,4 +8,32 @@ OSGi is a service oriented platform that provides an environment for plug-in to 
 
 The desktop version of Gumtree is built on the [Eclipse Rich Client Platform](http://wiki.eclipse.org/Rich_Client_Platform) (RCP).  Eclipse RCP is a set of graphica user interface plug-ins that runs on top of the OSGi system.  It provides a native look-and-feel workbench container, with lots of additional features like window docking, file editing and help system support.
 
+<table border="0" cellborder="1" cellspacing="0">
+  <tr><td><b>Eclipse Rich Client Platform</b></td></tr>
+  <tr><td><b>Equinox OSGi Module System</b></td></tr>
+  <tr><td><b>Java Virtual Machine</b></td></tr>
+</table>
+
 On the server side, Gumtree uses [Jetty](http://www.eclipse.org/jetty/) web server to serve HTTP requests.  It combines with [Restlet](http://www.restlet.org/) for [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) style web service support and [Vaadin](https://vaadin.com/home) for creating [Rich Internet Applications](http://en.wikipedia.org/wiki/Rich_Internet_application) (RIA).
+
+<table border="0" cellborder="1" cellspacing="0">
+  <tr><td><b>Restlet Service</b></td><td><b>Vaadin RIA</b></td></tr>
+  <tr><td colspan="2"><b>Equinox OSGi Module System</b></td></tr>
+  <tr><td colspan="2"><b>Java Virtual Machine</b></td></tr>
+</table>
+
+## Application Structure
+
+### Layer Structure
+A Gumtree application is logically divided into three layers: _generic
+application layer_, _domain specific layer_ and _instrument specific layer_.
+The application and domain specific layer are part of the _Gumtree Framework_
+project, which can be used for general application development.  The instrument
+layer is used by building Gumtree applications for Bragg Institute's neutron
+beam instruments, and is included in the _Bragg Extensions_ project.
+
+* **Generic Application Layer** - The application layer provides all necessary building blocks for creating a generic application.  This can be used to build any kind of desktop or web applications.
+* **Domain Specific Layer** - The domain specific layer contains frameworks and tools for scientific purposes.  This can combine with the generic application layer to build professional scientific applications.
+* **Instrument Specific Layer** - The instrument specific layer customise the Gumtree scientific application for using it on a particular instrument.
+
+[[images/Application_Layers.png]]
