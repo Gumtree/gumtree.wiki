@@ -1,7 +1,7 @@
-The Gumtree framework provides a set of services to make life easier.
+Gumtree uses the service oriented programming style to provide a more decouple system design.  Many main system features offered by Gumtree are captured in term of services.
 
 * [[Service Manager]]
 * [[Data Access Manager]]
-* Notification Service
+* [[Notification Service]]
 * Persistence Service
 * Scripting Support
