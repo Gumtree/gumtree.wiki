@@ -21,7 +21,7 @@ IDataAccessManager dam = ServiceUtils.getService(IDataAccessManager.class);
 Image webImage = dam.(URI.create("http://somehost/image.png"), Image.class);
 ```
 
-## Listening to changes from the Data Access Manager
+## Listening To Changes
 
 ```java
 // Create listener
