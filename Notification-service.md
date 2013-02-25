@@ -21,4 +21,4 @@ Available notification:
 * **LogNotification**
 * **TwitterNotification**
 
-Multiple notifications can be combined as a single notification via **CompositeNotification**.
+Multiple notifications can be combined as a single notification via NotificationUtils.createCompositeNotification(INotification... notifications).
