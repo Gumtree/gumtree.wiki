@@ -31,5 +31,5 @@ IDataChangeListener listener = new DataChangeAdapter<String>("sics://hdb/user/na
   }
 };
 // Register to the manager
-dataAccessManager.addDataChangeListener(listener );
+dataAccessManager.addDataChangeListener(listener);
 ```
