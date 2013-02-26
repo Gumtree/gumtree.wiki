@@ -31,6 +31,7 @@ In depth coverage of the Gumtree application framework
 * [[SICS Control System Support]]
 * [[ANSTO DAE Support]]
 * [[GumPy Python Library]]
+* [[Gumtree Extensions]]
 
 ### Part IV - Bragg Extensions
 Details on supported Bragg Institute instruments
