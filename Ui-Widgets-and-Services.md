@@ -1,6 +1,5 @@
-
 * [[Gumtree SWT Widgets]]
-* [[Sidebar]]
+* [[Cruise Panel]]
 * [[Scripting UI]]
 * [[Tasklet]]
 * [[Communication Terminal]]
