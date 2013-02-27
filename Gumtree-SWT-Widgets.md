@@ -1,0 +1,1 @@
+Gumtree prvoides a number of reusable SWT widgets to build rich client applications.  Many of our SWT widgets extend from **ExtendedComposite**.
