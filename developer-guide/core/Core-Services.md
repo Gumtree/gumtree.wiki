@@ -5,4 +5,4 @@ Gumtree uses the service oriented programming style to provide a more decouple s
 * [[Notification Service]]
 * [[Configuration Management]]
 * Persistence Service
-* Scripting Support
+* [[Scripting Support]]
