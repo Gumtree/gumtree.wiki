@@ -15,3 +15,14 @@ ScriptEngine jythonEngine = manager.createEngine("jython");
 jythonEngine.eval("x = 1");
 int result = (Integer) jythonEngine.get("x");
 ```
+
+## Script Executor
+
+Some scripting engine only support execution in a single thread.  In order to make programming more simple, Gumtree provides the **IScriptExecutor** look after threading issues.
+
+```java
+IScriptExecutor executor = new ScriptExecutor("jython");
+executor.runScript("x = 1");
+```
+
+Scripts handled by the executor are queued in a list until previous execution is completed.
