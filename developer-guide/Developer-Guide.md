@@ -25,13 +25,15 @@ Basic concepts for developing applications with Gumtree
 ### Part III - Gumtree Framework
 In depth coverage of the Gumtree application framework
 * [[Gumtree Framework Overview]]
-* [[Gumtree Server]]
 * [[Core Services]]
+* [[UI Widgets and Services]]
 * [[Common Data Model]]
 * [[SICS Control System Support]]
 * [[ANSTO DAE Support]]
 * [[GumPy Python Library]]
 * [[Gumtree Extensions]]
+* [[Gumtree Server]]
+* [[Gumtree Workbench]]
 
 ### Part IV - Bragg Extensions
 Details on supported Bragg Institute instruments
