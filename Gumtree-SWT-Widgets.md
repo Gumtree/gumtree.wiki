@@ -1,1 +1,1 @@
-Gumtree prvoides a number of reusable SWT widgets to build rich client applications.  Many of our SWT widgets extend from **ExtendedComposite**.
+Gumtree prvoides a number of reusable SWT widgets to build rich client applications.  Many of our SWT widgets extend from **ExtendedComposite** (see plug-in [org.gumtree.widgets](https://github.com/Gumtree/gumtree/tree/master/framework/common/org.gumtree.widgets)).
