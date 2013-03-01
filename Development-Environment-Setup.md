@@ -9,5 +9,5 @@ In the chapter we will show you how to set up the development environment for Gu
 
 ## Install Eclipse IDE
 * Download the latest Eclipse IDE (4.2.1 or above) from http://www.eclipse.org/downloads/
-** It is recommended to download the "Eclipse Classic" package
+  * It is recommended to download the "Eclipse Classic" package
 * Extract the Eclipse IDE into your system
