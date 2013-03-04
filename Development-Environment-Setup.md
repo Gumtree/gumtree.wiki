@@ -1,5 +1,6 @@
 ## Summary
 In the chapter we will show you how to set up the development environment for Gumtree.  The steps for this setup are:
+
 1. Install the latest Java Development Kit
 2. Install and configure the latest Eclipse IDE
 3. Connect to the Gumtree repository
