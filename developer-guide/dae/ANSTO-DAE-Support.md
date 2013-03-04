@@ -14,4 +14,6 @@ URI fileHandle = retriever.getHDFFileHandle("localhost", 8081, HistogramType.TOT
 ```
 
 ## DAE Restlet
+
+Examples
 http://localhost/dae/rest/image?type=TOTAL_HISTOGRAM_X&scaling_type=LIN&screen_size_x=800&screen_size_y=400
