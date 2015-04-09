@@ -1,0 +1,166 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+# <span>[[GumTree-Developer-Guide_135856218.html|GumTree Developer Guide]]</span>
+# <span>[[GumTree-Core-Services_136675802.html|GumTree Core Services]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Event Bus </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Feb 07, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= Introduction =
+
+GumTree event bus is a powerful API for simplifying the use of listener pattern in your code. Listener pattern is sometimes considered to be difficult to maintain because programmers need to include many addXXListener() / removeXXXListener() in the API. Event bus is introduce to solve this coupling problem, together with providing a more centralised way of managing all events in the system. GumTree event bus is based on the well known publish-subscribe pattern.
+
+= How to use the Event Bus =
+
+Let's say we have a publisher which can produce an event upon state change. For each state change, it will pass an event called StateChangedEvent to all of its subscribers.
+
+<ul>
+<li>Step 1:<br /> StateChangedEvent implementation (must implement from org.gumtree.core.eventbus.IEvent):
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">public class StateChangedEvent extends Event {
+
+    private State newState;
+
+    public StateChangedEvent(Object publisher, State newState) {
+        super(publisher);
+    }
+
+    public State getNewState() {
+        return newState;
+    }
+
+}</pre>
+
+</div>
+
+</div></li></ul>
+
+<ul>
+<li>Step 3:<br /> Now, we implement a subscriber to catch this event:
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">class EventHandler implements IEventHandler&lt;StateChangedEvent&gt; {
+    public void handleEvent(StateChangedEvent event) {
+        System.out.println(&quot;New state: &quot; + event. getNewState());
+    }
+}</pre>
+
+</div>
+
+</div></li></ul>
+
+<ul>
+<li>Step 3:<br /> We subscribe this handler to the event bus:
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">GTPlatform.getPlatformEventBus().subscribe(eventHandler);</pre>
+
+</div>
+
+</div>
+You may also use the following API if you are only interest in a particular producer:
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">GTPlatform.getPlatformEventBus().subscribe(publisher, eventHandler);</pre>
+
+</div>
+
+</div></li></ul>
+
+<ul>
+<li>Step 4:<br /> Publish event in an asynchronised way
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">GTPlatform.getPlatformEventBus().postEvent(new StateChangedEvent(publisher, newState));</pre>
+
+</div>
+
+</div>
+To send event in a synchronised way, use sendEvent().</li></ul>
+
+= Event Filtering =
+
+Many event bus implementations provide filtering mechanism to avoid unrelated events passing to the subscribers. For example, OSGi uses the topic string matching as the event filter. In GumTree, you can do this by subclassing the event handler with org.gumtree.core.eventbus.IFilteredEventHandler. For example,
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">class EventHandler implements IFilteredEventHandler&lt;StateChangedEvent&gt; {
+    public void handleEvent(StateChangedEvent event) {
+        System.out.println(&quot;New state: &quot; + event. getNewState());
+    }
+
+    public boolean isDispatchable(StateChangedEvent event) {
+        // Only notify me if there is a new event
+        return event.equals(StateChangedEvent.NEW);
+    }
+}</pre>
+
+</div>
+
+</div>
+Of course, if the filtering is not in use, the event bus will remain as a broadcast publisher.
+
+= Limitation: =
+
+* Dose not support removal of subscriber on bundle removal from OSGi. This can be solved using the whiteboard pattern or event admin API from OSGi.
+* Each event bus has only one thread in its threading pool. If there is a long running task inside a handleEvent() method, all event dispatching will be delayed. For any mission critical event handling, consider creating your own private event bus rather than using the global one from the GumTree platform.
+
+= References: =
+
+* [http://en.wikipedia.org/wiki/Event-driven_programming Event-driven programming] from wikipedia
+* [http://www.dossier-andreas.net/software_architecture/eventbus.html Message Bus a.k.a. Event Bus]
+* [https://eventbus.dev.java.net/ Event Bus] is an example of Pub-sub Event broadcasting mechanism in Java
+* [http://wiki.eclipse.org/E4/Event_Processing E4/Event Processing] discusses the event bus proposal for Eclipse 4.0
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

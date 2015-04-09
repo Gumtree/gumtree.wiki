@@ -1,0 +1,1259 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Project-Documentations_227051820.html|Project Documentations]]</span>
+# <span>[[Gumtree-1.4.x-Documentations_135856168.html|Gumtree 1.4.x Documentations]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree 1.4.x Release Notes </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Feb 28, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= <span style="text-decoration: underline;">GumTree 1.4.4 (19th Mar 2010)</span> - final 1.4.x release =
+
+
+
+<div id="refresh-module-958009576">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro Echidna 1.4.4 Issues] (0 issues) ==
+
+<div id="jira-issues-958009576" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-958009576"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1056282838">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro Kowari 1.4.4 Issues] (1 issues) ==
+
+<div id="jira-issues-1056282838" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-360?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-360?src=confmacro GUMTREE-360]
+[https://jira.codehaus.org/browse/GUMTREE-360?src=confmacro Kowari userguide images are not scaled]
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1056282838"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro 1 issue] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1691794928">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro Pelican 1.4.4 Issues] (0 issues) ==
+
+<div id="jira-issues-1691794928" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1691794928"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1964051694">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro Platypus 1.4.4 Issues] (0 issues) ==
+
+<div id="jira-issues-1964051694" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1964051694"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-938799758">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro Quokka 1.4.4 Issues] (1 issues) ==
+
+<div id="jira-issues-938799758" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-440?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-440?src=confmacro GUMTREE-440]
+[https://jira.codehaus.org/browse/GUMTREE-440?src=confmacro New Quokka voltage controller support]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-938799758"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro 1 issue] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1661698334">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro Wombat 1.4.4 Issues] (0 issues) ==
+
+<div id="jira-issues-1661698334" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1661698334"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.4%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br /> com.atlassian.confluence.macro.MacroExecutionException: JIRA project does not exist or you do not have permission to view it.<br />
+
+-----
+
+= <span style="text-decoration: underline;">GumTree 1.4.3 (26th Feb 2010)</span> =
+
+
+
+<div id="refresh-module-1201447306">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro Echidna 1.4.3 Issues] (2 issues) ==
+
+<div id="jira-issues-1201447306" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-418?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-418?src=confmacro GUMTREE-418]
+[https://jira.codehaus.org/browse/GUMTREE-418?src=confmacro New Echidna Dashboard]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-388?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-388?src=confmacro GUMTREE-388]
+[https://jira.codehaus.org/browse/GUMTREE-388?src=confmacro Combine the reduction chain and find data algorithm for Echidna analysis.]
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1201447306"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro 2 issues] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1394896641">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro Kowari 1.4.3 Issues] (1 issues) ==
+
+<div id="jira-issues-1394896641" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-419?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-419?src=confmacro GUMTREE-419]
+[https://jira.codehaus.org/browse/GUMTREE-419?src=confmacro New Kowari Dashboard]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1394896641"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro 1 issue] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1158928297">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro Pelican 1.4.3 Issues] (0 issues) ==
+
+<div id="jira-issues-1158928297" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1158928297"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-2071495163">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro Platypus 1.4.3 Issues] (1 issues) ==
+
+<div id="jira-issues-2071495163" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-429?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-429?src=confmacro GUMTREE-429]
+[https://jira.codehaus.org/browse/GUMTREE-429?src=confmacro Platypus Dashboard]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-2071495163"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro 1 issue] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-390742962">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro Quokka 1.4.3 Issues] (6 issues) ==
+
+<div id="jira-issues-390742962" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-432?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-432?src=confmacro GUMTREE-432]
+[https://jira.codehaus.org/browse/GUMTREE-432?src=confmacro Quokka data source view listener was not disposed when the algorithm is closed]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-430?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-430?src=confmacro GUMTREE-430]
+[https://jira.codehaus.org/browse/GUMTREE-430?src=confmacro New Quokka Dashboard]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-422?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-422?src=confmacro GUMTREE-422]
+[https://jira.codehaus.org/browse/GUMTREE-422?src=confmacro Make all columns resizable for Quokka Workflow]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-421?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-421?src=confmacro GUMTREE-421]
+[https://jira.codehaus.org/browse/GUMTREE-421?src=confmacro Allow shutter to close during the Quokka transmission / scattering scan]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-420?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-420?src=confmacro GUMTREE-420]
+[https://jira.codehaus.org/browse/GUMTREE-420?src=confmacro Change the quokka.scan.expectedMonitorRate to a smaller number]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-406?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-406?src=confmacro GUMTREE-406]
+[https://jira.codehaus.org/browse/GUMTREE-406?src=confmacro Use actual beam monitor value for estimating Quokka workflow.]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-390742962"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro 6 issues] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1632504185">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro Wombat 1.4.3 Issues] (2 issues) ==
+
+<div id="jira-issues-1632504185" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-410?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-410?src=confmacro GUMTREE-410]
+[https://jira.codehaus.org/browse/GUMTREE-410?src=confmacro Histogram picture in Wombat dashboard to support options of X-Y or X mode.]
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-409?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-409?src=confmacro GUMTREE-409]
+[https://jira.codehaus.org/browse/GUMTREE-409?src=confmacro Add more status information in Wombat dashboard]
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1632504185"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.3%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro 2 issues] </span>
+
+</div>
+
+</div>
+<br /> com.atlassian.confluence.macro.MacroExecutionException: JIRA project does not exist or you do not have permission to view it.<br />
+
+-----
+
+= <span style="text-decoration: underline;">GumTree 1.4.2 (5th Feb 2010)</span> =
+
+
+
+<div id="refresh-module-1890965300">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro Echidna 1.4.2 Issues] (0 issues) ==
+
+<div id="jira-issues-1890965300" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1890965300"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1186213646">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro Kowari 1.4.2 Issues] (0 issues) ==
+
+<div id="jira-issues-1186213646" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1186213646"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1122606924">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro Pelican 1.4.2 Issues] (0 issues) ==
+
+<div id="jira-issues-1122606924" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1122606924"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-107570908">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro Platypus 1.4.2 Issues] (0 issues) ==
+
+<div id="jira-issues-107570908" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-107570908"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1137773426">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro Quokka 1.4.2 Issues] (9 issues) ==
+
+<div id="jira-issues-1137773426" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-413?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-413?src=confmacro GUMTREE-413]
+[https://jira.codehaus.org/browse/GUMTREE-413?src=confmacro Quokka workflow editor failed to edit]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-411?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-411?src=confmacro GUMTREE-411]
+[https://jira.codehaus.org/browse/GUMTREE-411?src=confmacro Improve Quokka alignment commands interactive feature]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-408?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-408?src=confmacro GUMTREE-408]
+[https://jira.codehaus.org/browse/GUMTREE-408?src=confmacro Enable exception traceback in Quokka workflow script]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-407?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-407?src=confmacro GUMTREE-407]
+[https://jira.codehaus.org/browse/GUMTREE-407?src=confmacro Quokka workflow has failed to work after transmission run]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-405?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-405?src=confmacro GUMTREE-405]
+[https://jira.codehaus.org/browse/GUMTREE-405?src=confmacro Update the way of calculating attenuation factor]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-403?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-403?src=confmacro GUMTREE-403]
+[https://jira.codehaus.org/browse/GUMTREE-403?src=confmacro Modify the path table of Quokka dra for the new NeXus file structure]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-402?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-402?src=confmacro GUMTREE-402]
+[https://jira.codehaus.org/browse/GUMTREE-402?src=confmacro Alignment scan command stops working on samy]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-391?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-391?src=confmacro GUMTREE-391]
+[https://jira.codehaus.org/browse/GUMTREE-391?src=confmacro Quokka workflow has failed to work on SICS 2.5 release]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-378?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-378?src=confmacro GUMTREE-378]
+[https://jira.codehaus.org/browse/GUMTREE-378?src=confmacro Multi-sample workflow stopped while finding safe attenuation]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1137773426"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro 9 issues] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-145531688">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro Wombat 1.4.2 Issues] (3 issues) ==
+
+<div id="jira-issues-145531688" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-379?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-379?src=confmacro GUMTREE-379]
+[https://jira.codehaus.org/browse/GUMTREE-379?src=confmacro Demo for Wombat users about task blocks in the workflow editor, ask for feedback and new requirement]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-338?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-338?src=confmacro GUMTREE-338]
+[https://jira.codehaus.org/browse/GUMTREE-338?src=confmacro Modify reduction chain to reduce temperature scan data]
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-102?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-102?src=confmacro GUMTREE-102]
+[https://jira.codehaus.org/browse/GUMTREE-102?src=confmacro New extensible workflow editor]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-145531688"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.2%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro 3 issues] </span>
+
+</div>
+
+</div>
+<br /> com.atlassian.confluence.macro.MacroExecutionException: JIRA project does not exist or you do not have permission to view it.<br />
+
+-----
+
+= <span style="text-decoration: underline;">GumTree 1.4.1 (15th Jan 2010)</span> =
+
+
+
+<div id="refresh-module-1689318695">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro Echidna 1.4.1 Issues] (0 issues) ==
+
+<div id="jira-issues-1689318695" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1689318695"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-2139904873">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro Kowari 1.4.1 Issues] (2 issues) ==
+
+<div id="jira-issues-2139904873" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-374?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-374?src=confmacro GUMTREE-374]
+[https://jira.codehaus.org/browse/GUMTREE-374?src=confmacro Add detector_width (degree) in the XYSigma export]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-373?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-373?src=confmacro GUMTREE-373]
+[https://jira.codehaus.org/browse/GUMTREE-373?src=confmacro Use bm1 count in XYSigma export]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-2139904873"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro 2 issues] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-163335274">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro Pelican 1.4.1 Issues] (1 issues) ==
+
+<div id="jira-issues-163335274" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-97?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-97?src=confmacro GUMTREE-97]
+[https://jira.codehaus.org/browse/GUMTREE-97?src=confmacro Create GumTree experiment workbench for Pelican]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-163335274"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro 1 issue] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-202067176">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro Platypus 1.4.1 Issues] (0 issues) ==
+
+<div id="jira-issues-202067176" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-202067176"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-83543322">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro Quokka 1.4.1 Issues] (12 issues) ==
+
+<div id="jira-issues-83543322" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-377?src=confmacro [[Image:http://www.codehaus.org/newtest.gif|Test]]]
+[https://jira.codehaus.org/browse/GUMTREE-377?src=confmacro GUMTREE-377]
+[https://jira.codehaus.org/browse/GUMTREE-377?src=confmacro Test Quokka analysis algoirthm on NeXus files with new structure]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-369?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-369?src=confmacro GUMTREE-369]
+[https://jira.codehaus.org/browse/GUMTREE-369?src=confmacro Add timestamp on the quokka workflow output]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-368?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-368?src=confmacro GUMTREE-368]
+[https://jira.codehaus.org/browse/GUMTREE-368?src=confmacro Quokka workflow scattering run saves incorrectly]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-361?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-361?src=confmacro GUMTREE-361]
+[https://jira.codehaus.org/browse/GUMTREE-361?src=confmacro Quokka sample changer did not report getting to the position]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-359?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-359?src=confmacro GUMTREE-359]
+[https://jira.codehaus.org/browse/GUMTREE-359?src=confmacro Monitor counts in Quokka dashboard]
+[[Image:https://jira.codehaus.org/images/icons/priorities/trivial.png|Trivial]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-356?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-356?src=confmacro GUMTREE-356]
+[https://jira.codehaus.org/browse/GUMTREE-356?src=confmacro Use smart way to find nexus files referenced by Quokka workflow report]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-352?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-352?src=confmacro GUMTREE-352]
+[https://jira.codehaus.org/browse/GUMTREE-352?src=confmacro Print statistic information in Quokka alignment plots]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-351?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-351?src=confmacro GUMTREE-351]
+[https://jira.codehaus.org/browse/GUMTREE-351?src=confmacro Load sample position button failed to work]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-349?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-349?src=confmacro GUMTREE-349]
+[https://jira.codehaus.org/browse/GUMTREE-349?src=confmacro Quokka alignment scan command memory issue]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-347?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-347?src=confmacro GUMTREE-347]
+[https://jira.codehaus.org/browse/GUMTREE-347?src=confmacro Add beamstop status on filtered tree]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-153?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-153?src=confmacro GUMTREE-153]
+[https://jira.codehaus.org/browse/GUMTREE-153?src=confmacro Include &quot;selbs&quot; command in generated Quokka configuration]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-152?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-152?src=confmacro GUMTREE-152]
+[https://jira.codehaus.org/browse/GUMTREE-152?src=confmacro Quokka production installation reports perspective error on first launch]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-83543322"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro 12 issues] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1611086408">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro Wombat 1.4.1 Issues] (3 issues) ==
+
+<div id="jira-issues-1611086408" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-339?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-339?src=confmacro GUMTREE-339]
+[https://jira.codehaus.org/browse/GUMTREE-339?src=confmacro Provide tasks for wombat workflow]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-141?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-141?src=confmacro GUMTREE-141]
+[https://jira.codehaus.org/browse/GUMTREE-141?src=confmacro Make the shutter status sidebar gadget to blink if the shutter is closed during a batch run]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-101?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-101?src=confmacro GUMTREE-101]
+[https://jira.codehaus.org/browse/GUMTREE-101?src=confmacro Provide a customised control panel for wombat]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1611086408"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.1%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro 3 issues] </span>
+
+</div>
+
+</div>
+<br /> com.atlassian.confluence.macro.MacroExecutionException: JIRA project does not exist or you do not have permission to view it.<br />
+
+-----
+
+= <span style="text-decoration: underline;">GumTree 1.4.0 (11th Dec 2009)</span> =
+
+
+
+<div id="refresh-module-361218205">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro Echidna 1.4.0 Issues] (0 issues) ==
+
+<div id="jira-issues-361218205" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-361218205"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20echidna&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1093109093">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro Kowari 1.4.0 Issues] (1 issues) ==
+
+<div id="jira-issues-1093109093" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-111?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-111?src=confmacro GUMTREE-111]
+[https://jira.codehaus.org/browse/GUMTREE-111?src=confmacro Create Kowari Analysis Workbench Application]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1093109093"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20kowari&tempMax=1000&src=confmacro 1 issue] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-2008519177">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro Pelican 1.4.0 Issues] (0 issues) ==
+
+<div id="jira-issues-2008519177" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-2008519177"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20pelican&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-1176217605">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro Platypus 1.4.0 Issues] (0 issues) ==
+
+<div id="jira-issues-1176217605" style="width: 100%;  overflow: auto;">
+
+T
+Key
+Summary
+P
+Status
+Assignee
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1176217605"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20platypus&tempMax=1000&src=confmacro <span>No issues found</span>] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-212850044">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro Quokka 1.4.0 Issues] (11 issues) ==
+
+<div id="jira-issues-212850044" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-346?src=confmacro [[Image:http://www.codehaus.org/newtest.gif|Test]]]
+[https://jira.codehaus.org/browse/GUMTREE-346?src=confmacro GUMTREE-346]
+[https://jira.codehaus.org/browse/GUMTREE-346?src=confmacro Test the algorithm triggered by experiment model]
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-147?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-147?src=confmacro GUMTREE-147]
+[https://jira.codehaus.org/browse/GUMTREE-147?src=confmacro Add Quokka Analysis Perspective into the Quokka Workflow Launcher]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-128?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-128?src=confmacro GUMTREE-128]
+[https://jira.codehaus.org/browse/GUMTREE-128?src=confmacro Added marker to identify new report object]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-122?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-122?src=confmacro GUMTREE-122]
+[https://jira.codehaus.org/browse/GUMTREE-122?src=confmacro Use user report for Quokka reduction]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-121?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-121?src=confmacro GUMTREE-121]
+[https://jira.codehaus.org/browse/GUMTREE-121?src=confmacro Add configuration change time estimate for Quokka workflow]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-115?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-115?src=confmacro GUMTREE-115]
+[https://jira.codehaus.org/browse/GUMTREE-115?src=confmacro Make Quokka Scan non-forcable except background scan]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-112?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-112?src=confmacro GUMTREE-112]
+[https://jira.codehaus.org/browse/GUMTREE-112?src=confmacro Change sample type &quot;background&quot; to &quot;dark current&quot; in Quokka experiment model]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-108?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-108?src=confmacro GUMTREE-108]
+[https://jira.codehaus.org/browse/GUMTREE-108?src=confmacro Provide a way to load report that contains file association into the workflow]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-107?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-107?src=confmacro GUMTREE-107]
+[https://jira.codehaus.org/browse/GUMTREE-107?src=confmacro Automatically update time estimate for Quokka workflow]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-106?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-106?src=confmacro GUMTREE-106]
+[https://jira.codehaus.org/browse/GUMTREE-106?src=confmacro Update Quokka workflow model to support empty beam and cell file association propagtion]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+[https://jira.codehaus.org/browse/GUMTREE-105?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-105?src=confmacro GUMTREE-105]
+[https://jira.codehaus.org/browse/GUMTREE-105?src=confmacro Support new Quokka beamstop device in GumTree]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-212850044"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20quokka&tempMax=1000&src=confmacro 11 issues] </span>
+
+</div>
+
+</div>
+<br />
+<div id="refresh-module-323677882">
+
+
+
+== [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro Wombat 1.4.0 Issues] (5 issues) ==
+
+<div id="jira-issues-323677882" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Assignee</span>
+[https://jira.codehaus.org/browse/GUMTREE-343?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-343?src=confmacro GUMTREE-343]
+[https://jira.codehaus.org/browse/GUMTREE-343?src=confmacro Wizard feature to initialize a new experiment]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-342?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-342?src=confmacro GUMTREE-342]
+[https://jira.codehaus.org/browse/GUMTREE-342?src=confmacro Refine reduction algorithm for loading different efficiency files]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-341?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-341?src=confmacro GUMTREE-341]
+[https://jira.codehaus.org/browse/GUMTREE-341?src=confmacro Create algorithm perspective for making efficiency map files]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-136?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-136?src=confmacro GUMTREE-136]
+[https://jira.codehaus.org/browse/GUMTREE-136?src=confmacro Load histogram frame by frame]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Norman Xiong
+[https://jira.codehaus.org/browse/GUMTREE-100?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-100?src=confmacro GUMTREE-100]
+[https://jira.codehaus.org/browse/GUMTREE-100?src=confmacro Put instrument status in side bar]
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Tony Lam
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-323677882"> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project%20=%20GUMTREE%20AND%20fixVersion%20=%20%221.4.0%22%20AND%20component%20=%20wombat&tempMax=1000&src=confmacro 5 issues] </span>
+
+</div>
+
+</div>
+<br /> com.atlassian.confluence.macro.MacroExecutionException: JIRA project does not exist or you do not have permission to view it.<br />
+
+-----
+
+<div class="plugin_attachments_container">
+
+<div class="plugin_attachments_table_container">
+
+ 
+[[display/GUMTREE/GumTree+1.4.x+Release+Notes?sortBy=name&sortOrder=ascending|File]]
+<span class="propersortedby $sortOrder">[[display/GUMTREE/GumTree+1.4.x+Release+Notes?sortBy=date&sortOrder=descending|Modified]]</span>
+<span class="icon icon-section-closed" title="Show more info"></span>
+<span class="icon icon-file-pdf" title="PDF File">PDF File</span> [[download/attachments/135856183/GumTree%201.4.0%20Release%20Notes.pdf?api=v2|GumTree 1.4.0 Release Notes.pdf]] <span class="attachment-comment">GumTree 1.4.0 Release Notes</span>
+<span>Dec 13, 2009</span> <span>by</span> [[%20%20%20%20/display/~tonylam%0A|Tony Lam]]
+<div class="attachment-image-preview">
+
+
+
+</div>
+Labels
+
+<div class="labels-section-content content-column" entityid="136314885" entitytype="attachment">
+
+<div class="labels-content">
+
+* No labels
+* [[#|<span class="icon icon-edit">Edit Labels</span>]]
+
+
+</div>
+
+</div>
+<div class="attachment-history-wrapper">
+
+
+
+</div>
+<div class="attachment-buttons">
+
+[[$itemRenderedUrl|$itemLabel]] [[$itemRenderedUrl&isFromPageView=true|$itemLabel]] [[$itemRenderedUrl&isFromPageView=true|$itemLabel]]
+
+</div>
+
+</div>
+<div class="plugin_attachments_upload_container">
+
+<div class="attachments-table-drop-zone">
+
+<div class="drop-zone-image">
+
+
+
+</div>
+<span>Drag and drop to upload or browse for files</span> [[Image:images/icons/wait.gif]]
+<div class="field-group">
+
+Upload file
+
+</div>
+<div class="field-group">
+
+File description
+
+</div>
+<div class="field-group">
+
+
+
+</div>
+
+</div>
+
+</div>
+<div>
+
+
+
+</div>
+
+</div>
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/135856183/136314885.pdf|GumTree 1.4.0 Release Notes.pdf]] (application/pdf)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

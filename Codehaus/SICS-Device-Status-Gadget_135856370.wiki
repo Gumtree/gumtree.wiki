@@ -1,0 +1,246 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+# <span>[[GumTree-Developer-Guide_135856218.html|GumTree Developer Guide]]</span>
+# <span>[[SICS-Control-System_135856367.html|SICS Control System]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : SICS Device Status Gadget </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Dec 09, 2009
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+=== Introduction ===
+
+SICS device status gadget is a generic component for displaying dynamic components from the hipadabase tree.
+
+The layout of the gadget is follow:
+
+<div class="table-wrap">
+
+{|
+|width="25%"|icon (optional)
+|width="25%"|device label
+|width="25%"|current value
+|width="25%"|unit (optional)
+|-
+|icon (optional)
+|device label
+|current value
+|unit (optional)
+|-
+|...
+| 
+| 
+| 
+|}
+
+
+</div>
+=== Adding Device To Gadget ===
+
+To add devices for status monitoring programmatically, try:
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">gadget.getDeviceURIList().add(&lt;URI&gt;)</pre>
+
+</div>
+
+</div>
+This gadget is also designed to be run with dashboard, so devices can be set via single string:
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">// Use comma separated uri string
+gadget.setDeviceURIs(&quot;sics://hdb/sample/phi, sics://hdb/sample/chi&quot;)</pre>
+
+</div>
+
+</div>
+=== Icon Support ===
+
+To enable icon support, you need to supply &quot;DeviceStatusGadget.SHOW_ICON&quot; to the style, and set ILabelProvider to the gadget.
+
+=== Other Support Style ===
+
+Unit support is enabled by supplying &quot;DeviceStatusGadget.SHOW_UNIT&quot; to the style.
+
+You can also add a separator in between by adding empyt URI, for example:
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">// Use comma separated uri string
+gadget.setDeviceURIs(&quot;sics://hdb/sample/phi, , sics://hdb/sample/chi&quot;)</pre>
+
+</div>
+
+</div>
+Above will add a separator between motors phi and chi.
+
+=== Examples ===
+
+===== Fixed Gadget =====
+
+You can create a fixed gadget for monitoring a set of predefined devices by subclassing this status widget:
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">import org.eclipse.swt.widgets.Composite;
+import org.gumtree.gumnix.sics.ui.widget.DeviceStatusGadget;
+
+public class WombatMotorStatusGadget extends DeviceStatusGadget {
+
+    public WombatMotorStatusGadget(Composite parent, int style) {
+        super(parent, SHOW_UNIT);
+        setDeviceURIs(&quot;sics://hdb/sample/phi, sics://hdb/sample/chi&quot;);
+    }
+
+}</pre>
+
+</div>
+
+</div>
+[[Image:attachments/135856370/136019975.png]]<br /> To include icons:
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false"> import java.net.URI;
+
+import org.eclipse.jface.viewers.LabelProvider;
+import org.eclipse.swt.graphics.Image;
+import org.eclipse.swt.widgets.Composite;
+import org.gumtree.gumnix.sics.ui.widget.DeviceStatusGadget;
+
+import au.gov.ansto.bragg.nbi.ui.internal.InternalImage;
+
+public class ReactorSourceGadget extends DeviceStatusGadget {
+
+    private static URI URI_POWER = URI.create(&quot;sics://hdb/instrument/source/power&quot;);
+
+    private static URI URI_CNS_IN = URI.create(&quot;sics://hdb/instrument/source/cns_inlet_temp&quot;);
+
+    private static URI URI_CNS_OUT = URI.create(&quot;sics://hdb/instrument/source/cns_outlet_temp&quot;);
+
+    public ReactorSourceGadget(Composite parent, int style) {
+        super(parent, SHOW_ICON | SHOW_UNIT);
+        getDeviceURIList().add(URI_POWER);
+        getDeviceURIList().add(URI_CNS_IN);
+        getDeviceURIList().add(URI_CNS_OUT);
+        setLabelProvider(new LabelProvider() {
+            public Image getImage(Object element) {
+                URI uri = (URI) element;
+                if (uri.equals(URI_POWER)) {
+                    return InternalImage.POWER_16.getImage();
+                } else if (uri.equals(URI_CNS_IN)) {
+                    return InternalImage.INLET_16.getImage();
+                } else if (uri.equals(URI_CNS_OUT)) {
+                    return InternalImage.OUTLET_16.getImage();
+                }
+                return null;
+            }
+            public String getText(Object element) {
+                URI uri = (URI) element;
+                if (uri.equals(URI_POWER)) {
+                    return &quot;Power&quot;;
+                } else if (uri.equals(URI_CNS_IN)) {
+                    return &quot;CNS In&quot;;
+                } else if (uri.equals(URI_CNS_OUT)) {
+                    return &quot;CNS Out&quot;;
+                }
+                return &quot;&quot;;
+            }
+        });
+    }
+
+}</pre>
+
+</div>
+
+</div>
+[[Image:attachments/135856370/136019976.png]]
+
+===== Dashboard =====
+
+This gadget can be used as custom SWT component, or embedded into the dashboard:
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">&lt;dashboard title=&quot;Wombat Control&quot; layoutConstraints=&quot;flowx&quot;&gt;
+  &lt;widget classname=&quot;org.gumtree.gumnix.sics.ui.widget.DeviceStatusGadget&quot; title=&quot;Status&quot; style=&quot;4&quot;&gt;
+    &lt;parameters&gt;
+      &lt;deviceURIs&gt;
+        sics://hdb/sample/translate_x,
+        sics://hdb/sample/rotate
+      &lt;/deviceURIs&gt;
+    &lt;/parameters&gt;
+    &lt;/widget&gt;
+&lt;/dashboard&gt;</pre>
+
+</div>
+
+</div>
+[[Image:attachments/135856370/136019977.png]]<br /> Style is set to 4 for showing unit.
+
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/135856370/136019975.png|wombat.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/135856370/136019976.png|reactor.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/135856370/136019977.png|dashboard.png]] (image/png)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

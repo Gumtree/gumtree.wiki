@@ -1,0 +1,295 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+# <span>[[GumTree-Developer-Guide_135856218.html|GumTree Developer Guide]]</span>
+# <span>[[Continuous-Integration_140575014.html|Continuous Integration]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Javadoc Generation </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Mar 03, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= Introduction =
+
+Javadoc is an important form of documentation or reference for developers doing their daily programming job. Many useful information such as API contracts, class inheritance trees and package descriptions can be found in the Javadoc. As part of our build system, we have introduced the Javadoc generator so that up-to-date Javadoc can be created.
+
+= How does the generator work? =
+
+The Javadoc generator is effectively an ANT script that calls the javadoc ANT task under the Eclipse ant runner. However, since we are limited to show public APIs (that is, the exported packages declared in the OSGi manifest.mf for each plug-in), the ANT script has to be smart on knowing which packages it should look at for Javadoc generation. As the result, the ANT script is actually a generated file from another Python script which reads the OSGi information from selected plug-ins.
+
+=== Python ANT script generator ===
+
+<div class="code panel pdl" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<pre class="theme: Confluence; brush: java; gutter: false">from xml.dom.minidom import Document
+import sys
+
+# Properties
+#eg &quot;D:/workspace/g2/plugins/&quot;
+path = &quot;&quot; 
+#eg &quot;javadoc.xml&quot;
+outputFile = &quot;&quot;
+# Set memory and proxy
+jvmarg = &quot;-J-DproxyHost=my_proxy_host -J-DproxyPort=my_proxy_port -J-Xms512m -J-Xmx512m&quot;
+# eg &quot;./gumtree/r1.4&quot;
+destdir = &quot;&quot;
+# This should be obtain from the generated ANT script from Eclipse, and replace &quot;\&quot; with &quot;/&quot;
+classpath= ...
+
+plugins = [# Runtime
+           &quot;org.gumtree.runtime&quot;,
+           # Core
+           &quot;org.gumtree.core&quot;,
+           &quot;org.gumtree.core.dataaccess&quot;,
+           &quot;org.gumtree.core.persistence&quot;,
+           # UI
+           &quot;org.gumtree.ui&quot;,
+           &quot;org.gumtree.ui.workbenchsupport&quot;,
+           # Server
+           &quot;org.json&quot;,
+           # Workbench
+           &quot;org.gumtree.dashboard.ui&quot;,
+           &quot;org.gumtree.dashboard.ui.rcp&quot;,
+           &quot;org.gumtree.dashboard2.ui&quot;,
+           &quot;org.gumtree.scripting.core&quot;,
+           &quot;org.gumtree.scripting.ui&quot;,
+           &quot;org.gumtree.sidebar.ui&quot;,
+           &quot;org.gumtree.ui.cli&quot;,
+           &quot;org.gumtree.ui.navigator&quot;,
+           &quot;org.gumtree.ui.spy&quot;,
+           &quot;org.gumtree.ui.terminal&quot;,
+           &quot;org.gumtree.ui.views&quot;,
+           &quot;org.gumtree.ui.workbench&quot;,
+           &quot;org.gumtree.workflow.ui&quot;,
+           # Numeric
+           &quot;au.gov.ansto.bragg.datastructures&quot;,
+           &quot;au.gov.ansto.bragg.errorpropagation&quot;,
+           &quot;au.gov.ansto.bragg.freehep.jas3&quot;,
+           &quot;org.gumtree.data.common&quot;,
+           &quot;org.gumtree.data.gdm&quot;,
+           # Kuranda
+           &quot;au.gov.ansto.bragg.kuranda&quot;,
+           &quot;au.gov.ansto.bragg.kuranda.dom&quot;,
+           # Cicada
+           &quot;au.gov.ansto.bragg.cicada&quot;,
+           &quot;au.gov.ansto.bragg.cicada.dam&quot;,
+           &quot;au.gov.ansto.bragg.cicada.dom&quot;,
+           &quot;au.gov.ansto.bragg.cicada.dra&quot;,
+           &quot;au.gov.ansto.bragg.process&quot;,
+           # Kakadu
+           &quot;au.gov.ansto.bragg.kakadu.core&quot;,
+           &quot;au.gov.ansto.bragg.kakadu.dom&quot;,
+           &quot;au.gov.ansto.bragg.kakadu.ui&quot;,
+           # SICS
+           &quot;ch.psi.sics.hipadaba&quot;,
+           &quot;org.gumtree.gumnix.sics.batch.ui&quot;,
+           &quot;org.gumtree.gumnix.sics.core&quot;,
+           &quot;org.gumtree.gumnix.sics.dom&quot;,
+           &quot;org.gumtree.gumnix.sics.ui&quot;,
+           &quot;org.gumtree.vis.opengl&quot;,
+           # NBI Common
+           &quot;au.gov.ansto.bragg.common.dra.algoLib&quot;,
+           &quot;au.gov.ansto.bragg.experiment.core&quot;,
+           &quot;au.gov.ansto.bragg.experiment.script&quot;,
+           &quot;au.gov.ansto.bragg.hm.core&quot;,
+           &quot;au.gov.ansto.bragg.nbi.dom&quot;,
+           &quot;au.gov.ansto.bragg.nbi.dra&quot;,
+           &quot;au.gov.ansto.bragg.nbi.exp&quot;,
+           &quot;au.gov.ansto.bragg.nbi.jepp&quot;,
+           &quot;au.gov.ansto.bragg.nbi.ui&quot;,
+           &quot;au.gov.ansto.bragg.nbi.ui.intro&quot;,
+           &quot;org.gumtree.data.hdf.ui&quot;,
+           &quot;org.gumtree.scripting.jepp&quot;,
+           # Echidna
+           &quot;au.gov.ansto.bragg.echidna.dra&quot;,
+           &quot;au.gov.ansto.bragg.echidna.dra.algolib&quot;,
+           &quot;au.gov.ansto.bragg.echidna.exp&quot;,
+           &quot;au.gov.ansto.bragg.echidna.ui&quot;,
+           # Kowari
+           &quot;au.gov.ansto.bragg.kowari.dra&quot;,
+           &quot;au.gov.ansto.bragg.kowari.exp&quot;,
+           &quot;au.gov.ansto.bragg.kowari.ui&quot;,
+           # Platypus
+           &quot;au.gov.ansto.bragg.platypus.ui&quot;,
+           # Quokka
+           &quot;au.gov.ansto.bragg.quokka.core&quot;,
+           &quot;au.gov.ansto.bragg.quokka.dra&quot;,
+           &quot;au.gov.ansto.bragg.quokka.dra.algolib&quot;,
+           &quot;au.gov.ansto.bragg.quokka.exp&quot;,
+           &quot;au.gov.ansto.bragg.quokka.ui&quot;,
+           &quot;au.gov.ansto.bragg.quokka2.core&quot;,
+           &quot;au.gov.ansto.bragg.quokka2.ui&quot;,
+           # Wombat
+           &quot;au.gov.ansto.bragg.wombat.core&quot;,
+           &quot;au.gov.ansto.bragg.wombat.dra&quot;,
+           &quot;au.gov.ansto.bragg.wombat.dra.algolib&quot;,
+           &quot;au.gov.ansto.bragg.wombat.exp&quot;,
+           &quot;au.gov.ansto.bragg.wombat.ui&quot;]
+           
+links = [&quot;../../eclipse/galileo/&quot;,
+         &quot;../../xstream/1.3.0/&quot;,
+         &quot;http://www.osgi.org/javadoc/r4v42/&quot;,
+         &quot;http://java.sun.com/javase/6/docs/api/&quot;]
+
+# Load the OSGi MANIFEST.MF into a dictionary
+def loadManifest(filename):
+    f = open(filename)
+    key = None
+    dict = {}
+    for line in f:
+        tokens = line.split(': ')
+        if len(tokens) &gt; 1:
+            key = tokens[0]
+            value = tokens[1].strip()
+            dict.setdefault(key, value)
+        else :
+            dict[key] = dict[key] + tokens[0].strip()
+    f.close()
+    return dict
+
+# Extract the packages name from a plug-in
+def findExportPackages(pluginId):
+    dict = loadManifest(path + pluginId + &quot;/META-INF/MANIFEST.MF&quot;)
+    packages = []
+    if dict.has_key(&quot;Export-Package&quot;):
+        for package in dict[&quot;Export-Package&quot;].split(&quot;,&quot;):
+            packages.append(package)
+    return packages
+    
+def createScript():
+    doc = Document()
+
+    project = doc.createElement(&quot;project&quot;)
+    project.setAttribute(&quot;default&quot;, &quot;javadoc&quot;)
+    doc.appendChild(project)
+
+    target = doc.createElement(&quot;target&quot;)
+    target.setAttribute(&quot;name&quot;, &quot;javadoc&quot;)
+    project.appendChild(target)
+
+    javadoc = doc.createElement(&quot;javadoc&quot;)
+    javadoc.setAttribute(&quot;access&quot;, &quot;public&quot;)
+    javadoc.setAttribute(&quot;additionalparam&quot;, jvmarg)
+    javadoc.setAttribute(&quot;author&quot;, &quot;true&quot;)
+    javadoc.setAttribute(&quot;classpath&quot;, classpath)
+    javadoc.setAttribute(&quot;destdir&quot;, destdir)
+    javadoc.setAttribute(&quot;nodeprecated&quot;, &quot;false&quot;)
+    javadoc.setAttribute(&quot;nodeprecatedlist&quot;, &quot;false&quot;)
+    javadoc.setAttribute(&quot;noindex&quot;, &quot;false&quot;)
+    javadoc.setAttribute(&quot;nonavbar&quot;, &quot;false&quot;)
+    javadoc.setAttribute(&quot;notree&quot;, &quot;false&quot;)
+    
+    packagenames = &quot;&quot;
+    for plugin in plugins:
+        for package in findExportPackages(plugin):
+            packagenames = packagenames + package + &quot;,&quot;
+    javadoc.setAttribute(&quot;packagenames&quot;, packagenames)
+    
+    javadoc.setAttribute(&quot;source&quot;, &quot;1.6&quot;)
+    
+    sourcePath = &quot;&quot;
+    for plugin in plugins:
+        sourcePath = sourcePath + path + plugin + &quot;/src;&quot;
+    javadoc.setAttribute(&quot;sourcePath&quot;, sourcePath)
+    
+    javadoc.setAttribute(&quot;splitindex&quot;, &quot;true&quot;)
+    javadoc.setAttribute(&quot;use&quot;, &quot;true&quot;)
+    javadoc.setAttribute(&quot;version&quot;, &quot;true&quot;)
+    # See: http://western-skies.blogspot.com/2008/08/ant-javadoc-and-createprocess-error87.html
+    javadoc.setAttribute(&quot;useexternalfile&quot;, &quot;yes&quot;)
+    target.appendChild(javadoc)
+
+    for linkURL in links:
+        link = doc.createElement(&quot;link&quot;)
+        link.setAttribute(&quot;href&quot;, linkURL)
+        javadoc.appendChild(link)
+
+    return doc
+
+if __name__ == &quot;__main__&quot;:
+    path = sys.argv[1]
+    outputFile = sys.argv[2]
+    destdir = sys.argv[3]
+    f = open(outputFile, &quot;w+&quot;)
+    f.write(createScript().toprettyxml(indent=&quot;    &quot;))
+    f.close()</pre>
+
+</div>
+
+</div>
+Above is the Python script for generation the ANT xml script. It takes three arguments:
+
+* Path of the plug-ins (workspace)
+* Output location for the ANT script
+* Javadoc destination
+
+Notes:
+
+* The plug-ins that you want to be included to Javadoc is in the plugins global variable.
+* This script assume the Java source can be found under /src folder for each plugin
+* When it reads the exported package list from the OSGi manifest.mf file, it assume each entry has no additional attributes (ed ;uses:=&quot;...&quot; or ;version=&quot;...&quot;). This restriction may be fixed in the future.
+* This script sets useexternalfile to yes in order to avoid &quot;error 87&quot; when it runs on the Eclipse ANT runner (see: http://western-skies.blogspot.com/2008/08/ant-javadoc-and-createprocess-error87.html)
+* The classpath variable is very tricky. Since we cannot gather classpath for generating Javadoc without accessing the Eclipse PDE runtime, we need to pre-generate the classpath entries and copy into the Python script.
+
+=== Build procedures ===
+
+The build process comes in two parts: manual preparation and daily automation. Due to the limitation of technology, when there are changes in plug-in dependency (use of new third party plugins) or introducing new plugins, the Python script has to be changed.
+
+Preparation (happens when plugin organisation is changed)
+
+* Configure Eclipse IDE to point to javadoc.exe (should only be done once)
+* Change the plugins variable in Python script to add or remove plugins that will be included for Javadoc
+* Change the classpath variable in Python script to include new jars (dependency). The classpath variable can be generated in Eclipse in the following steps:
+** Select all plugins in your workspace, and Click Project-&gt; Generate Javadoc... from the menu.
+** In the second page of dialog, select all referenced archives
+** Click to save settings in an ANT script
+** Copy the classpath attribute and paste into the Python script
+
+Automation (happens daily with CruiseControl)
+
+* Clean all generated contents
+* Run Python to generate the ANT script
+* Run the ANT script under the Eclipse ANT runner to Javadoc generation
+* Copy files to archive area
+* Clean all generated contents again
+
+The Javadoc is then already to publish. The website should be setup in the following structure in order to make the cross reference (referencing GumTree API to say Eclipse API) happen.<br /> /javadoc (arbitrary)<br /> +/eclipse<br /> -+/gaolileo (verision)<br /> --+&lt;all javadoc from eclipse goes here)<br /> +xstream<br /> -+/1.3.0 (version)<br /> --+&lt;all javadoc from xstream goes here)<br /> +gumtree<br /> -+/r1.4 (version)<br /> --+&lt;all javadoc from the build system goes here)<br /> -+/r1.5<br /> ...
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

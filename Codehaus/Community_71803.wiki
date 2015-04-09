@@ -1,0 +1,505 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Community </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Mar 21, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= Calendar =
+
+<div align="center">
+
+
+
+</div>
+ 
+
+<div style="background-color: transparent;top: 0.0px;left: 0.0px;z-index: 999999;text-align: left;display: none;padding: 0.0px;margin: 0.0px;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+= News =
+
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[users/editmyprofilepicture.action|[[Image:images/icons/profilepics/add_profile_pic.png|User icon: Add a picture of yourself]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2013/09/04/Gumtree+1.9.0+Released|Gumtree 1.9.0 Released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~nxi%0A|Norman Xiong]] posted on Sep 04, 2013
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+===== Major feature updates: =====
+
+# Automatic GUI support for scripting in Python language.
+# Plotting feature updated.
+# GitHub support for Gumtree workspace.
+# Python scripts for instrument control and data
+
+===== Bug =====
+
+* [[https://jira.codehaus.org/browse/GUMTREE-935 GUMTREE-935]] - New Sidebar Infrastructure
+* [[https://jira.codehaus.org/browse/GUMTREE-992 GUMTREE-992]] - Realtime activity view freeze on dispose on some computer
+* [[https://jira.codehaus.org/browse/GUMTREE-995 GUMTREE-995]] - gplot.clear() threading issue
+* [[https://jira.codehaus.org/browse/GUMTREE-996 GUMTREE-996]] - Quokka init script report problem
+* [[https://jira.codehaus.org/browse/GUMTREE-1005 GUMTREE-1005]] - Pelican need a python script to collect data
+* [[https://jira.codehaus.org/browse/GUMTREE-1012 GUMTREE-1012]] - Histmem server not interrupted when clicking on the red button
+* [[https://jira.codehaus.org/browse/GUMTREE-1023 GUMTREE-1023]] - sync problem in scan command
+
+===== Improvement =====
+
+* [[https://jira.codehaus.org/browse/GUMTREE-991 GUMTREE-991]] - Improve the plotting engine
+* [[https://jira.codehaus.org/browse/GUMTREE-997 GUMTREE-997]] - Open SICS tree and filtered tree at start up
+
+===== New Feature =====
+
+* [[https://jira.codehaus.org/browse/GUMTREE-124 GUMTREE-124]] - New DAQ UI Prototype
+* [[https://jira.codehaus.org/browse/GUMTREE-938 GUMTREE-938]] - Auto config the Jython engine for PyDev in Gumtree
+
+===== Task =====
+
+* [[https://jira.codehaus.org/browse/GUMTREE-1006 GUMTREE-1006]] - Move up version number in the build system to 1.9.0
+
+===== Wish =====
+
+* [[https://jira.codehaus.org/browse/GUMTREE-970 GUMTREE-970]] - Sync validation server with the real instrument
+
+===== Download Gumtree 1.9.0 =====
+
+http://dist.codehaus.org/gumtree/releases/1.9.x/
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=231739492|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2012/08/19/Gumtree+1.8.0+released|Gumtree 1.8.0 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Aug 19, 2012
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+The first beta release of 1.8.x is now available from Codehaus.  This release contains the upgrade Eclipse 4 RCP workbench, as well as GitHub connector for downloading customised experiment / analysis scripts.
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=229741263|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2011/09/19/Beautiful+Swing+Control+-+SteelSeries|Beautiful Swing Control - SteelSeries]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Sep 19, 2011
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+I have found a good looking Swing component for instrument control:<br /> http://harmoniccode.blogspot.com/2010/08/java-swing-component-library.html
+
+In this site, the authur explained the techniques on making those controls in Java, using the FXG converter (converting Adobe XML output into Java).
+
+http://harmoniccode.blogspot.com/2010/12/presentation-and-webstart-demo.html
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=227050751|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2011/08/26/GumTree+1.6.3+released|GumTree 1.6.3 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Aug 26, 2011
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree 1.6.3 has been released!
+
+This version has the following enhancements:
+
+* Mac 64bit support
+* Vaadin support for building AJAX web site
+
+Downloads are available [[display/GUMTREE/Downloads#Downloads-Downloads-1.6.x|here]].
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=227049535|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2011/07/31/GumTree+1.6.2+released|GumTree 1.6.2 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Jul 31, 2011
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree 1.6.2 has been released!
+
+This version is now available in 64-bit mode. Downloads are available [[display/GUMTREE/Downloads#Downloads-Downloads-1.6.x|here]]
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=214663426|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2011/07/04/GumTree+1.6.1+released|GumTree 1.6.1 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Jul 04, 2011
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree 1.6.1 has been released!
+
+This release includes a new workbench user interface design for trial purpose.
+
+Downloads are available [[display/GUMTREE/Downloads#Downloads-Downloads-1.6.x|here]]
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=213319747|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2011/06/06/GumTree+1.6.0+released|GumTree 1.6.0 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Jun 06, 2011
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+After 6 months of hard work, we are proud to release our first iteration of GumTree 1.6.x release.
+
+This release includes a new Numpy-like Python scripting library for working with data reduction in an easy way!
+
+Downloads are available [[display/GUMTREE/Downloads#Downloads-1.6.x|here]].
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=211091544|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2010/05/24/GumTree+1.5.0+released|GumTree 1.5.0 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on May 24, 2010
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree has gone into the 1.5.x development mode.  This new 1.5.0 release contains builds for workbench and server in multiple platforms.  The 1.4.x remains as the stable stream until the end of the 1.5.x development cycle.
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=152076304|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2010/03/04/GumTree+1.4.3+released|GumTree 1.4.3 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Mar 04, 2010
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree 1.4.3 has been released on 26th February. It will be the last development build before the official release of version 1.4.
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=140575093|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2010/02/07/GumTree+1.4.2+released|GumTree 1.4.2 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Feb 07, 2010
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree 1.4.2 has been released on 5th February. You may find all files under the usual [[display/GUMTREE/Downloads|download]] page.
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=138773130|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2010/01/18/New+GumTree+introductory+paper|New GumTree introductory paper]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Jan 18, 2010
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+A new introductory paper is available for people who want to get an overview of the GumTree project:
+
+[http://docs.codehaus.org/download/attachments/71800/GumTree+Decoded.pdf?version=1&modificationDate=1263795136793 GumTree Decoded]<br /> '''ICNS 2007 Conference'''<br /> ''Tony Lam, Norman Xiong, Paul Hathaway,'' ''Nick Hauser''
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=137626051|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2010/01/17/GumTree+1.4.1+released|GumTree 1.4.1 released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Jan 17, 2010
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+Happy new year! The second iteration for 1.4.x stream, also known as '''version 1.4.1''', has been released on 15th January. This new release also comes with Linux early access versions. You may find all files under the [[display/GUMTREE/Downloads|download page]].
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=137626019|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2009/12/09/GumTree+1.4.x+project+plan+updated|GumTree 1.4.x project plan updated]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Dec 09, 2009
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+Project plan for release 1.4.x has been updated to:
+
+[[display/GUMTREE/GumTree+1.4.x+Project+Plan|http://docs.codehaus.org/display/GUMTREE/GumTree 1.4.x Project Plan]]
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=135856365|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[display/GUMTREE/2008/09/16/GumTree+v1.0.0+Released|GumTree v1.0.0 Released]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Sep 16, 2008
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+GumTree v1.0.0 is now available for down [http://docs.codehaus.org/display/GUMTREE/Downloads here]
+
+See http://docs.codehaus.org/display/GUMTREE/Downloads for which plug-ins are available in this version.
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=103514285|Edit]]
+
+</div>
+
+</div>
+<div class="blog-post-listing">
+
+<div class="logo-heading-block">
+
+<span class="logoBlock"> [[%20%20%20%20/display/~tonylam%0A|[[Image:images/icons/profilepics/security_agent.gif|tonylam]]]] </span> <span class="blogHeading"> [[pages/viewpage.action?pageId=97255446|GumTree Coding Practices &amp; Patterns]] </span>
+<div class="page-metadata not-personal">
+
+[[%20%20%20%20/display/~tonylam%0A|Tony Lam]] posted on Aug 10, 2008
+
+</div>
+
+</div>
+<div class="wiki-content">
+
+New developer resources are available in the wiki: [[pages/viewpage.action?pageId=96501777|http://docs.codehaus.org/pages/viewpage.action?pageId=96501777]]
+
+
+</div>
+<div class="endsection">
+
+[[pages/editblogpost.action?pageId=97255446|Edit]]
+
+</div>
+
+</div>
+= Contact Information =
+
+'''Technical Questions:''' Send email to the [mailto:gumtree@googlegroups.com?Subject=GumTree-Question developers' mailing list]
+
+'''Project Collaboration Issues:''' Contact [mailto:tony.lam@ansto.gov.au?Subject=GumTree-Info Tony @ ANSTO]
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

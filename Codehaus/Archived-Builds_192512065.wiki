@@ -1,0 +1,270 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Downloads_71806.html|Downloads]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Archived Builds </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Oct 16, 2011
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+<span id="ArchivedBuilds-1.5.x" class="confluence-anchor-link"></span>
+
+= Stable Release - GumTree 1.5.7 Release =
+
+== Instrument Specific Applications ==
+
+<br /> GumTree instrument specific applications are the GumTree that runs on the neutron beam instruments. Each instrument provides a workbench application for client side data acquisition and reduction, and a server application for web monitoring.<br />
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+=== Workbench ===
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+=== Server ===
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna '''ECHIDNA''' High-Resolution Powder Diffractometer]
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/win32.win32.x86/EchidnaSetup_1.5.7.exe Windows] (129M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/linux.gtk.x86/EchidnaWorkbench_1.5.7-linux.gtk.x86.zip Linux] (131M)
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/win32.win32.x86/EchidnaServer_1.5.7-win32.win32.x86.zip Windows] (50M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/linux.gtk.x86/EchidnaServer_1.5.7-linux.gtk.x86.zip Linux] (50M)
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat '''WOMBAT''' High-Intensity Powder Diffractometer]
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/win32.win32.x86/WombatSetup_1.5.7.exe Windows] (129M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/linux.gtk.x86/WombatWorkbench_1.5.7-linux.gtk.x86.zip Linux] (131M)
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/win32.win32.x86/WombatServer_1.5.7-win32.win32.x86.zip Windows] (50M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/linux.gtk.x86/WombatServer_1.5.7-linux.gtk.x86.zip Linux] (50M)
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari '''KOWARI''' Residual-Stress Diffractometer]
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/win32.win32.x86/KowariSetup_1.5.7.exe Windows] (129M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/linux.gtk.x86/KowariWorkbench_1.5.7-linux.gtk.x86.zip Linux] (132M)
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/win32.win32.x86/KowariServer_1.5.7-win32.win32.x86.zip Windows] (48M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/linux.gtk.x86/KowariServer_1.5.7-linux.gtk.x86.zip Linux] (48M)
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka '''QUOKKA''' Small-Angle Neutron Scattering]
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/win32.win32.x86/QuokkaSetup_1.5.7.exe Windows] (128M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/linux.gtk.x86/QuokkaWorkbench_1.5.7-linux.gtk.x86.zip Linux] (130M)
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/win32.win32.x86/QuokkaServer_1.5.7-win32.win32.x86.zip Windows] (49M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/linux.gtk.x86/QuokkaServer_1.5.7-linux.gtk.x86.zip Linux] (48M)
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus '''PLATYPUS''' Reflectometer]
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/win32.win32.x86/PlatypusSetup_1.5.7.exe Windows] (127M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/linux.gtk.x86/PlatypusWorkbench_1.5.7-linux.gtk.x86.zip Linux] (129M)
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/win32.win32.x86/PlatypusServer_1.5.7-win32.win32.x86.zip Windows] (48M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/linux.gtk.x86/PlatypusServer_1.5.7-linux.gtk.x86.zip Linux] (48M)
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:60%;min-width:60%;max-width:60%;">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican '''PELICAN''' Polarisation Analysis Spectrometer]
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/win32.win32.x86/PelicanSetup_1.5.7.exe Windows] (127M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/workbench/linux.gtk.x86/PelicanWorkbench_1.5.7-linux.gtk.x86.zip Linux] (129M)
+
+
+</div>
+<div class="columnMacro" style="width:20%;min-width:20%;max-width:20%;">
+
+[[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/win32.win32.x86/PelicanServer_1.5.7-win32.win32.x86.zip Windows] (48M)<br /> [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/server/linux.gtk.x86/PelicanServer_1.5.7-linux.gtk.x86.zip Linux] (48M)
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+=== GumTree Runtime ===
+
+<br /> GumTree runtime is the minimal code base to start the GumTree system. It can be upgraded to workbench or server by placing plugins into its dropins folder.<br /> [[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/runtime/win32.win32.x86/GumTreeRuntime_1.5.7-win32.win32.x86.zip Windows] (8.5M) / [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/runtime/linux.gtk.x86/GumTree_1.5.7-linux.gtk.x86.zip Linux] (8.8M)
+
+=== Development Target Platform ===
+
+<br /> GumTree development target platform contains everything a developer needs to build GumTree.<br /> [[Image:attachments/192512068/192774146.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/target/win32.win32.x86/GumTreeNBITarget_1.5.7-win32.win32.x86.zip Windows] (217M) / [[Image:attachments/192512068/192774145.png]] [http://dist.codehaus.org/gumtree/releases/1.5.7-RC1/target/linux.gtk.x86/GumTreeNBITarget_1.5.7-linux.gtk.x86.zip Linux] (216M)
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

@@ -1,0 +1,146 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Project-Documentations_227051820.html|Project Documentations]]</span>
+# <span>[[Gumtree-1.4.x-Documentations_135856168.html|Gumtree 1.4.x Documentations]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree 1.4.x Project Plan </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Mar 08, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= <span style="text-decoration: underline;">Introduction</span> =
+
+This document lays out the development priorities and plans for the GumTree software version 1.4. The aim of this plan is to provide an overview of works that are committed in the current development iteration cycle. This is a living document and is subject to change based on the project priority.
+
+= <span style="text-decoration: underline;">Release Schedule</span> =
+
+The deployment date of GumTree software for individual instrument is depended upon reactor cycle and instrument maintenance schedule. However, the release date for the GumTree Platform (or the base NBI target for development) should be fixed, so that the development process is agile (with short iteration) and predictable.
+
+At the end each final release, a change log and brief new feature description must be supplied with the artifacts. After each iteration, a new target will be produced for internal development use, and all developers need to sync with this latest target. Developers will need to meet together for quick briefing on the new features introduced in each iteration.
+
+Each release is set to 4 months long, with 1 week planning, four 3 week long iteration, and 3 week endgame (final integration test, documentation and release work). All phases may be adjustable to fit operation needs, but we usually do not encourage this.
+
+'''Planning:''' 16th Nov 2009 - 20th Nov 2009 (1 week)<br /> '''Iteration 0:''' 23th Nov 2009 - 11th Dec 2009 (3 week) - version 1.4.0<br /> '''Iteration 1:''' 14th Dec 2009 - 15th Jan 2010 (5 week) - version 1.4.1<br /> '''Iteration 2:''' 18th Jan 2010 - 5th Feb 2010 (3 week) - version 1.4.2<br /> '''Iteration 3:''' 8th Feb 2010 - 26th Feb 2010 (3 week) - version 1.4.3<br /> '''Endgame:''' 1st Mar 2010 - 19th Mar 2010 (3 week) - version 1.4.4 (final version for 1.4.x release)
+
+= <span style="text-decoration: underline;">Instrument Specific Themes</span> =
+
+An instrument theme is a high level task description on what use requirement we need to fulfil for this release of GumTree. Those requirements come from instrument scientists meeting, instrument maintenance jobs (software bug fixes), and refactoring tasks for making software maintainable.
+
+=== Wombat ===
+
+* '''Customised batch editor.''' Introduce the workflow based visual batch editor to Wombat. This version will have higher interactively such as loading and saving portion of scripts ([http://jira.codehaus.org/browse/GUMTREE-102 GUMTREE-102], [http://jira.codehaus.org/browse/GUMTREE-339 GUMTREE-339]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''DAQ UI improvement.''' Introduce new UI improvement for helping the DAQ area in Wombat ([http://jira.codehaus.org/browse/GUMTREE-100 GUMTREE-100], [http://jira.codehaus.org/browse/GUMTREE-101 GUMTREE-101]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Efficiency map perspective.''' Create a UI block (view) for user to make efficiency map file ([http://jira.codehaus.org/browse/GUMTREE-341 GUMTREE-341]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Refine reduction algorithm.''' Make the reduction algorithm capable of loading multiple efficiency map files ([http://jira.codehaus.org/browse/GUMTREE-136 GUMTREE-136], [http://jira.codehaus.org/browse/GUMTREE-342 GUMTREE-342], [http://jira.codehaus.org/browse/GUMTREE-338 GUMTREE-338]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Wizard of initialising an experiment.''' Provide button to open wizard for creating new experiment, which includes ([http://jira.codehaus.org/browse/GUMTREE-343 GUMTREE-343]) [[Image:images/icons/emoticons/check.png|(tick)]]    
+*# switch user.
+*# create profile folder for user, all data will be stored there.
+
+=== Echidna ===
+
+* '''Provide User's Guide.''' Make a User's Guide for Gumtree-Echidna Experiment UI and Analysis UI ([http://jira.codehaus.org/browse/GUMTREE-344 GUMTREE-344]).
+* '''New Echidna dashboard.''' ([http://jira.codehaus.org/browse/GUMTREE-418 GUMTREE-418])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Kowari ===
+
+* '''New analysis workbench.''' The data analysis feature in Kowari will be separated to a new product, such that the experiment workbench will be more stable for normal operation ([http://jira.codehaus.org/browse/GUMTREE-111 GUMTREE-111]).[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Quokka ===
+
+* '''Online data reduction.'''[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Support new hardware.''' New GumTree device will be written to support newly fixed harware such as beamstop ([http://jira.codehaus.org/browse/GUMTREE-105 GUMTREE-105]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''File association.''' New experiment and report model to propagate empty beam and empty cell file association ([http://jira.codehaus.org/browse/GUMTREE-106 GUMTREE-106], [http://jira.codehaus.org/browse/GUMTREE-108 GUMTREE-108]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Test the triggered analysis algorithm.''' Make test for the new analysis algorithm that gets triggered by the experiment model ([http://jira.codehaus.org/browse/GUMTREE-346 GUMTREE-346]).[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Platypus ===
+
+No scheduled plan for Platypus in this version.
+
+=== Pelican ===
+
+* '''Experiment workbench construction.''' In this verion a generic GumTree instance will be created for Pelican. It will only contains the branding plug-in with no instrument customisation ([http://jira.codehaus.org/browse/GUMTREE-97 GUMTREE-97]).[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== NESCA ===
+
+No scheduled plan for NESCA in this version. However, we recommend the NESCA programmers to test the final release target to ensure they are capable on handling new target release.
+
+= <span style="text-decoration: underline;">Generic Component Themes</span> =
+
+Platform component themes are derived to support themes and requirements of individual instrument. Any features that are added to the platform level (includes GumTree platform, data acquistion, data analysis and NBI common components) will benefit all instruments.
+
+=== GumTree Platform (Runtime, Core, UI, Server, Workbench APIs) ===
+
+* '''New generic workflow editor framework.''' ([http://jira.codehaus.org/browse/GUMTREE-102 GUMTREE-102])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''ReST based simple data access manager.''' ([http://jira.codehaus.org/browse/GUMTREE-99 GUMTREE-99], [http://jira.codehaus.org/browse/GUMTREE-103 GUMTREE-103])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''2nd generation dashboard.''' The new dashboard will have better layout support, simpler XML markup and support the new data access manager via ReST style ([http://jira.codehaus.org/browse/GUMTREE-98 GUMTREE-98]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Jython support.''' Our current choice of scripting language within GumTree is cPython, but it is platform dependent.  To overcome this problem, we will offer Jython as the alternative ([http://jira.codehaus.org/browse/GUMTREE-130 GUMTREE-130]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Local persistence framework.''' A new simple persistence framework in place to support future application crash recovery features ([http://jira.codehaus.org/browse/GUMTREE-355 GUMTREE-355]).[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Data Acquisition (SICS Proxy) ===
+
+* '''New generic and extensible data acquisition perspective.'''
+* '''New batch manager.''' A new batch manager that handles queue dispatch, persistence, and log display '''('''[http://jira.codehaus.org/browse/GUMTREE-134 GUMTREE-134]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Current SICS proxy improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-110 GUMTREE-110])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''SICS UI improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-104 GUMTREE-104], [http://jira.codehaus.org/browse/GUMTREE-150 GUMTREE-150])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Data Analysis (Numeric, Kuranda, Cicada and Kakadu) ===
+
+* '''Generic viewer for loading processor type of algorithms.''' ([http://jira.codehaus.org/browse/GUMTREE-345 GUMTREE-345])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Plot a set of 1D data in color strips mode.''' ([http://jira.codehaus.org/browse/GUMTREE-340 GUMTREE-340])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== NBI Common (HM Adaptor, Common DRA, JEPP) ===
+
+* '''Dashboard upgrade to all instrument.''' Adopt the new dashboard API for all instrument
+
+= <span style="text-decoration: underline;">Infrastructure Themes</span> =
+
+=== Build System ===
+
+* '''New application support.''' The build system will include the Pelican Experiment Workbench and Kowari Analysis Workbench ([http://jira.codehaus.org/browse/GUMTREE-97 GUMTREE-97]).[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Standalone installer.''' GumTree will provide Windows installers for supporting running in standalone mode ([http://jira.codehaus.org/browse/GUMTREE-135 GUMTREE-135] ).[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Website ===
+
+No scheduled action plan for website.
+
+=== Others ===
+
+* '''JIRA refactoring.''' ([http://jira.codehaus.org/browse/GUMTREE-109 GUMTREE-109])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

@@ -1,0 +1,138 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree Publications </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Oct 16, 2012
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= GumTree Whitepapers =
+
+[[attachments/71800/137887797.pdf|GumTree Decoded]]<br /> '''ICNS 2007 Conference'''<br /> ''Tony Lam, Norman Xiong, Paul Hathaway,'' ''Nick Hauser''
+
+[[attachments/71800/123895849.pdf|GumTree - An Integrated Scientific Experiment Environment]]<br /> '''ICNS 2005 Conference'''<br /> ''Tony Lam, Nick Hauser, Andy Götz, Paul Hathaway, Fredi Franceschini, Hugh Rayner, Lidia Zhang''
+
+[http://lns00.psi.ch/nobugs2004/papers/paper00090.pdf GumTree - A Java Based GUI Framework for Beamline Experiments]<br /> '''NOBUGS 2004 Conference'''<br /> ''T. Lam, A. Götz, F. Franceschini, N.Hauser''
+
+ 
+
+= GumTree Presentations =
+
+=== 2012 ===
+
+* [[attachments/71800/229707539.pdf|Python for Instrument and Data<br />]]NOBUGS 2012 presentation by David Männicke
+
+=== 2011 ===
+
+* [http://www.esrf.eu/icalepcs2011/talks/thchaust03_talk.pdf Common Data Model: A Unified Layer to Access Data from Data Analysis Point of View]<br /> The 13th International Conference on Accelerator and Large Experimental Physics Control Systems
+
+=== 2010 ===
+
+* [http://neutrons.ornl.gov/conf/nobugs2010/Tuesday%20Afternoon/NOBUGS16_Hauser.pdf Common Data Model]<br /> NOBUGS 2010 presentation by Dr. Nick Hauser
+
+=== 2009 ===
+
+* [http://icalepcs2009.spring8.or.jp/abstract/pdf/FRA005_TALK.PDF GumTree Decoded]<br /> The 12th International Conference on Accelerator and Large Experimental Physics Control Systems ([http://icalepcs2009.spring8.or.jp/abstract/FRA005.html abstract])
+
+* [[attachments/71800/123895848.ppt|GumTree Overview Q2 2009]]<br /> Showcase for the current GumTree features in Q2 2009
+
+=== 2008 ===
+
+* C[[attachments/71800/123895857.ppt|ontroling instrument in the RESTful way]]<br /> NOBUGS 2008 presentation on using ReST for instrument control
+
+=== 2007 ===
+
+* [[attachments/71800/123895850.ppt|GumTree Blueprint]]<br /> Reflection and outline of the future of GumTree
+
+* [[attachments/71800/3505.ppt|Contributing to GumTree: Plug-in Development 101]]<br /> GumTree tutorial @ Bragg Institute
+
+=== 2006 ===
+
+* [[attachments/71800/123895855.ppt|Use of RCP forInstrument Control]]<br /> SLAC 2006 Eclipse Meeting
+
+* [[attachments/71800/123895856.ppt|Nuclear Eclipse: Using Eclipse RCP for Nuclear Science]]<br /> EclipseCon 2005 presentation on using Eclipse RCP for nuclear science
+
+* [[attachments/71800/123895859.ppt|Leveraging the Eclipse Ecosystem for the Scientific Community]]<br /> ICALEPCS 2006 presentation on Eclipse RCP
+
+* [http://docs.codehaus.org/download/attachments/128843983/DANSEG.ppt The DANSE-G Proposal]<br /> Poster: A potential Java Client for the DANSE Framework
+
+=== 2005 ===
+
+* [[attachments/71800/123895858.ppt|Contribute to GumTree]]<br /> First GumTree tutorial
+
+=== 2004 ===
+
+* [[attachments/71800/123895853.ppt|GumTree - A Java Based GUI Framework for Beamline Experiments]]<br /> First GumTree public presentation
+
+ 
+
+= GumTree Papers =
+
+=== 2005 ===
+
+* [[attachments/71800/123895851.pdf|GumTree: Data Reduction]]<br /> '''ICNS 2005 Conference''' (processding)<br /> ''Hugh Rayner, Paul Hathaway, Nick Hauser, Yang Fei, Ferdi Franceschini, Tony Lam''
+
+* [[attachments/71800/123895852.pdf|GumTree: Data Reduction and Visualisation]]<br /> '''ICNS 2005 Conference''' (poster)<br /> ''Hugh Rayner, Ferdi Franceschini, Tony Lam, Yang Fei''
+
+=== 2004 ===
+
+* [http://lns00.psi.ch/nobugs2004/papers/paper00092.pdf Choosing an instrument control system for ANSTO]<br /> '''NOBUGS 2004 Conference'''<br /> ''Nick Hauser, Andy Götz''
+
+* [http://lns00.psi.ch/nobugs2004/papers/paper00125.pdf Grand Unified Model for Control Systems - GUM]<br /> '''NOBUGS 2004 Conference'''<br /> ''Andy Götz, Nick Hauser''
+
+* [http://lns00.psi.ch/nobugs2004/papers/paper00091.pdf An Integrated and Agile Approach to Delivering Extensible Instrument Control System Software at ANSTO]<br /> '''NOBUGS 2004 Conference'''<br /> ''P.V. Hathaway, T. Lam, N. Hauser, A. Götz, F.Franceschini''Foreign Translation: [http://www.uml.org.cn/SoftWareProcess/200706115.asp Simpified Chinese]
+
+ 
+
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/71800/3517.ppt|Contributing to GumTree.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/3505.ppt|Contributing to GumTree.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/3745.ppt|NeXus Reloaded.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895848.ppt|GumTree Overview Q2 2009.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895849.pdf|GumTreeICNS.pdf]] (application/unknown)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895850.ppt|GumTree Blueprint.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895851.pdf|GumTreeDRA.pdf]] (application/unknown)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895852.pdf|DRAPoster.pdf]] (application/unknown)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895853.ppt|GumTree NOBUGS ver3.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895854.ppt|Poster.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895855.ppt|SLAC_RCP_Talk.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895856.ppt|GumTreeEclipseCON2006v2.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895857.ppt|157.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895858.ppt|Contributing to GumTree 2005.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/123895859.ppt|Leveraging the Eclipse Ecosystem for the Scientific Community v2.ppt]] (application/vnd.ms-powerpoint)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/137887797.pdf|GumTree Decoded.pdf]] (application/pdf)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71800/229707539.pdf|David_Männicke_ANSTO.pdf]] (application/pdf)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

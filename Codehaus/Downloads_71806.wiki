@@ -1,0 +1,639 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Downloads </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified by <span class="editor"> Norman Xiong</span> on Jan 29, 2015
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+<div class="aui-message hint shadowed information-macro">
+
+Software Requirements
+
+<span class="aui-icon icon-hint">Icon</span>
+<div class="message-content">
+
+Gumtree requires '''Java 6 or above''' to be installed. Java installer can be found from this [http://www.oracle.com/technetwork/java/javase/downloads/index.html link].
+
+
+</div>
+
+</div>
+ 
+
+= Gumtree Downloads =
+
+<div class="table-wrap">
+
+Release
+
+Version
+
+Date
+
+[[Downloads_71806.html|'''Stable Release''']]
+
+'''1.7.5'''
+
+Friday, 20th July 2012
+
+[[Downloads_71806.html|'''Stable Release''']]
+
+'''1.8.5'''
+
+<span>Thursday, 4th July 2013</span>
+
+[[Downloads_71806.html|'''Stable Release''']]
+'''1.9.1'''
+Friday, 18th Oct 2013
+
+</div>
+
+-----
+
+<span id="Downloads-stable" class="confluence-anchor-link"></span>
+
+= Stable Release - Gumtree 1.7.5 =
+
+ 
+
+<div class="table-wrap">
+
+== [[Image:attachments/192512068/211222530.png|workbench_48x48.png]] Gumtree WORKBENCH ==
+
+Supported OS: [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/EchidnaWorkbench_1.6.5-win32.win32.x86.zip [[Image:attachments/192512068/192774146.png|win_icon.png]]] Windows + [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-linux.gtk.x86_64.zip [[Image:attachments/192512068/192774145.png|linux_icon.png]]] Linux + [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-macosx.cocoa.x86_64.zip [[Image:attachments/192512068/211222529.png|mac_icon.png]]] Mac OS X
+
+ 
+== [[Image:attachments/192512068/211222532.png|server_48x48.png]] Gumtree SERVER ==
+
+<span style="color: rgb(0,51,102);">Supported OS: </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/EchidnaWorkbench_1.6.5-win32.win32.x86.zip [[Image:attachments/192512068/192774146.png|win_icon.png]]]<span style="color: rgb(0,51,102);"> Windows + </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-linux.gtk.x86_64.zip [[Image:attachments/192512068/192774145.png|linux_icon.png]]]<span style="color: rgb(0,51,102);"> Linux + </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-macosx.cocoa.x86_64.zip [[Image:attachments/192512068/211222529.png|mac_icon.png]]]<span style="color: rgb(0,51,102);"> Mac OS X</span>
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:200px;min-width:200px;max-width:200px;">
+
+'''Gumtree Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Echidna Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Wombat Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kowari Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Quokka Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Platypus Workbench[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus ]'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Pelican Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Taipan Workbench'''
+
+
+</div>
+<div class="columnMacro">
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/GumtreeWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/GumtreeWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/EchidnaWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/EchidnaWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/WombatWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/WombatWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/KowariWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/KowariWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/QuokkaWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/QuokkaWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/PlatypusWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/PlatypusWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/PelicanWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/PelicanWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/workbench/TaipanWorkbench-1.7.5.tar.gz tar.gz] / [[Image:attachments/192512068/229507074.png|NSIS_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/installer/TaipanWorkbenchSetup-1.7.5-win32.exe Windows Installer]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+ 
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:200px;min-width:200px;max-width:200px;">
+
+'''Gumtree Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Echidna Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Wombat Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kowari Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Quokka Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Platypus Server[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus ]'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Pelican Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Taipan Server'''
+
+
+</div>
+<div class="columnMacro">
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/GumtreeWebserver-1.7.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/EchidnaWebserver-1.7.5.tar.gz tar.gz]
+
+[[Image:attachments/192512068/229507073.png|zip_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/WombatWebserver-1.7.5.tar.gz tar.gz][http://dist.codehaus.org/gumtree/releases/1.7.1/products/webserver/GumtreeWebserver-1.7.1.zip ]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/KowariWebserver-1.7.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/GumtreeWebserver-1.7.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/PlatypusWebserver-1.7.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/GumtreeWebserver-1.7.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.7.x/products/webserver/TaipanWebserver-1.7.5.tar.gz tar.gz]
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<span>''''''''''''''''''Additional Resources:''''''''''''''''''</span>
+
+<span>''''''''''''''''''[[Image:attachments/192512068/211222535.png|update_48x48.png]] Online Update Site: http://dist.codehaus.org/gumtree/sites/platform/1.7.x/''''''''''''''''''</span>
+
+<span>''''''''''''''''''[[Image:attachments/192512068/228432879.png|zip_48x48.png]]Archived Update Side: http://dist.codehaus.org/gumtree/releases/1.7.x/repository/GumtreeRepository_1.7.5.zip''''''''''''''''''</span>
+
+<span>'''''''''''''''''''''''''''''''''[[Image:attachments/192512068/211222534.png|api_48x48.png]]''''''API Javadocs: http://dist.codehaus.org/gumtree/releases/1.7.x/javadoc/'''''''''''''''''''''''''''''''''''''''</span>
+
+
+-----
+
+<span id="Downloads-beta" class="confluence-anchor-link"></span>
+
+= Stable Release - Gumtree 1.8.5 =
+
+ 
+
+<div class="table-wrap">
+
+== [[Image:attachments/192512068/211222530.png|workbench_48x48.png]] Gumtree WORKBENCH ==
+
+Supported OS: [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/EchidnaWorkbench_1.6.5-win32.win32.x86.zip [[Image:attachments/192512068/192774146.png|win_icon.png]]] Windows + [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-linux.gtk.x86_64.zip [[Image:attachments/192512068/192774145.png|linux_icon.png]]] Linux + [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-macosx.cocoa.x86_64.zip [[Image:attachments/192512068/211222529.png|mac_icon.png]]] Mac OS X
+
+ 
+== [[Image:attachments/192512068/211222532.png|server_48x48.png]] Gumtree SERVER ==
+
+<span style="color: rgb(0,51,102);">Supported OS: </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/EchidnaWorkbench_1.6.5-win32.win32.x86.zip [[Image:attachments/192512068/192774146.png|win_icon.png]]]<span style="color: rgb(0,51,102);"> Windows + </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-linux.gtk.x86_64.zip [[Image:attachments/192512068/192774145.png|linux_icon.png]]]<span style="color: rgb(0,51,102);"> Linux + </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-macosx.cocoa.x86_64.zip [[Image:attachments/192512068/211222529.png|mac_icon.png]]]<span style="color: rgb(0,51,102);"> Mac OS X</span>
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:200px;min-width:200px;max-width:200px;">
+
+'''Gumtree Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Echidna Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Wombat Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kowari Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Quokka Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Platypus Workbench[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus ]'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Pelican Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Taipan Workbench'''
+
+''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kookaburra [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kookaburra Workbench''''''
+
+''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/bilby_-_2nd_small-angle_neutron_scattering_instrument [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Bilby Workbench''''''''''''
+
+''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/dingo [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Dingo Workbench''''''''''''''''''''''''
+
+''''''''''''''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/emu_-_high-resolution_backscattering_spectrometer [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Emu Workbench''''''''''''''''''''''''''''''''''''
+
+
+</div>
+<div class="columnMacro">
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/GumtreeWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/EchidnaWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/WombatWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/KowariWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/QuokkaWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/PlatypusWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/PelicanWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/TaipanWorkbench-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/KookaburraWorkbench-1.8.5.tar.gz tar.gz]
+
+<span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/BilbyWorkbench-1.8.5.tar.gz tar.gz]</span>
+
+<span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/DingoWorkbench-1.8.5.tar.gz tar.gz]</span></span>
+
+<span><span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/workbench/EmuWorkbench-1.8.5.tar.gz tar.gz]</span></span></span>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+ 
+
+ 
+
+ 
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:200px;min-width:200px;max-width:200px;">
+
+'''Gumtree Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Echidna Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Wombat Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kowari Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Quokka Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Platypus Server[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus ]'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Pelican Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Taipan Server'''
+
+''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kookaburra [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kookaburra '''Server'''''''''
+
+''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/bilby_-_2nd_small-angle_neutron_scattering_instrument [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Bilby '''Server'''''''''''''''
+
+''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/dingo [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Dingo '''Server'''''''''''''''''''''''''''
+
+''''''''''''''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/emu_-_high-resolution_backscattering_spectrometer [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Emu '''Server'''''''''''''''''''''''''''''''''''''''
+
+
+</div>
+<div class="columnMacro">
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/GumtreeWebserver-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/EchidnaWebserver-1.8.5.tar.gz tar.gz]
+
+[[Image:attachments/192512068/229507073.png|zip_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/WombatWebserver-1.8.5.tar.gz tar.gz][http://dist.codehaus.org/gumtree/releases/1.7.1/products/webserver/GumtreeWebserver-1.7.1.zip ]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/KowariWebserver-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/GumtreeWebserver-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/PlatypusWebserver-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/GumtreeWebserver-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/TaipanWebserver-1.8.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/KookaburraWebserver-1.8.5.tar.gz tar.gz]<span> </span>
+
+<span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/BilbyWebserver-1.8.5.tar.gz tar.gz]<span> </span></span>
+
+<span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/DingoWebserver-1.8.5.tar.gz tar.gz]<span> </span></span></span>
+
+<span><span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.8.x/products/webserver/EmuWebserver-1.8.5.tar.gz tar.gz]<span> </span></span></span></span>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+''''''''''''''''''Additional Resources:''''''''''''''''''
+
+''''''''''''''''''[[Image:attachments/192512068/211222535.png|update_48x48.png]] Online Update Site: http://dist.codehaus.org/gumtree/sites/platform/1.8.x/''''''''''''''''''
+
+''''''''''''''''''[[Image:attachments/192512068/228432879.png|zip_48x48.png]]Archived Update Side: '''''''''''''''''''''''''''''''''''''''http://dist.codehaus.org/gumtree/releases/1.8.x/repository/GumtreeRepository_1.8.5.zip'''''''''''''''''''''''''''''''''''''''''''''
+
+'''''''''''''''''''''''''''''''''[[Image:attachments/192512068/211222534.png|api_48x48.png]]''''''API Javadocs: ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''http://dist.codehaus.org/gumtree/releases/1.8.x/docs/javadoc/'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''[[Image:attachments/192512068/229704607.png]]Developer Reference: [[Image:attachments/192512068/229704609.png]] [http://dist.codehaus.org/gumtree/releases/1.8.x/docs/reference/html/gumtree.html Single Page Version] / [[Image:attachments/192512068/229704608.png]] [http://dist.codehaus.org/gumtree/releases/1.8.x/docs/reference/chunked/index.html Multi Pages Version] / [[Image:attachments/192512068/229704610.png]] [http://dist.codehaus.org/gumtree/releases/1.8.x/docs/reference/pdf/gumtree.pdf PDF version]'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+ 
+
+
+-----
+
+ 
+
+<span id="Downloads-Release1.9" class="confluence-anchor-link"></span>
+
+= Stable Release - Gumtree 1.9.5 =
+
+ 
+
+<div class="table-wrap">
+
+== [[Image:attachments/192512068/211222530.png|workbench_48x48.png]] Gumtree WORKBENCH ==
+
+Supported OS: [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/EchidnaWorkbench_1.6.5-win32.win32.x86.zip [[Image:attachments/192512068/192774146.png|win_icon.png]]] Windows + [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-linux.gtk.x86_64.zip [[Image:attachments/192512068/192774145.png|linux_icon.png]]] Linux + [http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-macosx.cocoa.x86_64.zip [[Image:attachments/192512068/211222529.png|mac_icon.png]]] Mac OS X
+
+ 
+== [[Image:attachments/192512068/211222532.png|server_48x48.png]] Gumtree SERVER ==
+
+<span style="color: rgb(0,51,102);">Supported OS: </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/EchidnaWorkbench_1.6.5-win32.win32.x86.zip [[Image:attachments/192512068/192774146.png|win_icon.png]]]<span style="color: rgb(0,51,102);"> Windows + </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-linux.gtk.x86_64.zip [[Image:attachments/192512068/192774145.png|linux_icon.png]]]<span style="color: rgb(0,51,102);"> Linux + </span>[http://dist.codehaus.org/gumtree/releases/1.6.5/products/workbench/GumTreeWorkbench_1.6.5-macosx.cocoa.x86_64.zip [[Image:attachments/192512068/211222529.png|mac_icon.png]]]<span style="color: rgb(0,51,102);"> Mac OS X</span>
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:200px;min-width:200px;max-width:200px;">
+
+'''Gumtree Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Echidna Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Wombat Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kowari Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Quokka Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Platypus Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Pelican Workbench'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Taipan Workbench'''
+
+''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kookaburra [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kookaburra Workbench''''''
+
+''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/bilby_-_2nd_small-angle_neutron_scattering_instrument [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Bilby Workbench''''''''''''
+
+''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/dingo [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Dingo Workbench''''''''''''''''''''''''
+
+''''''''''''''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/emu_-_high-resolution_backscattering_spectrometer [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Emu Workbench''''''''''''''''''''''''''''''''''''
+
+
+</div>
+<div class="columnMacro">
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/GumtreeWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/EchidnaWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/WombatWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/KowariWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/QuokkaWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/PlatypusWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/PelicanWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/TaipanWorkbench-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/KookaburraWorkbench-1.9.5.tar.gz tar.gz]
+
+<span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/BilbyWorkbench-1.9.5.tar.gz tar.gz]</span>
+
+<span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/DingoWorkbench-1.9.5.tar.gz tar.gz]</span></span>
+
+<span><span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/workbench/EmuWorkbench-1.9.5.tar.gz tar.gz]</span></span></span>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+ 
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:200px;min-width:200px;max-width:200px;">
+
+'''Gumtree Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Echidna Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Wombat Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kowari Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Quokka Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Platypus Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Pelican Server'''
+
+'''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Taipan Server'''
+
+''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kookaburra [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Kookaburra '''Server'''''''''
+
+''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/bilby_-_2nd_small-angle_neutron_scattering_instrument [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Bilby '''Server'''''''''''''''
+
+''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/dingo [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Dingo '''Server'''''''''''''''''''''''''''
+
+''''''''''''''''''''''''''''''''''''[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/emu_-_high-resolution_backscattering_spectrometer [[Image:attachments/192512068/229507076.png|info_16x16.png]]] Emu '''Server'''''''''''''''''''''''''''''''''''''''
+
+
+</div>
+<div class="columnMacro">
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/GumtreeWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/EchidnaWebserver-1.9.5.tar.gz tar.gz]
+
+[[Image:attachments/192512068/229507073.png|zip_16x16.png]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/WombatWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/KowariWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/GumtreeWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/PlatypusWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/GumtreeWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]] [http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/TaipanWebserver-1.9.5.tar.gz tar.gz]
+
+[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/KookaburraWebserver-1.9.5.tar.gz tar.gz]<span> </span>
+
+<span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/BilbyWebserver-1.9.5.tar.gz tar.gz]<span> </span></span>
+
+<span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/DingoWebserver-1.9.5.tar.gz tar.gz]<span> </span></span></span>
+
+<span><span><span>[http://dist.codehaus.org/gumtree/releases/1.7.0/products/workbench/GumtreeWorkbench_1.7.0.zip [[Image:attachments/192512068/229507073.png|zip_16x16.png]]]<span> </span>[http://dist.codehaus.org/gumtree/releases/1.9.x/products/webserver/EmuWebserver-1.9.5.tar.gz tar.gz]<span> </span></span></span></span>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+''''''''''''''''''<br />''''''''''''''''''
+
+''''''''''''''''''Additional Resources:''''''''''''''''''
+
+''''''''''''''''''[[Image:attachments/192512068/211222535.png|update_48x48.png]] Online Update Site: http://dist.codehaus.org/gumtree/sites/platform/1.9.x/''''''''''''''''''
+
+''''''''''''''''''[[Image:attachments/192512068/228432879.png|zip_48x48.png]]Archived Update Side: '''''''''http://dist.codehaus.org/gumtree/releases/1.9.x/repository/GumtreeRepository_1.9.1.zip'''''''''
+
+'''''''''''''''''''''''''''''''''[[Image:attachments/192512068/211222534.png|api_48x48.png]]''''''API Javadocs: ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''http://dist.codehaus.org/gumtree/releases/1.9.x/docs/javadoc/'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''[[Image:attachments/192512068/229704607.png]]Developer Reference: [[Image:attachments/192512068/229704609.png]] [http://dist.codehaus.org/gumtree/releases/1.9.x/docs/reference/single/gumtree.html Single Page Version] / [[Image:attachments/192512068/229704608.png]] [http://dist.codehaus.org/gumtree/releases/1.9.x/docs/reference/chunked/index.html Multi Pages Version] / [[Image:attachments/192512068/229704610.png]] [http://dist.codehaus.org/gumtree/releases/1.9.x/docs/reference/pdf/gumtree.pdf PDF version]'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+ 
+
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+<div style="border-width: 0.0px;border-color: rgb(0,0,0);color: rgb(250,250,250);max-width: 300.0px;">
+
+<div class="translate">
+
+download
+
+</div>
+
+</div>
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="margin: 0.0px;padding: 0.0px;left: 0.0px;top: 0.0px;text-align: left;display: none;z-index: 999999;background-color: transparent;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/71806/137887794.png|win_icon.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71806/137887795.png|linux_icon.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/71806/137887796.png|mac_icon.png]] (image/png)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

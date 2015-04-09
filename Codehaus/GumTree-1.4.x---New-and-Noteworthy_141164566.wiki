@@ -1,0 +1,1114 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Project-Documentations_227051820.html|Project Documentations]]</span>
+# <span>[[Gumtree-1.4.x-Documentations_135856168.html|Gumtree 1.4.x Documentations]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree 1.4.x - New and Noteworthy </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Mar 17, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+GumTree has delivered its sixth major release since version 0.2.x. This release targets many usability issues, as well as major API upgrade. Here are some of the the noteworthy thigns available in this version of GumTree:
+
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Echidna]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Wombat]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Kowari]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Quokka]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Platypus]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Pelican]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New features for Platform]]
+* [[GumTree-1.4.x---New-and-Noteworthy_141164566.html|New APIs in Platform]]
+
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Echidna" class="confluence-anchor-link"></span>'''Echidna''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Echidna dashboard'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+A new dashboard is introduced to Echidna. It provides a central view to commonly used devices and the histogram memory image. ([http://jira.codehaus.org/browse/GUMTREE-418 GUMTREE-418])<br /><br /> [[Image:attachments/141164566/141361153.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Wombat" class="confluence-anchor-link"></span>'''Wombat''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Wombat dashboard'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The Wombat dashboard is considered to be the next generation DAQ control panel. It provides quick access to commonly used devices with &quot;parental lock&quot; buttons, as well as graphical histogram memory acquisition control. ([http://jira.codehaus.org/browse/GUMTREE-101 GUMTREE-101], [http://jira.codehaus.org/browse/GUMTREE-409 GUMTREE-409])<br /><br /> [[Image:attachments/141164566/141361154.png]]<br />  
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Efficiency map perspective'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+A wombat specific data analysis perspective is created for producing the efficiency map by the processor chain. ([http://jira.codehaus.org/browse/GUMTREE-341 GUMTREE-341])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Refined reduction algorithm'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+Our newly refined reduction algorithms are now capable of:
+
+* load histogram frame by frame ([http://jira.codehaus.org/browse/GUMTREE-136 GUMTREE-136])
+* loading multiple efficiency map files ([http://jira.codehaus.org/browse/GUMTREE-342 GUMTREE-342])
+* handle temperature scan data ([http://jira.codehaus.org/browse/GUMTREE-338 GUMTREE-338])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Wizard for initialising new experiment'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The wizard provides button to open wizard for creating new experiment, together with:
+
+# acquire user information
+# create profile folder for user, all data will be stored there.
+# switch user<br /> ([http://jira.codehaus.org/browse/GUMTREE-343 GUMTREE-343])<br /><br /> [[Image:attachments/141164566/141361155.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Wombat experiment control'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The new Wombat experiment control supports running the acqusition by using visually constructed batch script.<br /><br /> [[Image:attachments/141164566/141361156.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Kowari" class="confluence-anchor-link"></span>'''Kowari''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Kowari analysis workbench'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+We have separated the Kowari analysis feature to a independent GumTree executable, known as the Kowari analysis workbench. ([http://jira.codehaus.org/browse/GUMTREE-111 GUMTREE-111])<br /><br /> [[Image:attachments/141164566/141361158.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Kowari dashboard'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The Kowari dashboard is our first attempt to provide a centralised DAQ control to the instrument users.<br /> ([http://jira.codehaus.org/browse/GUMTREE-419 GUMTREE-419])<br /><br /> [[Image:attachments/141164566/141361159.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Quokka" class="confluence-anchor-link"></span>'''Quokka''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Online data reduction'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The workflow triggered data reduction is now fully functional. ([http://jira.codehaus.org/browse/GUMTREE-346 GUMTREE-346])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''New beam stop support'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The new beamstop device is supported in GumTree as well as in the workflow script. ([http://jira.codehaus.org/browse/GUMTREE-105 GUMTREE-105])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Workflow time estimation'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The Quokka workflow can automatically estimate the time it takes to complete an experiment. In the case of monitor count acquisition, it will use the curren beam monitor rate for calculation.<br /> ([http://jira.codehaus.org/browse/GUMTREE-107 GUMTREE-107], [http://jira.codehaus.org/browse/GUMTREE-406 GUMTREE-406])<br /><br /> [[Image:attachments/141164566/141361160.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Interactive Quokka alignment commands'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The Quokka alignment commands can now print immediate status report to the users. ([http://jira.codehaus.org/browse/GUMTREE-411 GUMTREE-411])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Quokka dashboard'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The new Quokka dashboard is a powerful tool for configuring the instrument. This dashboard encapsulates useful SICS features so that most DAQ tasks can be performed in a single screen. ([http://jira.codehaus.org/browse/GUMTREE-430 GUMTREE-430])<br /><br /> [[Image:attachments/141164566/141361161.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Platypus" class="confluence-anchor-link"></span>'''Platypus''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Platypus dashboard'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The new Platypus dashboard is a partial mockup to the existing Platypus [http://dav1-platypus.nbi.ansto.gov.au/Platypus%20bootcamp.pdf FIZZY] software. It uses interactive animation to show the movement of Platypus slit packages. ([http://jira.codehaus.org/browse/GUMTREE-429 GUMTREE-429])<br /><br /> [[Image:attachments/141164566/141361162.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Pelican" class="confluence-anchor-link"></span>'''Pelican''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Pelican workbench'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+[http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican Pelican] is a new member of the GumTree family. While the instrument is still under construction, the first version of its DAQ workbench is ready for commissioning use.<br /> ([http://jira.codehaus.org/browse/GUMTREE-97 GUMTREE-97])<br /><br /> [[Image:attachments/141164566/141361163.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-Platform" class="confluence-anchor-link"></span>'''Platform''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Jython scripting support'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+Jython is the Java implementation of the Python language. It integrates seemlessly with Java API, and works for multiple OS platforms. GumTree will gradually switch from cPython to Jython, in order to provide better out-of-box user experience (that is, no additional installation of cPython). ([http://jira.codehaus.org/browse/GUMTREE-130 GUMTREE-130])<br /><br /> [[Image:attachments/141164566/141361164.jpg]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''New Windows installers'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The GumTree website provides Windows installers for all instrument specific GumTree applications. See our [[Downloads_71806.html|download page]] for further details. ([http://jira.codehaus.org/browse/GUMTREE-135 GUMTREE-135])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Plotting package enhancement'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+New enhancements for our plotting package includes:
+
+* Strip plot for patternset data. ([http://jira.codehaus.org/browse/GUMTREE-340 GUMTREE-340])
+* Mouse wheel input support for 1D plot. ([http://jira.codehaus.org/browse/GUMTREE-404 GUMTREE-404])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Upgraded TCL editor'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The embedded TCL editor within GumTree has been switched to [http://www.eclipse.org/dltk/ Eclipse Dynamic Languages Toolkit (DLTK)]. The new TCL editor is more than just a syntax highlighter; it provides standard TCL code completion and syntax checking. ([http://jira.codehaus.org/browse/GUMTREE-415 GUMTREE-415])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''SICS table tree improvement'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+Few minor visual improvements for the table tree are introduced in this version. ([http://jira.codehaus.org/browse/GUMTREE-104 GUMTREE-104])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''New SICS batch buffer viewer'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+A new batch buffer viewer is developed to replace our existing batch control viewer. This viewer contains a buffer queue to allow running multiple batch script in FIFO order. It also provides instant execution feedback, validation, instrument ready check, and reconnect ability. ([http://jira.codehaus.org/browse/GUMTREE-134 GUMTREE-134])<br /><br /> [[Image:attachments/141164566/141361167.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+== <span id="GumTree1.4.x-NewandNoteworthy-API" class="confluence-anchor-link"></span>'''API''' ==
+
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Update to Eclipse 3.5'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+Code base has been upgraded to the latest Eclipse 3.5 release. Developers can now take the benefit of new APIs and components from the Eclipse ecosystem, like Equinox OSGi and P2 provisioning platform.([http://jira.codehaus.org/browse/GUMTREE-119 GUMTREE-119])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Generic viewer for algorithms'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+Generic SWT components are introduced to present the algorithm processors, without using the Kakadu framework. ([http://jira.codehaus.org/browse/GUMTREE-345 GUMTREE-345])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Data access API'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The data access API follows the [http://en.wikipedia.org/wiki/Representational_State_Transfer ReST] resource oriented architectural style to access resources that are available to the system. Together with the service oriented approach provided by OSGi, they have changed that way that we program software. Currently GumTree supports data access with SICS proxy, local file system, http, OSGi service registry and scripting engine. Most SICS device related widgets are binded with this data access API for value update, and hence they are completely decoupled from the SICS proxy controller API. The potential of the ReST approach is discussed in [http://docs.codehaus.org/download/attachments/71800/157.ppt?version=1&modificationDate=1246496306416 this presentation]. ([http://jira.codehaus.org/browse/GUMTREE-99 GUMTREE-99], [http://jira.codehaus.org/browse/GUMTREE-103 GUMTREE-103], [http://jira.codehaus.org/browse/GUMTREE-358 GUMTREE-358], [http://jira.codehaus.org/browse/GUMTREE-376 GUMTREE-376])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''2nd generation dashboard'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The dashboard component has been completely redesigned to support custom layout and component injection (widget can be a normal SWT widget or Javabean, without extending the dashboard API). It also provides cross communication between widgets, so individual widget can response with other widgets' events. ([http://jira.codehaus.org/browse/GUMTREE-98 GUMTREE-98], [http://jira.codehaus.org/browse/GUMTREE-155 GUMTREE-155])<br /><br /> [[Image:attachments/141164566/141361168.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Local persistence support'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+GumTree provides local persistence support via the embedded [http://www.db4o.com db4o] object database. The perssistence support is an OSGi service, which allows developers to persist data like a hash map. See [[Persistence-Service_136675804.html|Persistence Service]] for further API usage. ([http://jira.codehaus.org/browse/GUMTREE-355 GUMTREE-355])
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''GumTree Data Model refactoring'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The data model has been cleaned up and re-designed. This new API will form the basis of our new data model collaboration with other major beamline facilities. The developer note can be found in [[GumTree-Data-Model_141623313.html|GumTree Data Model]]. ([http://jira.codehaus.org/browse/GUMTREE-142 GUMTREE-142])<br /><br /> [http://jira.codehaus.org/secure/thumbnail/47869/47869_Components.png [[Image:http://jira.codehaus.org/secure/thumbnail/47869/47869_Components.png]]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''JavaFX integration'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+JavaFX is an amazing Java technology to create interactive graphical user interface. GumTree has now successfully integrated with the JavaFX runtime, so developers can embedded any pre-compiled JavaFX scripts inside SWT. Although scripting support for JavaFX is unavailable for GumTree due to a known issue in JavaFX 1.2, we hope it will be fixed once a newer JavaFX version is ready. See [[Using-JavaFX-in-GumTree_139166243.html|Using JavaFX in GumTree]] for how to develop JavaFX within GumTree. ([http://jira.codehaus.org/browse/GUMTREE-428 GUMTREE-428])<br /><br /> [[Image:attachments/141164566/141361165.jpg]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Extensible workflow editor'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+The workflow editor is re-coded to allow extension and modification, for example, developers can embed additional workflow control panel via the API. The component over inheritance design pattern increase the reusability of our software. See [[Workflow-Viewer_138773144.html|Workflow Viewer]] for programming examples. ([http://jira.codehaus.org/browse/GUMTREE-102 GUMTREE-102])<br /><br /> [[Image:attachments/141164566/141361166.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:150px;min-width:150px;max-width:150px;">
+
+'''Automated Javadoc generation'''
+
+
+</div>
+<div class="columnMacro" style="width:20px;min-width:20px;max-width:20px;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+Javadoc generation is now automated in our build system. It is now publicly available under http://gumtree.codehaus.org/javadoc/gumtree/r1.4/.
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361153.png|EchidnaDashboard.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361154.png|Wombat dashboard.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361155.png|WombatUserDialog.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361157.png|WombatDAQ.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361156.png|WombatDAQ.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361158.png|KowariAnalysis.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361159.png|KowariDashboard.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361160.png|QuokkaEstimate.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361161.png|QuokkaDashboard.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361162.png|PlatypusDashboard.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361163.png|PelicanLogin.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361164.jpg|imgres.jpg]] (image/jpeg)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361165.jpg|javafx_logo_color_1.jpg]] (image/jpeg)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361166.png|WorkflowComposer.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361167.png|BatchBufferViewer.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/141164566/141361168.png|DashboardExample.png]] (image/png)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

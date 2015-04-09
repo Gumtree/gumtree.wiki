@@ -1,0 +1,134 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+# <span>[[GumTree-Developer-Guide_135856218.html|GumTree Developer Guide]]</span>
+# <span>[[Introduction_135856322.html|Introduction]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Developer Learning Guide </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Mar 03, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+=== Introduction ===
+
+Learning to develop GumTree can be a challenge because of the intrinsic complexity from the Eclipse RCP technology. To start developing in GumTree, programmers require the basic understanding of Eclipse RCP and SWT. This page lists out some useful resources for new comers to understand the fundamental technologies of GumTree.
+
+Learning Track: Java -&gt; Eclipse -&gt; GumTree
+
+=== 1. Java &amp; Object Oriented Programming &amp; Software Developing Basic ===
+
+If you are new to Java, it is better to start by reading a Java introductory book or go to the Sun's official Java tutorial website: http://java.sun.com/docs/books/tutorial/. Usually those references can also introduce the concept of object oriented programming (OOP) because it is the foundation of Java. There are few books for OOP such as:
+
+* [http://www.headfirstlabs.com/books/hfooad/ Head First Design Patterns]
+* [http://www.amazon.com/Code-Complete-Practical-Handbook-Construction/dp/0735619670/ref=sr_1_1?ie=UTF8&s=books&qid=1257470057&sr=1-1 Code Complete]
+* [http://www.amazon.com/Applying-UML-Patterns-Introduction-Object-Oriented/dp/0131489062 Applying UML and Patterns] (Advanced)
+
+Software developing can be both a craft and engineering. Although you are free to create software in any way you want, or even go beyond your imagination, it is usually good to follow some practices to make your life easy and efficient.
+
+* [http://www.amazon.com/Pragmatic-Programmer-Journeyman-Master/dp/020161622X/ref=sr_1_3?ie=UTF8&s=books&qid=1257470057&sr=1-3 The Pragmatic Programmer: From Journeyman to Master]
+* [http://www.amazon.com/Rapid-Development-Taming-Software-Schedules/dp/1556159005/ref=sr_1_2?ie=UTF8&s=books&qid=1257470057&sr=1-2 Rapid Development]
+
+=== 2. Eclipse Rich Client Platform ===
+
+Eclipse is a fantastic platform to build a Java based rich client application. It offers many frameworks that are usually difficult to find in other application platform. Complexity always comes with the trade off of learning curve. Because the Eclipse technology is so huge, new users may always find it difficult to start developing in Eclipse. As a start, we recommend some books on Eclipse RCP:
+
+* [http://www.amazon.com/Eclipse-Rich-Client-Platform-Applications/dp/0321334612/ref=sr_1_3?ie=UTF8&s=books&qid=1257466691&sr=8-3 Eclipse Rich Client Platform: Designing, Coding, and Packaging Java(TM) Applications]
+* [http://www.amazon.com/Eclipse-Plug-ins-3rd-Eric-Clayberg/dp/0321553462/ref=sr_1_5?ie=UTF8&s=books&qid=1257466691&sr=8-5 Eclipse Plug-ins]
+
+There are also large amount of online Eclipse resources available for free (first development resource: http://www.eclipse.org/community/ and past EclipseCon tutorials like: http://www.eclipsecon.org/2006/Sub.do?id=all&type=tutorial). Here we introduce some references to kick start the learning process, organised in a step by step way:
+
+* 1. Learn to use Eclipse IDE
+* 2. Eclipse Plug-in Architecture
+* 3. Learn to use Eclipse Plug-in Development Environment (PDE)
+* 4. Eclipse Platform Architecture Overview
+** http://publib.boulder.ibm.com/infocenter/ieduasst/rtnv1r0/index.jsp?topic=/com.ibm.iea.rdte/rdte/1.0/RDTE.html
+* 5. Eclipse Rich Client Platform (RCP) Overview
+** http://www.eclipsecon.org/2005/presentations/EclipseCon2005_Tutorial26Final.pdf
+** http://eclipsezilla.eclipsecon.org/php/attachment.php?bugid=167
+* 6. Learn to develop minimal Eclipse RCP application with PDE
+* 7. SWT
+** http://www.eclipsecon.org/2005/presentations/EclipseCon2005_Tutorial5.pdf
+* 8. JFace
+* 9. Create custom view
+* 10. Eclipse workbench concept and components (menu, action, command, perspective)
+** http://www.eclipsecon.org/2005/presentations/EclipseCon2005_Tutorial2.pdf
+** http://www.eclipsecon.org/2005/presentations/EclipseCon2005_Tutorial20.pdf
+** http://www.eclipsecon.org/2007/index.php?page=sub/&id=3674
+* 11. Eclipse editor and workspace resource framework API
+* 12. Eclipse dialog and wizard API
+* 13. Eclipse preference API
+* 14. Eclipse help system
+* 15. Eclipse RCP branding, feature, update and application export
+* 16. Eclipse core API (concurrency jobs, adapter, data binding, etc)
+* 17. Eclipse UI API (forms, presentation, etc)
+* 18. Learn to define Eclipse extension points and to use extension registry
+** http://www.eclipsecon.org/2005/presentations/EclipseCon2005_Tutorial1.pdf
+* 19. Equinox OSGi (service registry, declarative service, etc)
+
+Those topics above will cover the basic Eclipse APIs used in GumTree. However, the whole Eclipse ecosystem goes beyond the level of general application framework, as it covers areas like modeling, server communication, report generation, and parallel / Grid access. You may find the following advanced topics useful:
+
+* PDE headless build
+* Equinox P2 provisioning system
+* Server side equinox
+* Eclipse model framework
+* Eclipse graphical editor framework
+* BIRT reporting tools
+
+There are commercial courses available for Eclipse RCP development, for example:
+
+* http://www.eclipseplugincentral.com/Services-index-req-viewcatlink-cid-1.html
+* http://www.eclipseuniversity.org/rcp_develop_app.htm
+* http://www.avantsoft.com/courses.aspx?ID=200&cid=OS-EclipseRCP
+* http://www.avantsoft.com/courses.aspx?ID=200&cid=OS-Eclipseplugin
+* http://www.modumind.com/rcp-training/
+* http://www.eclipse.org/community/training/Advanced_RCP_Course.pdf
+
+=== 3. GumTree Framework ===
+
+* 1. GumTree Workbench API
+* 2. GumTree Core API
+* 3. GumTree Data Model
+* 4. Kuranda Plotting
+* 5. Scripting API
+* 6. Dashboard API
+* 7. Workbench API
+* 8. SICS Apater
+* 9. Cicada and Kakadu
+* 10. Deployment model
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

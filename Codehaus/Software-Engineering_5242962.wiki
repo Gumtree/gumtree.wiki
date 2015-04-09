@@ -1,0 +1,177 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Developer-References_227051824.html|Developer References]]</span>
+# <span>[[Developer-Resources_71660.html|Developer Resources]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Software Engineering </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on May 25, 2012
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= General =
+
+=== References ===
+
+* [http://hyperpolyglot.org/ Programming Language Reference Sheets]
+* [http://www.cheat-sheets.org/ Cheat-Sheets.org]
+
+=== Presentations ===
+
+* [http://jazoon.com/Portals/0/Content/slides/tu_a5_1740-1830_henney_keynote.pdf 97 things every programmer should know] - JAZOON 2010 keynote
+
+=== Articles ===
+
+* [http://architects.dzone.com/articles/an-introduction-software-facto An Introduction to Software Factories]
+* [http://effectize.com/become-coolest-programmer 89 Ways for You to Become the Greatest Developer in the World]
+* [http://www.rsriley.com/software-articles/design-a-development/49-the-four-pillars-of-maintainable-software The Maintainable Software Mindset]<br /> The Four Pillars:<br /> 1. KISS - KEEP IT SIMPLE STUPID<br /> 2. YAGNI - YOU AREN'T GOING TO NEED IT<br /> 3. DRY - DON'T REPEAT YOURSELF<br /> 4. STAY ORGANIZED
+* [http://techdistrict.kirkk.com/2009/09/08/eliminate-architecture/ Eliminate Architecture]<br /> &quot;The best way to deal with architecture is to eliminate it.&quot;
+* [http://techdistrict.kirkk.com/2009/08/13/modularity-by-example/ Modularity by Example]
+* [http://javapulse.net/2010/06/18/lean-architecture-approach-to-architectural-improvements/ Lean Architecture: approach to architectural improvements]
+* [http://blog.xebia.com/2010/04/23/the-three-cs-of-architecture/ The Three C’s of architecture]
+* [http://www.pmnote.com/project-management/2010/06/11/6-practices-for-successful-software-development-project/ 6 Practices For Successful Software Development Project]
+* [http://www.rackspacecloud.com/blog/2009/11/09/nosql-ecosystem/ NoSQL Ecosystem]
+* [http://www.uxbooth.com/blog/8-must-see-ux-diagrams/ 8 Must-see UX Diagrams]
+
+ 
+
+
+-----
+
+= Methodology =
+
+=== Agile ===
+
+* [http://www.methodsandtools.com/archive/archive.php?id=70 Creating an Agile Environment]
+* [http://www.whattofix.com/blog/archives/2010/09/agile-ruined-my.php Agile Ruined My Life]
+* [http://agile.dzone.com/news/top-100-agile-books-edition Top 100 Agile Books (Edition 2011)]
+
+=== Scrum ===
+
+* [http://www.mountaingoatsoftware.com/scrum Introduction to Scrum---An Agile Process]
+
+=== Unified Process ===
+
+* [http://www.methodsandtools.com/archive/archive.php?id=69 OpenUP -The Best of Two Worlds]
+
+=== Software Configuration Management ===
+
+* [http://www.accurev.com/product/docs/SCMBranchingModels1.pdf The Importance of Branching Models in SCM]
+
+ 
+
+
+-----
+
+ 
+
+= People =
+
+* [http://java.dzone.com/articles/when-good-developers-go-bad When Good Developers Go Bad]
+* [http://stevenbenner.com/2010/07/the-5-types-of-programmers/ The 5 types of programmers]
+
+ 
+
+
+-----
+
+= Software Architecture =
+
+==== General ====
+
+* [http://blogs.lessthandot.com/index.php/Architect/IntegrationArchitecture/the-evolution-of-systems-integration The Evolution of Systems Integration]
+* [http://agilesoftwaredevelopment.com/blog/jurgenappelo/2nd-law-software-development The 2nd Law of Software Development]
+* [http://www2.computer.org/portal/web/buildyourcareer/fa035 Frequently Forgotten Fundamental Facts about Software Engineering]
+* [http://hinchcliffe.org/archive/2009/03/17/16712.aspx 10 Must-Know Topics For Software Architects In 2009]
+* [http://www.methodsandtools.com/archive/archive.php?id=85 When Good Architecture Goes Bad] - Talks about software erosion
+* [http://silverlighthack.com/post/2011/02/27/IaaS-PaaS-and-SaaS-Terms-Explained-and-Defined.aspx IaaS, PaaS and SaaS Terms Clearly Explained and Defined]
+
+==== Books ====
+
+* [http://www.aosabook.org/en/index.html The Architecture of Open Source Applications]
+
+==== Architecture Style ====
+
+===== REST =====
+
+* [http://architects.dzone.com/news/common-rest-design-pattern Common REST Design Pattern]
+* [http://izuzak.wordpress.com/2010/04/03/why-understanding-rest-is-hard-and-what-we-should-do-about-it-systematization-models-and-terminology-for-rest/ Why understanding REST is hard and what we should do about it – systematization, models and terminology for REST]
+* [http://www.slideshare.net/outerthought/devoxx-2010-lab-rest-in-java Devoxx 2010 LAB: ReST in Java]
+
+
+-----
+
+=== Software Design ===
+
+==== Design Pattern ====
+
+* [http://www.oodesign.com/ Design Patterns]
+* [http://balusc.blogspot.com/2010/04/examples-of-gof-design-patterns.html Real world Java examples of GoF design patterns]
+
+==== Data, Context, and Interaction (DCI) ====
+
+* [http://en.wikipedia.org/wiki/Data,_Context,_and_Interaction Data, Context, and Interaction (Wikipedia)]
+* [http://www.artima.com/articles/dci_vision.html The DCI Architecture: A New Vision of Object-Oriented Programming] - original article by the inventor of DCI (Trygve Reenskaug).
+* [http://www.maxant.co.uk/download.jsp?uid=8 DCI Cheat Sheet] - see also http://www.maxant.co.uk/whitepapers.jsp
+* [http://www.qi4j.org/ Qi4j] - Java framework for DCI
+* [http://blog.symbian.org/2009/11/11/not-your-grandfathers-oo-data-context-interaction/ Not Your Grandfather’s OO: Data Context Interaction]
+* [http://www.semanticarch.com/wordpress/?p=524 DCI (Data, Context and Interaction), Traits, Roles] - collection of articles on DCI
+* [http://qconlondon.com/dl/qcon-london-2010/slides/JimO.Coplien_TheDCIArchitectureLeanAndAgileAtTheCodeLevel.pdf The DCI Architecture] - presentation by the contributor of DCI (James O. Coplien)
+
+
+-----
+
+=== UML Modeling ===
+
+==== Articles ====
+
+* [http://www.developer.com/article.php/1553851 UML Overview (2002)]
+
+
+-----
+
+=== User Interface Design ===
+
+* [http://spyrestudios.com/diving-into-the-user-interface-with-fundamental-questions/ Diving Into The User Interface With Fundamental Questions]
+
+<div style="background-color: transparent;top: 0.0px;left: 0.0px;z-index: 999999;text-align: left;display: none;padding: 0.0px;margin: 0.0px;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

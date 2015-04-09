@@ -1,0 +1,308 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Project Information </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Jan 17, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== GumTree is ===
+
+* a cross-platform '''scientific workbench'''
+* a front-end for '''instrument control''' and '''data analysis'''
+* an '''open source''' Eclipse Rich Client Platform project
+* an '''OGSi enabled middleware server''' to provide centralised access to the instrument system
+
+GumTree lowers the barrier between users and complex instrument hardwares. It aims to provide a single entry point to all supporting infrastructures that are required for performing scientific experiment.
+
+
+</div>
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887786.jpg]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887784.png]]
+
+
+</div>
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Instrument Control Frontend ===
+
+GumTree provides user friendly graphical interference to communicate and monitor the hardware via the instrument control system. The current supported control system is the [http://lns00.psi.ch/ SINQ Instrument Control Software] from PSI. Support for other popular control system such as [http://www.esrf.eu/Infrastructure/Computing/tango TANGO] and [http://www.aps.anl.gov/epics/ EPICS] are under construction.
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Data Analysis Suite ===
+
+GumTree integrates instrument control as well as data analysis feature into a single application. The data analysis suite can be used as a standalone tool, or embedded into the experiment logic. This enable users to perform live data processing, as an important tool evaluate data quality during an experiment. GumTree provides data analysis API such as common data model, error propagation, 1D/2D visualisation, and XML based processor framework to chain up analysis code blocks into a reduction algorithm.
+
+
+</div>
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887787.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887788.png]]
+
+
+</div>
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Scripting Ability ===
+
+GumTree uses the Java scripting API (JSR-223) to allow a number of scripting languages interacting with the GumTree at runtime, for example, users can combine instrument control and data analysis features in a single script. Since GumTree is built on top of the Eclipse IDE platform, users can embed existing scripting IDE plug-ins to provide code editing and auto completion.
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Experiment Workflow ===
+
+Workflow is a new way of automating a combination of taskes in a graphical manner. It is sometimes referred as visual scripting, or service mashup. Like scripting, a workflow can integrate different kinds of task like instrument control and data processing, and execute as automation.
+
+
+</div>
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887789.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887791.png]]
+
+
+</div>
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Connectivity ===
+
+The vision of GumTree is to provide a single entry point for users to interact with various services that are available in the instrument newtork. Usually a network provides access to instrument control system, database, portal system, data archive system, or even grid/cloud infrastructure for high performance computing. Via the plug-in architecture, developers can easily provides their system connectors and those available as services to the rest of the GumTree system.
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Application Framework ===
+
+GumTree is also a generic framework for building desktop applications. All features are designed to be highly reusable and packaged as individual components. Developers can take part of GumTree and embed to their own Eclipse Rich Client Platform or OSGi based application.
+
+
+</div>
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887790.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887792.png]]
+
+
+</div>
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Server Side ===
+
+GumTree can be run as a server process to service external web clients. The GumTree is equipped with ReSTful web service which promotes better integration with other Web 2.0 internet applications.
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:55%;min-width:55%;max-width:55%;">
+
+=== Open Source Technology ===
+
+GumTree is open source and is backed by a number of powerful and popular open source technologies for cost effectiveness. This also means developers can modify and redistribute any part GumTree for their own use.
+
+
+</div>
+<div class="columnMacro" style="width:45%;min-width:45%;max-width:45%;">
+
+[[Image:attachments/124059816/137887782.png]]
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887782.png|WordClouds.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887783.png|sidebar.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887785.png|Workbench.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887784.png|Workbench.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887786.jpg|BestOpenSourceRCP.jpg]] (image/jpeg)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887787.png|Kakadu.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887788.png|Scripting.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887789.png|Workflow.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887790.png|Architecture.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887791.png|System Abstraction.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/124059816/137887792.png|QuokkaWeb.png]] (image/png)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

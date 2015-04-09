@@ -1,0 +1,133 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Project-Documentations_227051820.html|Project Documentations]]</span>
+# <span>[[Gumtree-1.5.x-Documentations_135856211.html|Gumtree 1.5.x Documentations]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree 1.5.x Project Plan </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Nov 29, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= <span style="text-decoration: underline;">Introduction</span> =
+
+This document lays out the development priorities and plans for the GumTree software version 1.5. The aim of this plan is to provide an overview of works that are committed in the current development iteration cycle. This is a living document and is subject to change based on the project priority.
+
+The overall theme for version 1.5.0 is stability over new features. The aim is to provide a more stable software, clean UI, and no new UI surprise for the users. A number of infrastructural tasks, including investigation on new visualisation and GumTree middleware support, will run in background. Those new features will be included as preview, but generally not available for production use.
+
+= <span style="text-decoration: underline;">Release Schedule</span> =
+
+The deployment date of GumTree software for individual instrument is depended upon reactor cycle and instrument maintenance schedule. However, the release date for the GumTree Platform (or the base NBI target for development) should be fixed, so that the development process is agile (with short iteration) and predictable.
+
+At the end each final release, a change log and brief new feature description must be supplied with the artifacts. After each iteration, a new target will be produced for internal development use, and all developers need to sync with this latest target. Developers will need to meet together for quick briefing on the new features introduced in each iteration.
+
+Each release is set to 4 months long, with 1 week planning, four 3 week long iteration, and 3 week endgame (final integration test, documentation and release work). All phases may be adjustable to fit operation needs, but we usually do not encourage this.
+
+'''Planning:''' 26th April 2010 - 30th April 2010 (1 week)<br /> '''Iteration 0:''' 3rd May 2010 - 21st May 2010 (3 week) - version 1.5.0<br /> '''Iteration 1:''' 24th May 2010 - 18th June 2010 (4 week) - version 1.5.1<br /> '''Iteration 2:''' 21st June 2010 - 9th July 2010 (3 week) - version 1.5.2<br /> '''Iteration 3:''' 12th July - 6th August 2010 (4 week) - version 1.5.3<br /> '''Iteration 4:''' 9th August 2010 - 3rd September 2010 (4 week) - version 1.5.4 (aim for production-ready)<br /> '''Endgame:''' 6th September 2010 - 24th September 2010 (3 week) - version 1.5.5 (official 1.5.x release)
+
+= <span style="text-decoration: underline;">Instrument Specific Themes</span> =
+
+An instrument theme is a high level task description on what use requirement we need to fulfil for this release of GumTree. Those requirements come from instrument scientists meeting, instrument maintenance jobs (software bug fixes), and refactoring tasks for making software maintainable.
+
+=== Echidna ===
+
+* '''Echidna user guide.''' ([http://jira.codehaus.org/browse/GUMTREE-344 GUMTREE-344])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+* '''UI improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-332 GUMTREE-332], [http://jira.codehaus.org/browse/GUMTREE-397 GUMTREE-397], [http://jira.codehaus.org/browse/GUMTREE-478 GUMTREE-478]) [[Image:attachments/136675931/183730178.gif]]
+
+* '''Scan alignment task.''' ([http://jira.codehaus.org/browse/GUMTREE-389 GUMTREE-389])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Wombat ===
+
+* '''Wombat user guide integration.''' ([http://jira.codehaus.org/browse/GUMTREE-534 GUMTREE-534])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Kowari ===
+
+* '''Experiment UI improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-465 GUMTREE-465], [http://jira.codehaus.org/browse/GUMTREE-510 GUMTREE-510], [http://jira.codehaus.org/browse/GUMTREE-626 GUMTREE-626])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Quokka ===
+
+* '''Multi-sample workflow improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-383 GUMTREE-383], [http://jira.codehaus.org/browse/GUMTREE-512 GUMTREE-512])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Platypus ===
+
+* '''Platypus web status page.''' ([http://jira.codehaus.org/browse/GUMTREE-570 GUMTREE-570])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+=== Pelican ===
+
+No scheduled plan for Pelican in this version.
+
+=== NESCA ===
+
+No scheduled plan for NESCA in this version.
+
+= <span style="text-decoration: underline;">Generic Component Themes</span> =
+
+=== GumTree Platform ===
+
+* '''Notification API.''' ([http://jira.codehaus.org/browse/GUMTREE-400 GUMTREE-400])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Runtime improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-456 GUMTREE-456], [http://jira.codehaus.org/browse/GUMTREE-459 GUMTREE-459], [http://jira.codehaus.org/browse/GUMTREE-497 GUMTREE-497])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Better Jython support.''' This includes code completion and making Jython as the default scripting engine for GumTree. ([http://jira.codehaus.org/browse/GUMTREE-367 GUMTREE-367])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Loading improvement for workbench.''' ([http://jira.codehaus.org/browse/GUMTREE-455 GUMTREE-455])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Remote Service Support.''' ([http://jira.codehaus.org/browse/GUMTREE-555 GUMTREE-555])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''New AWT based visualisation engine.''' ([http://jira.codehaus.org/browse/GUMTREE-600 GUMTREE-600])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+= <span style="text-decoration: underline;">Infrastructure Themes</span> =
+
+=== Cross Cutting ===
+
+* '''Code clean up.''' ([http://jira.codehaus.org/browse/GUMTREE-457 GUMTREE-457], [http://jira.codehaus.org/browse/GUMTREE-498 GUMTREE-498], [http://jira.codehaus.org/browse/GUMTREE-532 GUMTREE-532])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''JMX monitoring.''' ([http://jira.codehaus.org/browse/GUMTREE-569 GUMTREE-569], [http://jira.codehaus.org/browse/GUMTREE-529 GUMTREE-529])[[Image:images/icons/emoticons/check.png|(tick)]]
+* '''Build automation for server product.''' ([http://jira.codehaus.org/browse/GUMTREE-463 GUMTREE-463])[[Image:images/icons/emoticons/check.png|(tick)]]
+
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/136675931/183730178.gif|check.gif]] (image/gif)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

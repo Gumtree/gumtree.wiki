@@ -1,0 +1,117 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Developer-References_227051824.html|Developer References]]</span>
+# <span>[[Developer-Resources_71660.html|Developer Resources]]</span>
+# <span>[[Eclipse-Resources_5242954.html|Eclipse Resources]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Equinox OSGi </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Mar 20, 2011
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+=== OSGi / Equinox OSGi ===
+
+==== Presentations ====
+
+* [http://jazoon.com/en/conference/presentationdetails.html?type=sid&detail=7120 OSGi and Java Modularity]
+* Experience of JBoss ESB OSGi migration from JavaOne 2008 - [http://www.jboss.org/file-access/default/members/default/freezone/presentations/JavaOne2008_DevelopingSOAappsOSGi.pdf Developing Service-Oriented Architecture Applications with OSGi]
+
+==== Articles ====
+
+* [http://dsonline.computer.org/portal/site/dsonline/menuitem.9ed3d9924aeb0dcd82ccc6716bbe36ec/index.jsp?&pName=dso_level1&path=dsonline/2008/03&file=x1dia.xml&xsl=article.xsl& Enhancing Residential Gateways: A Semantic OSGi Platform]
+* [http://osgi.mjahn.net/2009/04/02/the-myth-of-software-reuse/ The myth of software reuse]
+* [http://neilbartlett.name/blog/osgi-articles/ Getting Started with OSGi]
+* [http://www.eclipsezone.com/articles/extensions-vs-services/ A Comparison of Eclipse Extensions and OSGi Services]
+* [http://www.eclipsezone.com/eclipse/forums/t93976.rhtml Starting Equinox from a Java]Wiki Markup[http://www.eclipsezone.com/eclipse/forums/t93976.rhtml application]
+* [http://www.eclipsezone.com/eclipse/forums/t97259.rhtml Access restrictions on Jars]
+* [http://www.eclipse.org/equinox/server/ Server-Side Equinox]
+* [http://www.db4o.com/OSGi/Default.aspx?AspxAutoDetectCookieSupport=1 db4o: Persistence for OSGi Solutions]
+* [http://www.podtech.net/home/3408/osgi-on-the-server-side-eclipse-europa-equinox-demo OSGi on the Server-side: Eclipse Europa Equinox Demo]
+* [http://wiki.eclipse.org/Google_Web_Toolkit_and_Equinox Google Web Toolkit and Equinox]
+* [http://sourceforge.net/projects/sse-examples Equinox Server-side Examples Community]
+* [http://www2.osgi.org/wiki/uploads/Conference/OSGiBestPractices.pdf OSGi Best Practices]
+* [http://www.eclipsezone.com/eclipse/forums/t99588.html Using Log4J in Eclipse Equinox/OSGi]
+* [http://litrik.blogspot.com/2007/08/secrets-of-bundle-nativecode.html Secrets of Bundle-NativeCode]
+* [http://www.eclipsezone.com/eclipse/forums/t101557.rhtml Using getResourceAsStream() versus bundle.getEntry()]
+* [http://coderthoughts.blogspot.com/2007/11/osgi-services-for-dynamic-applications.html OSGi Services for Dynamic Applications (I)]
+* [http://coderthoughts.blogspot.com/2007/11/osgi-services-for-dynamic-applications_30.html OSGi Services for Dynamic Applications (II)]
+* [http://coderthoughts.blogspot.com/2007/12/osgi-services-for-dynamic-applications.html OSGi Services for Dynamic Applications (III)]
+* [http://coderthoughts.blogspot.com/2007/12/osgi-services-for-dynamic-applications_03.html OSGi Services for Dynamic Applications (IV)]
+* [http://www.eclipse.org/equinox/server/http_writing_application.php Writing a bundle-based server application]
+* [http://coderthoughts.blogspot.com/2008/03/using-jersey-jsr311-inside-osgi-with.html Using Jersey (JSR311) inside OSGi with Spring-DM]
+* [http://www.eclemma.org/research/instrumentingosgi/index.html Instrumenting OSGi Bundles Through Equinox Adaptor Hooks]
+* [http://www.theserverside.com/tt/articles/article.tss?l=WhiteboardForOSGi The Whiteboard Pattern for OSGi]
+* [http://martinlippert.blogspot.com/2008/07/dependency-injection-for-extensions.html Dependency Injection for Extensions, Third Edition]
+* [http://code9.com/2008/08/20/osgi-on-an-iphone/ OSGi on an iPhone]
+* [http://spring.datenkollektiv.de/2009/05/18/1242674520000.html Adding an OSGi command (Equinox)] shows how to add a new commands to equinox via Spring-DM
+* [http://eclipsesource.com/blogs/2009/09/15/osgi-eventadmin/ OSGi EventAdmin]
+* [http://philondev.blogspot.com/2010/02/servicerunnable-easier-use-of-osgi.html ServiceRunnable - Easier use of OSGi service trackers] - tips on using the service tracker.
+* [http://techdistrict.kirkk.com/2010/05/03/ecosystems-modularity-osgi/ Ecosystems, Modularity, &amp; OSGi] - study on the impact of platform.
+* [http://techdistrict.kirkk.com/2010/04/15/osgi-complexity-is-not-the-problem/ OSGi: Complexity is NOT the Problem] - discusses the benefits and long term value of the OSGi technology.
+* [http://njbartlett.name/2011/02/09/uses-constraints.html Solving OSGi &quot;Uses&quot; Constraint Violations]
+
+=== Server Side ===
+
+==== Presentations ====
+
+* [http://www.slideshare.net/eclipseguru/building-serverside-eclipse-based-web-applications-2010 Building Server-Side Eclipse based web applications 2010]
+
+==== Articles ====
+
+* [http://www.mftech.org/blog/pivot/entry.php?id=22 Equinox, Jetty and Jax-WS]
+* [http://fr.wordpress.com/tag/equinox-servletbridge/ Equinox Servletbridge]
+* [http://www.eclipse.org/equinox/server/http_in_container.php Equinox in a Servlet Container Samples]
+
+=== Blueprint Container ===
+
+==== Presentations ====
+
+* [http://jazoon.com/Portals/0/Content/slides/tu_a5_1200-1250_leau.pdf Blueprint Container] - JAZOON 2010 presentation
+
+=== Bundle Repositories ===
+
+* [http://www.springsource.com/repository/app/ SpringSource Bundle Repository]
+* [http://www.eclipse.org/orbit/ Orbit]
+* [http://www.osgi.org/Repository/HomePage Bundle Repository]
+
+=== Third Party Libraries ===
+
+* [http://code.google.com/p/osgilab/ osgilab] - implementation of some services from OSGi spec, eg MonitorAdmin and JMX
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

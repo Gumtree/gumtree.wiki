@@ -1,0 +1,102 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Developer-References_227051824.html|Developer References]]</span>
+# <span>[[Developer-Resources_71660.html|Developer Resources]]</span>
+# <span>[[Eclipse-Resources_5242954.html|Eclipse Resources]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Useful Eclipse Online Resources </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Jul 01, 2009
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+=== General ===
+
+[http://www.ibm.com/developerworks/opensource/library/os-ecl-read/ Recommended Eclipse reading list]<br /> [http://live.eclipse.org/ Eclipse Live]<br /> [http://eclipsetutorial.sourceforge.net/ Eclipse And Java For Total Beginners]<br /> [http://searchwebservices.techtarget.com/generic/0,295582,sid26_gci1210770,00.html Eclipse Learning Guide (15 Aug 2006)]<br /> [http://www.cypal.in/eclipsesearch Eclipse related resources search]
+
+=== Developer Resources ===
+
+[https://bugs.eclipse.org/bugs/show_bug.cgi?id=170720 Eclipse Icons (UI Outlet)]
+
+=== Eclipse Platform ===
+
+==== Eclipse 3.3 Release ====
+
+[http://www-128.ibm.com/developerworks/opensource/library/os-eclipse-europa/ A whirlwind tour of Eclipse Europa]<br /> New and Noteworthy: [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M1-200608101230/eclipse-news-M1.html M1], [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M2-200609220010/eclipse-news-M2.html M2], [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M3-200611021715/eclipse-news-M3.html M3], [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M4-200612141445/eclipse-news-M4.html M4], [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M5-200702091006/eclipse-news-M5.html M5], [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M6-200703231616/eclipse-news-M6.html M6], [http://download.eclipse.org/eclipse/downloads/drops/S-3.3M7-200705031400/eclipse-news-M7.html M7]
+
+==== Eclipse 3.4 Release ====
+
+New and Noteworthy: [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M1-200708091105/eclipse-news-M1.html M1], [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M2-200709210919/eclipse-news-M2.html M2], [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M3-200711012000/eclipse-news-M3.html M3], [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M4-200712131700/eclipse-news-M4.html M4], [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M5-200802071530/eclipse-news-M5.html M5], [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M6-200803301350/eclipse-news-M6.html M6], [http://download.eclipse.org/eclipse/downloads/drops/S-3.4M7-200805020100/eclipse-news-M7.html M7]
+
+=== Workbench ===
+
+[http://www.eclipse.org/articles/article.php?file=Article-action-contribution/index.html Contributing Actions to the Eclipse Workbench]<br /> [http://www-128.ibm.com/developerworks/opensource/library/os-eclipse-ua/?S_TACT=105AGX52&S_CMP=cn-a-os Get to know Eclipse User Assistance]<br /> [http://www.richclient2.eu/2007_04_16/customizing-the-ui-in-small-rcp-projects/ Customizing the UI in small RCP Projects]<br /> [http://rcpquickstart.wordpress.com/2007/04/25/common-navigator-tutorial-1-hello-world/ Common Navigator Tutorial 1: Hello World]<br /> [https://bugs.eclipse.org/bugs/show_bug.cgi?id=170720 Eclipse Project Icons]<br /> [http://tom-eclipse-dev.blogspot.com/2007/06/splash-screen-and-threads.html Splash-Screen and Threads]
+
+=== Eclipse File System ===
+
+[http://wiki.eclipse.org/index.php/EFS EFS - Eclipsepedia]<br /> [http://www.eclipsezone.com/articles/efs/ Eclipse File System]
+
+=== JFace ===
+
+[http://www.ibm.com/developerworks/opensource/library/os-ecl-jfacedb1/ Understanding JFace data binding in Eclipse, Part 1]<br /> [http://eclipsisms.blogspot.com/2007/07/tableviewer-sorting-using-labelprovider.html JFace TableViewer Sorting using LabelProvider]<br /> [http://eclipser-blog.blogspot.com/2007/08/eclipse-data-binding-with-java-beans.html Eclipse data binding with java beans]
+
+=== Scripting ===
+
+[http://jmesnil.net/weblog/2007/05/23/jmx-scripts-with-eclipse-monkey/ JMX Scripts with Eclipse Monkey]<br /> [http://www.devx.com/Java/Article/34545/0/page/1 Enhance Eclipse RCP with Scripting]<br /> [http://wbeaton.blogspot.com/2006/03/scripting-eclipse-rcp-with-javascript.html Scripting Eclipse RCP with JavaScript]
+
+=== Eclipse IDE ===
+
+[http://www-128.ibm.com/developerworks/java/library/j-ap01117/?S_TACT=105AGX52&S_CMP=cn-a-j Automation for the people: Improving code with Eclipse plugins]<br /> [http://www.eclipsezone.com/eclipse/forums/t61618.html Tuning Eclipse Performance and Avoiding OutOfMemoryExceptions]<br /> [http://divby0.blogspot.com/2007/06/managing-plugins-and-features-with-link.html Managing Plugins and Features with Link Files and Extension Locations]<br /> [http://neilbartlett.name/blog/2007/06/13/eclipse-pde-does-scala/ Eclipse PDE does Scala]<br /> [http://mea-bloga.blogspot.com/2007/06/target-definitions.html Target Definitions]<br /> [http://www.eclipsezone.com/eclipse/forums/t97263.rhtml Singleton pattern implementation in 4 steps]<br /> [http://www.ibm.com/developerworks/opensource/library/os-eclipse-clean/index.html?ca=dnw-826 Keep your code clean with Eclipse V3.3]<br /> [http://eclipsenuggets.blogspot.com/2007/09/6-great-links-for-eclipse-build.html 6 Great Links for Eclipse Build Automation with PDE Build]<br /> [http://eclipser-blog.blogspot.com/2007/10/tips-trick-for-debigging-in-eclipse.html Tips &amp; Tricks for debugging in Eclipse]<br /> [http://svrist.wordpress.com/2008/04/03/eclipse-setup/ Eclipse setup]<br /> [[pages/createpage.action?spaceKey=GUMTREE&title=Turbo+Charging+Eclipse&linkCreation=true&fromPageId=72284|http://eclipse.dzone.com/news/turbo-charging-eclipse]]
+
+=== BIRT ===
+
+[http://www.eclipse.org/articles/article.php?file=Article-BIRTChartEngine/index.html Using the BIRT Chart Engine in Your Plug-in]
+
+=== GEF ===
+
+[http://www.eclipse.org/gef/reference/digraph1.php Graphical Editing Framework (GEF) Directed Graph Example]<br /> [http://www.eclipse.org/gef/reference/articles.html GEF Documentation]<br /> [http://www.java2s.com/Code/Java/SWT-JFace-Eclipse/2D.htm SWT Draw2D Examples]<br /> [http://www.eclipsecon.org/2006/Sub.do?id=52 GEF Tutorial (EclipseCon2006)]
+
+=== Nebula ===
+
+[http://nricheton.homeip.net/?page_id=37 Nebula Gallery Widget]<br /> [http://jroller.com/page/eu?entry=to_nebula_or_not_to To Nebula or not to Nebula / Eclipse]<br /> [http://www.hexapixel.com/software/ SWT/JFace GANTT Chart Widget]
+
+=== RAP ===
+
+[http://rap.eclipse.org/rapdemo/rms RAP Workbench Demo]
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

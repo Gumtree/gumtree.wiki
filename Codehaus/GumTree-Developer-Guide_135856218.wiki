@@ -1,0 +1,149 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree Developer Guide </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Jun 30, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+<br />
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:10%;min-width:10%;max-width:10%;">
+
+<br />
+
+
+</div>
+<div class="columnMacro">
+
+<div class="panel" style="background-color: #ffffff;border-color: #6699ff;border-style: solid;border-width: 1px;">
+
+<div class="panelHeader" style="border-bottom-width: 1px;border-bottom-style: solid;border-bottom-color: #6699ff;background-color: #D5EFFF;">
+
+'''GumTree Developer Guide'''
+
+</div>
+<div class="panelContent" style="background-color: #ffffff;">
+
+[[GumTree-Developer-Guide_135856218.html|#Introduction]]<br /> [[GumTree-Developer-Guide_135856218.html|#Design]]<br /> [[GumTree-Developer-Guide_135856218.html|#GumTree Architecture]]<br /> [[GumTree-Developer-Guide_135856218.html|#Development Environment]]<br /> [[GumTree-Developer-Guide_135856218.html|#Workbench Basic]]<br /> [[GumTree-Developer-Guide_135856218.html|#Advanced Workbench Concepts]]<br /> [[GumTree-Developer-Guide_135856218.html|#Runtime]]<br /> [[GumTree-Developer-Guide_135856218.html|#Core Services]]<br /> [[GumTree-Developer-Guide_135856218.html|#Data Model]]<br /> [[GumTree-Developer-Guide_135856218.html|#Dashboard]]<br /> [[GumTree-Developer-Guide_135856218.html|#Workflow]]<br /> [[GumTree-Developer-Guide_135856218.html|#SICS Control System Support]]<br /> [[GumTree-Developer-Guide_135856218.html|#GumTree Server]]<br /> [[GumTree-Developer-Guide_135856218.html|#System Administration]]<br /> [[GumTree-Developer-Guide_135856218.html|#Continuous Integration]]
+
+
+</div>
+
+</div>
+
+</div>
+<div class="columnMacro" style="width:10%;min-width:10%;max-width:10%;">
+
+<br />
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<br />
+=== <span id="GumTreeDeveloperGuide-Introduction" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">[[Introduction_135856322.html|Introduction]]</span> ===
+
+* [[Design-Philosophy_135856340.html|Design Philosophy]]
+* [[Developer-Learning-Guide_124059865.html|Developer Learning Guide]]
+* [[GumTree-Online-Resources_135856349.html|GumTree Online Resources]]
+* [[Limitations-of-Technology-Choice_135856347.html|Limitations of Technology Choice]]
+* [[Software-Technologies_135856345.html|Software Technologies]]
+
+=== <span id="GumTreeDeveloperGuide-GumTreeArchitecture" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">GumTree Architecture</span> ===
+
+=== <span id="GumTreeDeveloperGuide-DevelopmentEnvironment" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Development Environment</span> ===
+
+* [[Development-Environment-Setup_135856355.html|Development Environment Setup]]
+
+=== <span id="GumTreeDeveloperGuide-WorkbenchBasic" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Workbench Basic</span> ===
+
+=== <span id="GumTreeDeveloperGuide-AdvancedWorkbenchConcepts" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Advanced Workbench Concepts</span> ===
+
+* [[Using-JavaFX-in-GumTree_139166243.html|Using JavaFX in GumTree]]
+
+=== <span id="GumTreeDeveloperGuide-Runtime" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">[[GumTree-Runtime_124059845.html|Runtime]]</span> ===
+
+=== <span id="GumTreeDeveloperGuide-CoreServices" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Core Services</span> ===
+
+* [[Data-Access-Manager_137625839.html|Data Access Manager]]
+* [[Event-Bus_138773132.html|Event Bus]]
+* [[Notification-Service_148865606.html|Notification Service]]
+* [[Persistence-Service_136675804.html|Persistence Service]]
+
+=== <span id="GumTreeDeveloperGuide-DataModel" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Data Model</span> ===
+
+* [[GumTree-Data-Model_141623313.html|GumTree Data Model]]
+
+=== <span id="GumTreeDeveloperGuide-Dashboard" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Dashboard</span> ===
+
+=== <span id="GumTreeDeveloperGuide-Workflow" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Workflow</span> ===
+
+* [[Workflow-Viewer_138773144.html|Workflow Viewer]]
+
+=== <span id="GumTreeDeveloperGuide-SICSControlSystemSupport" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">SICS Control System Support</span> ===
+
+* [[Instrument-Ready-Manager_137625720.html|Instrument Ready Manager]]
+* [[SICS-Device-Status-Gadget_135856370.html|SICS Device Status Gadget]]
+* [[SICS-Synoptics-Widget_137200419.html|SICS Synoptics Widget]]
+
+=== <span id="GumTreeDeveloperGuide-GumTreeServer" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">GumTree Server</span> ===
+
+* [[ReSTful-Web-Services-Support_154173516.html|ReSTful Web Services Support]]
+
+=== <span id="GumTreeDeveloperGuide-SystemAdministration" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">System Administration</span> ===
+
+* [[GumTree-Server-Monitoring_150929480.html|GumTree Server Monitoring]]
+
+=== <span id="GumTreeDeveloperGuide-ContinuousIntegration" class="confluence-anchor-link"></span><span style="color: rgb(0,153,204);">Continuous Integration</span> ===
+
+* [[Javadoc-Generation_140575016.html|Javadoc Generation]]
+* [[Testing_141787267.html|Testing]]
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

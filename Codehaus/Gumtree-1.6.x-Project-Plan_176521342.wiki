@@ -1,0 +1,138 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Project-Documentations_227051820.html|Project Documentations]]</span>
+# <span>[[Gumtree-1.6.x-Documentations_176521340.html|Gumtree 1.6.x Documentations]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Gumtree 1.6.x Project Plan </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Jun 28, 2012
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= <span style="text-decoration: underline;">Introduction</span> =
+
+This document lays out the development priorities and plans for the GumTree software version 1.6. The aim of this plan is to provide an overview of works that are committed in the current development iteration cycle. This is a living document and is subject to change based on the project priority.
+
+The overall theme for version 1.6.x is about cleaner design and improving user experience. The aim is to create a software stack that helps to produce science more quickly. A number of infrastructural tasks, including new better GumTree middleware support, will run in background. Version 1.6.x will set a new milestone for the GumTree development.
+
+= <span style="text-decoration: underline;">Release Schedule</span> =
+
+The deployment date of GumTree software for individual instrument is depended upon reactor cycle and instrument maintenance schedule. However, the release date for the GumTree Platform (or the base NBI target for development) should be fixed, so that the development process is agile (with short iteration) and predictable.
+
+At the end each final release, a change log and brief new feature description must be supplied with the artifacts. After each iteration, a new target will be produced for internal development use, and all developers need to sync with this latest target. Developers will need to meet together for quick briefing on the new features introduced in each iteration.
+
+Each release is set to 4 months long, with 1 week planning, four 3 week long iteration, and 3 week endgame (final integration test, documentation and release work). All phases may be adjustable to fit operation needs, but we usually do not encourage this.
+
+However, due to the build process refactoring, our release schedule has been modified.  This release will feature 5 major releases with 8 month release schedule.
+
+'''Planning:''' 7th March 2011 - 1st April 2011 (4 week)<br /> '''Technology Investigation:''' 4th April 2011 - 29th April 2011 (4 week)<br /> '''Iteration 0:''' 2nd May 2011 - 3rd June 2011 (4 week) - version 1.6.0<br /> '''Iteration 1:''' 6th June 2011 - 1st July 2011 (4 week) - version 1.6.1<br /> '''Iteration 2:''' 4th July 2011 - 19th July 2011 (4 week) - version 1.6.2<br /> '''Iteration 3:''' 1st August 2011 - 26th August 2011 (4 week) - version 1.6.3<br /> '''Iteration 4:''' 29th August 2011 - 23rd September 2011 (4 week) - version 1.6.4<br /> '''Endgame:''' 26th September 2011 - 14th October 2011 (3 week) - version 1.6.5 (official 1.6.x release)
+
+= <span style="text-decoration: underline;">Instrument Specific Themes</span> =
+
+An instrument theme is a high level task description on what use requirement we need to fulfil for this release of GumTree. Those requirements come from instrument scientists meeting, instrument maintenance jobs (software bug fixes), and refactoring tasks for making software maintainable.
+
+=== Echidna ===
+
+* Update UI of the experiment workbench required by users - Iteration 0. ([http://jira.codehaus.org/browse/GUMTREE-624 GUMTREE-624], [http://jira.codehaus.org/browse/GUMTREE-623 GUMTREE-623])
+* Provide preference page for user to do customisation - Iteration 0. ([http://jira.codehaus.org/browse/GUMTREE-621 GUMTREE-621], [http://jira.codehaus.org/browse/GUMTREE-622 GUMTREE-622])
+* Make batch processing available in analysis workbench - Iteration 1-2. ([http://jira.codehaus.org/browse/GUMTREE-472 GUMTREE-472], [http://jira.codehaus.org/browse/GUMTREE-620 GUMTREE-620])
+
+=== Wombat ===
+
+* Try using python/jython script in data analysis. Provide basic python wrapper library for GDM and VIS components. - Iteration 4 
+
+=== Kowari ===
+
+* Provide updates for UI of the experiment workbench. This may require deep level of library to be updated, for example Workflow UI. - Iteration 3-4 ([http://jira.codehaus.org/browse/GUMTREE-444 GUMTREE-444], [http://jira.codehaus.org/browse/GUMTREE-466 GUMTREE-466], [http://jira.codehaus.org/browse/GUMTREE-483 GUMTREE-483], [http://jira.codehaus.org/browse/GUMTREE-485 GUMTREE-485])
+
+=== Quokka ===
+
+* '''Status display.''' ([http://jira.codehaus.org/browse/GUMTREE-137 GUMTREE-137])
+
+=== Platypus ===
+
+No scheduled plan for Platypus in this version.
+
+=== Pelican ===
+
+No scheduled plan for Pelican in this version.
+
+=== NESCA ===
+
+No scheduled plan for NESCA in this version.
+
+= <span style="text-decoration: underline;">Generic Component Themes</span> =
+
+=== GumTree Platform ===
+
+= <span style="text-decoration: underline;">Infrastructure Themes</span> =
+
+=== Cross Cutting ===
+
+* '''System testing and runtime diagnostic tools.''' ([http://jira.codehaus.org/browse/GUMTREE-330 GUMTREE-330], [http://jira.codehaus.org/browse/GUMTREE-487 GUMTREE-487])
+* '''Better workflow user experience.''' ([http://jira.codehaus.org/browse/GUMTREE-466 GUMTREE-466], [http://jira.codehaus.org/browse/GUMTREE-495 GUMTREE-495])
+* '''SICS batch buffer improvement.''' ([http://jira.codehaus.org/browse/GUMTREE-133 GUMTREE-133], [http://jira.codehaus.org/browse/GUMTREE-480 GUMTREE-480])
+* '''Support for new SICS features.''' ([http://jira.codehaus.org/browse/GUMTREE-522 GUTMREE-522], [http://jira.codehaus.org/browse/GUMTREE-524 GUMTREE-524])
+* '''More DAE features on the GumTree server.''' ([http://jira.codehaus.org/browse/GUMTREE-447 GUMTREE-447], [http://jira.codehaus.org/browse/GUMTREE-516 GUMTREE-516])
+* '''Python/Jython for data reduction and analysis.''' ([http://jira.codehaus.org/browse/GUMTREE-638 GUMTREE-638])
+
+=== Ongoing Tasks ===
+
+* '''Investigate non-flash based web client technology.''' ([http://jira.codehaus.org/browse/GUMTREE-468 GUMTREE468])
+* '''Extend DLTK for code completion on SICS commands.''' ([http://jira.codehaus.org/browse/GUMTREE- GUMTREE-460])
+* '''Investigate and prototyping new components.''' New components include visualisation toolkit (Fable, in house SWT 2D, CSS XY graph, etc) ([http://jira.codehaus.org/browse/GUMTREE-525 GUMTREE-525])
+* '''Adoption of new GDM model.''' ([http://jira.codehaus.org/browse/GUMTREE-526 GUMTREE-526])
+* '''New S2 API for server.''' ([http://jira.codehaus.org/browse/GUMTREE-535 GUMTREE-535])
+* '''Workflow 2.0 prototype.''' ([http://jira.codehaus.org/browse/GUMTREE-533 GUMTREE-533])
+
+= Draft Items: =
+
+* New SICS proxy
+* New workflow API and UI
+* Kakadu refactoring
+* Python/Jython data analysis API
+* Stablising new visualisation engine
+* Improved dashboard API
+* Improved workbench layout
+* GumTree Data space API
+* GumTree Scheduling API
+* Adapt OSGi event bus system
+* Quokka improvement
+* Documentation
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

@@ -1,0 +1,172 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Documentations_135856165.html|Documentations]]</span>
+# <span>[[Developer-References_227051824.html|Developer References]]</span>
+# <span>[[Developer-Resources_71660.html|Developer Resources]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Java </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Jan 29, 2012
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+=== Java Language ===
+
+==== References ====
+
+* [http://www.oracle.com/technetwork/java/index.html Java Technology Home]
+
+==== Books ====
+
+<ul>
+<li>[http://www.mindview.net/Books/TIJ/ Thinking in Java, 3rd Edition]</li>
+<li>[http://www.greenteapress.com/thinkapjava/ How to Think Like a Computer Scientist]</li>
+<li>[http://introcs.cs.princeton.edu/home/ Introduction to Programming in Java]</li>
+<li><p>[http://www.discursive.com/books/cjcook/reference/book-cjcook Common Java Cookbook] - <span class="firstname" style="">Timothy M.</span><span style=""> </span><span class="surname" style="">O'Brien</span></p>
+<p> </p></li></ul>
+
+==== Presentations ====
+
+* [http://jazoon.com/Portals/0/Content/slides/tu_a5_0930-1030_coward_keynote.pdf Java SE and JavaFX: The Road Ahead] - JAZOON 2010 keynote
+
+==== Articles ====
+
+* [http://java.sun.com/developer/technicalArticles/javase/6_desktop_features/ New and Updated Desktop Features in Java SE 6, Part 1]
+* [http://java.sun.com/developer/technicalArticles/javase/6_desktop_features_2/ New and Updated Desktop Features in Java SE 6, Part 2]
+* [http://www-128.ibm.com/developerworks/java/library/j-jtp05236.html Java theory and practice: Dealing with InterruptedException]
+* [http://www.jgoodies.com/articles/binding.pdf Swing Data Binding]
+* [http://java-source.net/open-source/code-coverage Open Source Code Coverage Tools in Java]
+* [http://www.exampledepot.com/ The Java Developers Almanac 1.4]
+* [http://tech.puredanger.com/java7 Proposed features in Java 7]
+* [http://arhipov.blogspot.com/2011/01/java-bytecode-fundamentals.html Java Bytecode Fundamentals]
+* [http://javarevisited.blogspot.com/2011/04/top-20-core-java-interview-questions.html Top 20 Core Java Interview questions asked in Investment Bank]
+
+=== Java Programming Techniques ===
+
+* [http://www.ibm.com/developerworks/library/j-ropes/?ca=dgr-jw22javaropestp&S_TACT=105AGX59&S_CMP=GR Theory and Practice of Ropes for Java String Manipulations]
+* [http://littletutorials.com/2008/05/23/exceptional-java-exception-design-relativity/ Exceptional Java - Exception design relativity]
+* [http://gen5.info/q/2008/07/31/stop-catching-exceptions/ Stop Catching Exceptions!]
+* [http://tutorials.jenkov.com/java-exception-handling/checked-or-unchecked-exceptions.html Checked or Unchecked Exceptions?]
+* [http://www.cs.williams.edu/~bailey/JavaStructures/Book_files/JavaStructures.pdf Java Structures]
+* [http://java.dzone.com/articles/java-hashing Java Hashing]
+* JavaWorld article on explaining actor model - [http://www.javaworld.com/javaworld/jw-03-2009/jw-03-actor-concurrency2.html Understanding actor concurrency, Part 2: Actors on the JVM]
+* [http://www.javacodegeeks.com/2010/07/java-best-practices-dateformat-in.html Java Best Practices – DateFormat in a Multithreading Environment] - use ThreadLocal for fast thread-safe access to DateFormat
+* [http://www.odi.ch/prog/design/newbies.php Java Anti-Patterns]
+
+=== Code Examples ===
+
+* [http://www.javadb.com/ Java Code Examples, Tips and Articles]
+* [http://www.discursive.com/books/cjcook/reference/book.html Common Java Cookbook]
+
+=== Java Garbage Collection ===
+
+* [http://useless-factor.blogspot.com/2008/02/quick-intro-to-garbage-collection.html A quick intro to garbage collection]
+* [http://useless-factor.blogspot.com/2008/03/little-more-about-garbage-collection.html A little more about garbage collection]
+* [http://useless-factor.blogspot.com/2008/03/some-more-advanced-gc-techniques.html Some more advanced GC techniques]
+* [http://redstack.wordpress.com/2011/01/06/visualising-garbage-collection-in-the-jvm/ Visualising Garbage Collection in the JVM]
+* [http://blog.dynatrace.com/2011/05/11/how-garbage-collection-differs-in-the-three-big-jvms/ How Garbage Collection differs in the three big JVMs]
+
+=== Swing ===
+
+==== Libraries ====
+
+* [http://harmoniccode.blogspot.com/2010/08/java-swing-component-library.html Java swing component library &quot;SteelSeries&quot;]
+
+=== JMX ===
+
+* [http://www.jteam.nl/dms/whitepapers/JavaApplicationMonitoringAndManagement.pdf Java Application Monitoring and Management] - A practical guide to using JMX
+
+=== Coding Style ===
+
+* [http://www.dzone.com/links/good_java_style_revisited.html Good Java Style, Revisited]
+
+=== Javadoc ===
+
+==== Articles ====
+
+* [http://marxsoftware.blogspot.com/2008/11/more-effective-javadoc.html More Effective Javadoc]
+* [http://www.ibm.com/developerworks/library/j-jtp0821.html Java theory and practice: I have to document THAT?]
+
+=== Java Real World Applications ===
+
+* [http://java.dzone.com/news/interview-java-heating-system- Interview: Java Heating System Regulator]
+
+=== Java for Scientific Computing ===
+
+* [http://www.developer.com/tech/article.php/631151 Java as a Scientific Programming Language]
+* [http://www.programming4scientists.com/2009/03/the-basics-of-java/ The basics of ... Java (Programming for Scientists)]
+
+
+
+* [[Useful-Java-Technologies_71945.html|Useful Java Technologies]]
+
+<div style="background-color: transparent;top: 0.0px;left: 0.0px;z-index: 999999;text-align: left;display: none;padding: 0.0px;margin: 0.0px;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="background-color: transparent;top: 0.0px;left: 0.0px;z-index: 999999;text-align: left;display: none;padding: 0.0px;margin: 0.0px;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+<div style="background-color: transparent;top: 0.0px;left: 0.0px;z-index: 999999;text-align: left;display: none;padding: 0.0px;margin: 0.0px;">
+
+[[Image:http://www.google.com/uds/css/small-logo.png]]
+
+</div>
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Comments: ==
+
+
+</div>
+{|
+|width="100%"|Lots of specialists tell that [http://bestfinance-blog.com/topics/credit-loans credit loans] help a lot of people to live their own way, just because they are able to feel free to buy necessary goods. Furthermore, some banks present commercial loan for different classes of people.
+
+<div class="smallfont" align="left" style="color: #666666; width: 98%; margin-bottom: 10px;">
+
+[[Image:images/icons/contenttypes/comment_16.png]] Posted by oconnor21velma at Sep 08, 2011 19:34
+
+</div>
+|}
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

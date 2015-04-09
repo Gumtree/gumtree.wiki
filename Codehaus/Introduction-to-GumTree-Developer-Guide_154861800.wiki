@@ -1,0 +1,153 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+# <span>[[GumTree-Developer-Guide-v2_154861796.html|GumTree Developer Guide v2]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Introduction to GumTree Developer Guide </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Aug 08, 2010
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+GumTree is a modern software suite that aims to lower the barrier of performing experiments on complex scientific instruments. The technologies in GumTree help developers to create combined applications that manages both data acquisition and data analysis. Knowing the key features available in GumTree can help you to write and modify software for the GumTree powered instruments.
+
+= Who Should Read This Document =
+
+GumTree Developer Guide is for anyone who are looking to develop GumTree based software. It provides an overview of the technologies, as well as the design and example usage behind those. You should use this document to do the following:
+
+* Learn about the GumTree application platform.
+* Learn about how to contribute new features to existing GumTree applications.
+* Get tips and guidelines on how to create new GumTree applications.
+* Evaluate GumTree technologies as the alternative software stack to your instruments.
+
+New developers should find the beginning chapters useful for getting familiar with the GumTree platform. In depth discussion on the component design and advanced topics later in this documentation are targeted for more experienced developers.
+
+= Organisation of This Document =
+
+This document has the following chapters:
+
+==== Part I - GumTree Basic ====
+
+* [[GumTree-Overview_154861840.html|GumTree Overview]]
+* [[GumTree-Design_161153051.html|GumTree Design]]
+* [[GumTree-Architecture_154861844.html|GumTree Architecture]]
+* [[Developing-GumTree_154861847.html|Developing GumTree]]
+
+==== Part II - GumTree Components ====
+
+* [[Application-Container_154861850.html|Application Container]]
+* [[Core-Services_154861861.html|Core Services]]
+* [[Workbench-Services_154861863.html|Workbench Services]]
+* [[Scripting-API_154861875.html|Scripting API]]
+* [[Workflow-API_154861877.html|Workflow API]]
+* [[Dashboard-API_154861878.html|Dashboard API]]
+* [[Numeric-Package_154861879.html|Numeric Package]]
+* [[Data-Processing-Framework_154861880.html|Data Processing Framework]]
+* [[SICS-Control-System-Support_154861881.html|SICS Control System Support]]
+* [[ANSTO-DAE-Control-System-Support_154861882.html|ANSTO DAE Control System Support]]
+
+==== Part III - GumTree Customisations ====
+
+* [[Bragg-Institute-Customisation_160333928.html|Bragg Institute Customisation]]
+* [[Echidna-Instrument-Support_154861870.html|Echidna Instrument Support]]
+* [[Wombat-Instrument-Support_154861872.html|Wombat Instrument Support]]
+* [[Kowari-Instrument-Support_154861888.html|Kowari Instrument Support]]
+* [[Quokka-Instrument-Support_154861865.html|Quokka Instrument Support]]
+* [[Platypus-Instrument-Support_154861887.html|Platypus Instrument Support]]
+* [[Pelican-Instrument-Support_154861886.html|Pelican Instrument Support]]
+
+==== Part IV - Advanced Topics ====
+
+* [[Debugging-GumTree_154861885.html|Debugging GumTree]]
+* [[GumTree-Build-System_154861884.html|GumTree Build System]]
+* [[Deployment-Procedure_154861891.html|Deployment Procedure]]
+
+==== Part V - Appendix ====
+
+* [[Education-Roadmap_161153045.html|Education Roadmap]]
+* [[Available-Application-Services_161153047.html|Available Application Services]]
+* [[Application-Configurations_161153049.html|Application Configurations]]
+
+= Reporting Errors =
+
+If you encounter errors in GumTree software or documentation, you are encouraged to report them to the development team by this email address: [mailto:gumtree@googlegroups.com gumtree@googlegroups.com].
+
+= See Also =
+
+The GumTree development team maintains the public website where developers can go for technical information about GumTree.
+
+* [[Developer-Resources_71660.html|Developer Resources]] contains website links to a number of software technologies and development techniques that are related to GumTree.
+* [[Cookbook-Examples_124059866.html|Cookbook Examples]] provides quick examples to common development task in GumTree.
+
+<div class="sectionColumnWrapper">
+
+<div class="sectionMacro">
+
+<div class="sectionMacroRow">
+
+<div class="columnMacro" style="width:33%;min-width:33%;max-width:33%;">
+
+<br />
+
+
+</div>
+<div class="columnMacro" style="width:33%;min-width:33%;max-width:33%;">
+
+<br />
+
+
+</div>
+<div class="columnMacro" style="width:33%;min-width:33%;max-width:33%;">
+
+<div align="right">
+
+[[display/GUMTREE/GumTree+Overview|GumTree Overview]] &gt;
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+-----
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

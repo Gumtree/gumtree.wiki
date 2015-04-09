@@ -1,0 +1,306 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Archives_135856302.html|Archives]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : GumTree 1.0 Plan (Draft) </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Tony Lam</span>, last modified on Jul 06, 2009
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+= Introduction =
+
+This document outlines the plan for delivering the first GumTree release to run on the neutron beam instruments at the Bragg Institute.
+
+= Release Milestones =
+
+M1<br /> M2
+
+= Features =
+
+M1<br /> [GumTree-ISEE]<br /> [GumNIX-SICS]<br /> [NBI-Echidna]<br /> [NBI-Wombat]<br /> [NBI-Platypus]<br />
+
+= Resolved Issues  =
+
+=== GumTree 1.0.0M1  ===
+
+<div id="refresh-module-1207792669">
+
+
+
+<div id="jira-issues-1207792669" style="width: 100%;  overflow: auto;">
+
+<span class="jim-table-header-content">T</span>
+<span class="jim-table-header-content">Key</span>
+<span class="jim-table-header-content">Summary</span>
+<span class="jim-table-header-content">Assignee</span>
+<span class="jim-table-header-content">Reporter</span>
+<span class="jim-table-header-content">P</span>
+<span class="jim-table-header-content">Status</span>
+<span class="jim-table-header-content">Resolution</span>
+<span class="jim-table-header-content">Created</span>
+<span class="jim-table-header-content">Updated</span>
+<span class="jim-table-header-content">Due</span>
+[https://jira.codehaus.org/browse/GUMTREE-57?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-57?src=confmacro GUMTREE-57]
+[https://jira.codehaus.org/browse/GUMTREE-57?src=confmacro OpenGL Vis export does not include SWT Nebula plugin]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Apr 10, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-52?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/improvement.png|Improvement]]]
+[https://jira.codehaus.org/browse/GUMTREE-52?src=confmacro GUMTREE-52]
+[https://jira.codehaus.org/browse/GUMTREE-52?src=confmacro Restore intro page back to original state when SICS is activated.]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Apr 04, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-51?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-51?src=confmacro GUMTREE-51]
+[https://jira.codehaus.org/browse/GUMTREE-51?src=confmacro Add shortcut to three beam monitor webpages in GumTree]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Apr 04, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-49?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-49?src=confmacro GUMTREE-49]
+[https://jira.codehaus.org/browse/GUMTREE-49?src=confmacro Investigate third party libraries storage on repository]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Duplicate
+Apr 02, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-48?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-48?src=confmacro GUMTREE-48]
+[https://jira.codehaus.org/browse/GUMTREE-48?src=confmacro Investigate third party libraries storage on repository]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Duplicate
+Apr 02, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-43?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-43?src=confmacro GUMTREE-43]
+[https://jira.codehaus.org/browse/GUMTREE-43?src=confmacro Add SICS Interrupt button on UI]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 29, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-41?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/subtask_alternate.png|Sub-task]]]
+[https://jira.codehaus.org/browse/GUMTREE-41?src=confmacro GUMTREE-41]
+[https://jira.codehaus.org/browse/GUMTREE-41?src=confmacro Demo slits status for the first platypus build]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 27, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-40?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-40?src=confmacro GUMTREE-40]
+[https://jira.codehaus.org/browse/GUMTREE-40?src=confmacro Export the first GumTree Platypus]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 27, 2007
+Dec 15, 2009
+Mar 29, 2007
+[https://jira.codehaus.org/browse/GUMTREE-39?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/subtask_alternate.png|Sub-task]]]
+[https://jira.codehaus.org/browse/GUMTREE-39?src=confmacro GUMTREE-39]
+[https://jira.codehaus.org/browse/GUMTREE-39?src=confmacro Refactor terminal text output widget to be reusable]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 26, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-38?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-38?src=confmacro GUMTREE-38]
+[https://jira.codehaus.org/browse/GUMTREE-38?src=confmacro GumTree does not work the Platypus version of SICS]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/blocker.png|Blocker]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 26, 2007
+Dec 15, 2009
+Mar 29, 2007
+[https://jira.codehaus.org/browse/GUMTREE-37?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/subtask_alternate.png|Sub-task]]]
+[https://jira.codehaus.org/browse/GUMTREE-37?src=confmacro GUMTREE-37]
+[https://jira.codehaus.org/browse/GUMTREE-37?src=confmacro Add dynamic help into the SICS perspective]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 24, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-35?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-35?src=confmacro GUMTREE-35]
+[https://jira.codehaus.org/browse/GUMTREE-35?src=confmacro New SICS Instrument perspective to improve usability]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 22, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-34?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/newfeature.png|New Feature]]]
+[https://jira.codehaus.org/browse/GUMTREE-34?src=confmacro GUMTREE-34]
+[https://jira.codehaus.org/browse/GUMTREE-34?src=confmacro Add new connection to listen SICS output]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 21, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-32?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-32?src=confmacro GUMTREE-32]
+[https://jira.codehaus.org/browse/GUMTREE-32?src=confmacro Refactor SVN repository]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 21, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-30?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-30?src=confmacro GUMTREE-30]
+[https://jira.codehaus.org/browse/GUMTREE-30?src=confmacro Proper concurrency support for observer pattern in object]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 20, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-28?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/task.png|Task]]]
+[https://jira.codehaus.org/browse/GUMTREE-28?src=confmacro GUMTREE-28]
+[https://jira.codehaus.org/browse/GUMTREE-28?src=confmacro Move ANSTO HM source code in SVN from SICS folder to NBIP folder]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/minor.png|Minor]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 15, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-27?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-27?src=confmacro GUMTREE-27]
+[https://jira.codehaus.org/browse/GUMTREE-27?src=confmacro Terminal shortcut is missing in the action shortcut view]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 15, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-26?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/subtask_alternate.png|Sub-task]]]
+[https://jira.codehaus.org/browse/GUMTREE-26?src=confmacro GUMTREE-26]
+[https://jira.codehaus.org/browse/GUMTREE-26?src=confmacro Create generic node id under 1D graphic data object in Hipadaba]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/critical.png|Critical]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 14, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-25?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/subtask_alternate.png|Sub-task]]]
+[https://jira.codehaus.org/browse/GUMTREE-25?src=confmacro GUMTREE-25]
+[https://jira.codehaus.org/browse/GUMTREE-25?src=confmacro JFreeChart stop working on GumTree]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/blocker.png|Blocker]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Cannot Reproduce
+Mar 14, 2007
+Dec 15, 2009
+[https://jira.codehaus.org/browse/GUMTREE-24?src=confmacro [[Image:https://jira.codehaus.org/images/icons/issuetypes/bug.png|Bug]]]
+[https://jira.codehaus.org/browse/GUMTREE-24?src=confmacro GUMTREE-24]
+[https://jira.codehaus.org/browse/GUMTREE-24?src=confmacro GumTree ISEE 1.0.0.v20070309 does not support link mechanism]
+Tony Lam
+Tony Lam
+[[Image:https://jira.codehaus.org/images/icons/priorities/major.png|Major]]
+[[Image:https://jira.codehaus.org/images/icons/statuses/closed.png]]Closed
+Fixed
+Mar 13, 2007
+Dec 15, 2009
+
+</div>
+<div class="refresh-issues-bottom">
+
+<span id="total-issues-count-1207792669"> <span>Showing 20 out of</span> [http://jira.codehaus.org/secure/IssueNavigator.jspa?reset=true&&pid=11460&fixfor=13370&sorter/field=issuekey&sorter/order=DESC&sorter/field=priority&sorter/order=DESC&src=confmacro 35 issues] </span>
+
+</div>
+
+</div>
+<br />
+
+<br />
+
+Change Log
+
+0.2.0
+
+* Support multi instrument profiles selection
+* Introduced Common Data Model (CDM) from NetCDF as the standard internal data object for GumTree
+* Removed SDO data conversion API
+
+0.1.0
+
+* Generative table tree control for SICS
+* Batch Editor and validation dialog 
+
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>

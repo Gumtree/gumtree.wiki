@@ -1,0 +1,418 @@
+<div id="page">
+
+<div id="main" class="aui-page-panel">
+
+<div id="main-header">
+
+<div id="breadcrumb-section">
+
+# <span>[[index.html|Gumtree]]</span>
+# <span>[[Home_71026.html|Home]]</span>
+
+
+</div>
+= <span id="title-text"> Gumtree : Python Scripting Interface of Gumtree - Programmer's Guide </span> =
+
+
+</div>
+<div id="content" class="view">
+
+<div class="page-metadata">
+
+Created by <span class="author"> Norman Xiong</span>, last modified on May 13, 2013
+
+</div>
+<div id="main-content" class="wiki-content group">
+
+'''Contents'''<br /> [[230400516.html|Dataset - Multi-Dimensional Data Container]]<br /> [[230400516.html|Overview]]<br /> [[230400516.html|The Basics]]<br /> [[230400516.html|Python Import]]<br /> [[230400516.html|Dataset Creation]]<br /> [[230400516.html|Output]]<br /> [[230400516.html|Operation]]<br /> [[230400516.html|Indexing]]<br /> [[230400516.html|Iterating]]<br /> [[230400516.html|Set Values]]<br /> [[230400516.html|The Analysis Interface]]<br /> [[230400516.html|Error Propagation]]<br /> [[230400516.html|Nexus Axes]]<br /> [[230400516.html|Nexus Metadata]]<br /> [[230400516.html|Normalisation]]<br /> [[230400516.html|Nexus Import and Export]]<br /> [[230400516.html|Examples]]<br /> [[230400516.html|Plotting – Engine of Curve and Image Plot]]<br /> [[230400516.html|Overview]]<br /> [[230400516.html|Curve Plot Interface – Plot]]<br /> [[230400516.html|Create Curve Plot]]<br /> [[230400516.html|Dataset Management]]<br /> [[230400516.html|Axis Control]]<br /> [[230400516.html|Rendering Control]]<br /> [[230400516.html|Mask Control]]<br /> [[230400516.html|I/O Control]]<br /> [[230400516.html|Image Plot Interface – Image]]<br /> [[230400516.html|Create Image Plot]]<br /> [[230400516.html|Dataset Management]]<br /> [[230400516.html|Axis Control]]<br /> [[230400516.html|Rendering Control]]<br /> [[230400516.html|Mask Control]]<br /> [[230400516.html|I/O Control]]<br /> [[230400516.html|Examples]]<br /> [[230400516.html|Plot 1D]]<br /> [[230400516.html|Image 2D]]<br /> [[230400516.html|Appendix – Architecture Diagram]]
+
+= <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721004" class="confluence-anchor-link"></span> Dataset - Multi-Dimensional Data Container =
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721005" class="confluence-anchor-link"></span>Overview ==
+
+<br /> The Dataset interface borrows a number of Numpy function names. Besides that, it also has necessary exclusive function names to make Nexus data reduction easier.<br /> In implementation, the python dataset is a wrapper of Java GDM object. A great part of the logic happens in the Java side. Object wrapped with dataset can be referenced in Java.<br /> Categories:
+
+* Constructing
+* Indexing
+* Iterating
+* Slicing
+* Modifying
+* Arithmetic operations
+* Mathematical and statistical functions
+
+Implemented Numpy methods (1.6):
+
+* Array attributes: shape, ndim, size, dtype, tolist
+* Array methods: copy, fill, flatten, reduce, take, put, max, min, sum, prod
+* Array creation: instance, zeros, ones, linspace, arange, zeros_like, ones_like, as array, rand
+* Array manipulation: tile, concatenate, take, column_stack, vstack, hstack, dstack, array_split, split, vsplit, hsplit, dsplit
+* Array modification: fill, append, delete, put
+* Maths: add, subtract, multiply, divide, negative, power, exp, ln, log10, sqrt, angle, divide, reminder, sum
+* Trig: sin, cos, tan, arcsin, arccos, arctan,
+* Stats: Random: rand, engine, seed
+
+Exclusive:
+
+* Error propagation – quick access to var and err
+* Normalisation – normalising against nexus metadata
+* File accessing – nexus hdf file access
+* Nexus metadata – quick access to nexus metadata
+* <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-id1" class="confluence-anchor-link"></span>Rich axes information – carry axis information in the nexus way
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721006" class="confluence-anchor-link"></span>The Basics ==
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721007" class="confluence-anchor-link"></span>Python Import ===
+
+* To import the project into Python workspace, use: ''from gumpy.nexus import *''
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721008" class="confluence-anchor-link"></span>Dataset Creation ===
+
+* ''arange()'' – to create an array that similar to range() command, but can be with a given shape and type.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> a = arange(<span style="color: rgb(128,0,0);">12</span>, [<span style="color: rgb(128,0,0);">3</span>, <span style="color: rgb(128,0,0);">4</span>]) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> a Dataset(Array([[ 0, 1, 2, 3],<br /> [ 4, 5, 6, 7],<br /> [ 8, 9, 10, 11]]),<br /> name='357',<br /> var=Array([[0.00000000, 1.00000000, 2.00000000, 3.00000000],<br /> [4.00000000, 5.00000000, 6.00000000, 7.00000000],<br /> [8.00000000, 9.00000000, 10.00000000, 11.00000000]]),<br /> axes=[SimpleData(Array([0, 1, 2]),<br /> name='dim_0',<br /> units=''),<br /> SimpleData(Array([0, 1, 2, 3]),<br /> name='dim_1',<br /> units='')])
+
+* ''instance(shape, init = 0, dtype = float)'' – to create a dataset with given shape, type and initiate value.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = instance([2, 3], 3, int) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b Dataset(Array([[3.00000000, 3.00000000, 3.00000000],<br /> [3.00000000, 3.00000000, 3.00000000]]),<br /> name='672',<br /> var=Array([[3.00000000, 3.00000000, 3.00000000],<br /> [3.00000000, 3.00000000, 3.00000000]]),<br /> axes=[SimpleData(Array([0, 1]),<br /> name='dim_0',<br /> units=''),<br /> SimpleData(Array([0, 1, 2]),<br /> name='dim_1',<br /> units='')])
+
+* ''zeros(shape, dtype = float)'' – to create an empty dataset with given shape and type.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = zeros([2, 3])
+
+* ''ones(shape, init = 0, dtype = float)'' – to create a dataset with given shape, type and initiate value of 1.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = ones([2, 3], int)
+
+* ''rand (shape, dtype = float)'' – to create a dataset with given shape, type and random initiate values. The random values are evenly distributed in [0, 1). Please read the python documentation of the package for more information about using different engines and seeds to generate random values.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = rand([2, 3], float)
+
+* ''asarray(obj, dtype = None)'' – to create a dataset from list values. The shape and type of the dataset match with the list object.
+
+<br /><br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = asarray([[1, 2], [3, 4]])
+
+* Other functions to create a dataset, such as, ''zeros_like(), ones_like(), linspace()''.
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721009" class="confluence-anchor-link"></span>Output ===
+
+* To print the dataset as String in console, use ''str(dataset)''.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> * <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = asarray([[1, 2], [3, 4]])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> str(b)<br /> title: 912<br /> storage: [[1 2]<br /> [3 4]]<br /> error: [[1.00000000, 1.41421354]<br /> [1.73205078, 2.00000000]]<br /> axes:<br /> 0. title: dim_0<br /> units:<br /> storage: [0 1]<br /> 1. title: dim_1<br /> units:<br /> storage: [0 1]
+
+* To get the printable representation of the dataset, use ''repr(dataset)''.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> repr(b)<br /> Dataset(Array([[1, 2],<br /> [3, 4]]),<br /> title='912',<br /> var=Array([[1.00000000, 2.00000000],<br /> [3.00000000, 4.00000000]]),<br /> axes=[SimpleData(Array([0, 1]),<br /> title='dim_0',<br /> units=''),<br /> SimpleData(Array([0, 1]),<br /> title='dim_1',<br /> units='')])
+
+* To get a simple view of the dataset, use ''dataset.storage''.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> b.storage<br /> [[1 2]<br /> [3 4]]
+
+* To present the dataset as a possibly nested list, use ''dataset.tolist()''.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> b.tolist()<br /> [[1, 2], [3, 4]]<br /> <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721010" class="confluence-anchor-link"></span>'''Operation'''<br /> Datasets carrying error information will perform error propagation in operations.
+
+* Simple operators: ''+, -, *, /, %, **''
+* In place operators: ''+=, -=, *=, /=, %=''
+* Logic operator: ==, !=
+* Math functions, such as, ''exp(), log10(), ln(), sqrt()''
+* Trigonometric functions, such as ''sin(), cos(), tan(), arcsin(), arcos(), arctan()''
+* Statistic functions, such as, ''sum(), prod(), max(), min(), all(), any()''
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721011" class="confluence-anchor-link"></span>Indexing ===
+
+* Use ''dataset[index]'' syntax. For example,
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> b[0, 1]<br /> 2
+
+* Slicing: basic slicing functions are supported.
+** Simple way to slice a dataset: ''dataset[i]'' takes the ''i''th slice from the dataset, assume the rank of the dataset is more than 1.
+** Use ''dataset[i:j:k]'' to take slice of the dataset, where ''i'' is the starting index, ''j'' is the stopping index and ''k'' is the step (k0).
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> c = arange(<span style="color: rgb(128,0,0);">12</span>, [6, 2]) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> c.storage<br /> [[ 0 1]<br /> [ 2 3]<br /> [ 4 5]<br /> [ 6 7]<br /> [ 8 9]<br /> [10 11]]<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> c[1:6:2].storage<br /> [[ 2 3]<br /> [ 6 7]<br /> [10 11]]
+
+* ** A combination of the above two methods.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> c[1:6:2, 1].storage<br /> [[ 3]<br /> [ 7]<br /> [11]]
+
+* ** To take a slice from a dimension other that the first one:
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> c[:, 1].storage<br /> [[ 1]<br /> [ 3]<br /> [ 5]<br /> [ 7]<br /> [ 9]<br /> [11]]
+
+* ** Multiple slicing.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> c[1:6:2][1:3].storage<br /> [[ 6 7]<br /> [10 11]]
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721012" class="confluence-anchor-link"></span>Iterating ===
+
+* The ''for'' loop iterating. If the rank of a dataset is larger than 1, a ''for'' loop will iterate the slices of the dataset. For example in the below code, it use a ''for'' loop to iterate a 2-dimensional dataset. Then print the list representation of each object in the iteration. In this case each object is a 1-dimensional slice of the dataset.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> c = arange(<span style="color: rgb(128,0,0);">12</span>, [6, 2]) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">for</span> obj in c :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print</span> obj.storage<br /> [0 1]<br /> [2 3]<br /> [4 5]<br /> [6 7]<br /> [8 9]<br /> [10 11]<br /> In the example below, it uses a '''for''' loop to iterate a 1-dimensional array. In each iteration, it returns an integer number.<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> d = arange(<span style="color: rgb(128,0,0);">6</span>) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">for</span> obj in c :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print</span> obj<br /> 0<br /> 1<br /> 2<br /> 3<br /> 4<br /> 5
+
+* The ''iter()'', ''next()'' iterating. It performs similar to the for loop iterating. The object retrieved in each iteration is one dimension less than then parent dataset.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> e = arange(<span style="color: rgb(128,0,0);">6</span>, [2, 3])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> it = iter(e) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">while</span> it.has_next() :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print</span> it.next().storage<br /> [0 1 2]<br /> [3 4 5]<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> e1 = e[1]<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> it1 = iter(e1) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">while</span> it1.has_next() :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print</span> it1.next()<br /> 3<br /> 4<br /> 5
+
+* The value iterator. Use ''item_iter()'' and ''item_iter.next()'' to iterate all values of the dataset.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> e = arange(<span style="color: rgb(128,0,0);">6</span>, [2, 3])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> iit = e.item_iter() <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">while</span> iit.has_next() :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print</span> iit.next()<br /> 0<br /> 1<br /> 2<br /> 3<br /> 4<br /> 5
+
+* A section iterator. Use ''section_iter(shape)'' and ''next_section()'' to iterate sub-sections of the dataset, with the shape of the sub-section provided.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f = arange(<span style="color: rgb(128,0,0);">16</span>, [2, 4, 2])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f.section_iter([2, 2]) <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">while</span> f.has_next_section() :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print</span> f.next_section().storage<br /> [[0 1]<br /> [2 3]]<br /> [[4 5]<br /> [6 7]]<br /> [[ 8 9]<br /> [10 11]]<br /> [[12 13]<br /> [14 15]]
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721013" class="confluence-anchor-link"></span>Set Values ===
+
+* Use the indexing way to set values for the dataset. It calls native __''setitem()'' method for setting values. One can set a scalar value to a space in the dataset, or set values to a section of the dataset from a list, in which case the size of the list must be larger or equal than the indexed section.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f[0, 1, 1] = 44<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f[0, 2] = [11, 22]<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f[0, 3] = [1, 2, 3]<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f[0, 3] = [1]<br /> <span style="color: rgb(255,0,0);">IndexError: index out of range: 1</span>
+
+* To set a value to the whole dataset, use ''fill(value)'' command.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> f.fill(12)
+
+* The ''copy_from()'' command. Use this method to copy values from another dataset or array type of data. It is possible to set a length on how many values get copied.
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> a = arange(24, [4, 6])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b = instance([10], dtype = int)<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> b.copy_from(a, 5)<br /> [0 1 2 3 4 0 0 0 0 0]
+
+* To make a deep copy of a dataset. Use ''copy(dataset)'' or ''dataset.copy()'' command.
+
+ 
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721014" class="confluence-anchor-link"></span>The Analysis Interface ==
+
+The dataset is mapped to a Nexus file either stored in the physical drive or just in memory. One can efficiently load a Nexus file into a dataset. The dataset is subjected to be used in analysis programs. So it carries interfaces for data reduction and analysis.
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721015" class="confluence-anchor-link"></span>Error Propagation ===
+
+A dataset normally carries the error information. It gets stored as variance in the memory. To access the dataset variance, use ''dataset.var''. To access the error of the dataset, use ''dataset.err'' or ''dataset.error''. To get the error from the dataset will call a square root function, hence costly.<br /> When initialising the dataset, one can choose to set the variance or not. If no variance is set, by default it will use a copy of the data storage as the variance.
+
+* Initialise variance: to initialise variance values when creating a dataset, simply add argument ''var'' in the command. For example:
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> a = asarray([2, 3, 4, 6], var = [1.2, 2.2, 2.4, 2.6])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> a<br /> title: 102<br /> units:<br /> storage: [2 3 4 6]<br /> error: [1.09544516, 1.48323965, 1.54919338, 1.61245155]<br /> axes:<br /> 0. title: dim_0<br /> units:<br /> storage: [0 1 2 3]
+
+* None variance: it is also possible to create a dataset without any variance. Set ''default_var'' to ''False'' in the argument list when creating the dataset. The error propagation will perform differently for dataset without variance. For example:
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> a = asarray([2, 3, 4, 6], default_var = False)<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print</span> a<br /> title: 102<br /> units:<br /> storage: [2 3 4 6]<br /> axes:<br /> 0. title: dim_0<br /> units:<br /> storage: [0 1 2 3]
+
+* The variance can be set after the dataset is created. Simply set values to ''dataset.var'' or ''dataset.err'' will do the work.
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721016" class="confluence-anchor-link"></span>Nexus Axes ===
+
+If the dataset is loaded from a Nexus file, it carries axes information provided by the file. If a dataset is created from a helper function, one can initialise the axes in the argument list. If no axes information is provided, by default it creates index as axes for the dataset.
+
+* Example of default axes:
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> a = arange(24, [2, 4, 3])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">for</span> axis <span style="color: rgb(0,0,255);">in</span> a.axes :<br /> <span style="color: rgb(0,255,0);">...</span> <span style="color: rgb(0,0,255);">print axis</span><br /> title: dim_0<br /> units:<br /> storage: [0 1]<br /> title: dim_1<br /> units:<br /> storage: [0 1 2 3]<br /> title: dim_2<br /> units:<br /> storage: [0 1 2]
+
+* To set axes to the dataset, use ''dataset.axes = values'' syntax. If ''None'' value is set, the dataset will have an empty list as the ''axes'' property.
+
+ 
+
+* To access the axis of a specific dimension, use ''dataset.axes[i]''. For example:
+
+<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">print axis[1]</span><br /> title: dim_1<br /> units:<br /> storage: [0 1 2 3]
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721017" class="confluence-anchor-link"></span>Nexus Metadata ===
+
+Dataset provides interface to access Nexus metadata. Nexus metadata are treated as public fields of the dataset. For example, to get the wavelength value of the dataset, simply call ''dataset.wavelength''. To change the value of the property, use the same way to reference it. For example:<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds.wavelength = 5.1<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> print ds.wavelength<br /> 5.1<br /> To expose a metadata in the Nexus file as an easy accessible property, a path table need to be provided. Before a dataset is created, one can set a dictionary file that contains the path table information to the Dataset class. To do that, use the following code as an example:<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> Dataset._''dicpath''_ = '/usr/dic'<br /> After a dataset has been created, it is still possible to add entries to the path table. Use ''dataset.dict.addEntry(name, xpath)'' to append entries, where name is a given short name for the metadata, and ''xpath'' is the path to access the metadata in the Nexus way. For example:<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds = arange(5)<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds.dict.addEntry('theta', '$entry/data/dim_0')<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> print ds.theta<br /> title: dim_0<br /> units:<br /> storage: [0 1 2 3 4 5]
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721018" class="confluence-anchor-link"></span>Normalisation ===
+
+The dataset can be normalised against certain metadata. For example total counts or counting time. To enable the normalisation, set the normalising factor to the dataset factory. For example,<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> DatasetFactory._''normalising_factor''_ = 'monitor_data'<br /> Normalisation is also performed when two datasets are added together.
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721019" class="confluence-anchor-link"></span>Nexus Import and Export ===
+
+'''Importing:'''<br /> To load a Nexus file to a dataset, simple use the constructor ''Dataset(filepath)'', for example:<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds = Dataset('/user/data/nexusdata.nx.hdf')<br /> There is a helper function to help you load ANSTO Nexus data from a pre-given data folder. The requirement is to set the folder path and instrument prefix first. Then use ''df[index]'' to access a file that follows the naming convention of ''[instrument prefix][seven digit index number].nx.hdf''. For example,<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> DatasetFactory._''prefix''_ = 'ECH'<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> DatasetFactory._''path''_ = 'user/data/current'<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds = df[4918]<br /> '''Exporting:'''<br /> Dataset interface supports exporting to a Nexus hdf file. To save a copy of the dataset to a given path, use ''save_copy(file_path)'' command.<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds.save_copy('/user/data/reduced/ECH0004918.reduced.hdf')<br /> It is also possible to save the change to the file where the dataset is loaded. To save the change that about just a metadata, one needs to provide the name of the metadata. If no name is provided, it will overwrite everything.<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds.save('theta')
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721020" class="confluence-anchor-link"></span>Examples ==
+
+Here is an example of Dataset class used in Numpy routine:<br /> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(102,204,0);"># create a <span style="text-decoration: underline;">dataset</span> instance with given shape</span><br /> ds = instance([<span style="color: rgb(128,0,0);">3</span>, <span style="color: rgb(128,0,0);">4</span>, <span style="color: rgb(128,0,0);">4</span>])<br /> <span style="color: rgb(102,204,0);"># fill data by slicing</span><br /> <span style="color: rgb(0,0,255);">for</span> block <span style="color: rgb(0,0,255);">in</span> ds :<br /> <span style="color: rgb(0,0,255);">for</span> row <span style="color: rgb(0,0,255);">in</span> block :<br /> row.copy_from(arange(<span style="color: rgb(128,0,0);">4</span>))<br /> <span style="color: rgb(102,204,0);"># math calculation</span><br /> ds += arange(<span style="color: rgb(128,0,0);">48</span>, [<span style="color: rgb(128,0,0);">3</span>, <span style="color: rgb(128,0,0);">4</span>, <span style="color: rgb(128,0,0);">4</span>]) * <span style="color: rgb(128,0,0);">2.0</span><br /> <span style="color: rgb(102,204,0);"># array manipulation</span><br /> dss = split(ds, <span style="color: rgb(128,0,0);">2</span>, axis = <span style="color: rgb(128,0,0);">1</span>)<br /> ds = dss[<span style="color: rgb(128,0,0);">0</span>]<br /> <span style="color: rgb(102,204,0);"># interactive with <span style="text-decoration: underline;">python</span> list</span><br /> ds[<span style="color: rgb(128,0,0);">0</span>] *= sin(asarray([[<span style="color: rgb(128,0,0);">1</span>, <span style="color: rgb(128,0,0);">2</span>, <span style="color: rgb(128,0,0);">2</span>, <span style="color: rgb(128,0,0);">3</span>], [<span style="color: rgb(128,0,0);">2</span>, <span style="color: rgb(128,0,0);">1</span>, <span style="color: rgb(128,0,0);">3</span>, <span style="color: rgb(128,0,0);">2</span>]]))<br /> <span style="color: rgb(102,204,0);"># construct from <span style="text-decoration: underline;">repr</span></span><br /> new_ds = eval(repr(ds))<br /> <span style="color: rgb(0,0,255);">print</span> new_ds<br /><br /> Below is an example of Dataset usage in Nexus data reduction.<br /> <span style="color: rgb(102,204,0);">#######################################################################</span><br /> <span style="color: rgb(102,204,0);"># reduction.py</span><br /> <span style="color: rgb(102,204,0);"># library of data reduction</span><br /> <span style="color: rgb(102,204,0);"># use ECH[id] to load data, e.g. use ECH[4918] to load ECH0004918.nx.hdf</span><br /> <span style="color: rgb(102,204,0);">#</span><br /> <span style="color: rgb(102,204,0);">#######################################################################</span><br /> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(0,0,255);">from</span> gumpy.echidna <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(102,204,0);"># control parameters</span><br /> do_background = <span style="color: rgb(0,0,255);">True</span><br /> do_efficiency = <span style="color: rgb(0,0,255);">True</span><br /> background_ds = ECH[<span style="color: rgb(0,170,0);">'''backgroundFile'''</span>]<br /> efficiency_ds = ECH[<span style="color: rgb(0,170,0);">'''efficiencyMap'''</span>]<br /> <span style="color: rgb(0,0,255);">def</span> '''reduce'''(ds):<br /> <span style="color: rgb(102,204,0);"># background correction</span><br /> <span style="color: rgb(0,0,255);">if</span> do_background :<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''do background correction ... '''</span>,<br /> do_bkg(ds)<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''done'''</span><br /> <span style="color: rgb(102,204,0);"># efficiency correction</span><br /> <span style="color: rgb(0,0,255);">if</span> do_efficiency :<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''do efficiency correction ... '''</span>,<br /> ds = do_eff(ds)<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''done'''</span><br /> <span style="color: rgb(102,204,0);"># reduce the time_of_flight dimension</span><br /> <span style="color: rgb(0,0,255);">if</span> ds.ndim &gt; <span style="color: rgb(128,0,0);">3</span> :<br /> ds = ds.get_reduced(<span style="color: rgb(128,0,0);">1</span>)<br /> <span style="color: rgb(102,204,0);"># do stitching</span><br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''do stitching ... '''</span>,<br /> stds = stitch(ds)<br /> stds._''copy_metadata''_(ds, <span style="color: rgb(128,0,0);">0</span>)<br /> ds = stds<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''done'''</span><br /> <span style="color: rgb(102,204,0);"># do vertical integration</span><br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''do integration ... '''</span>,<br /> ds = v_intg(ds)<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''done'''</span><br /> res = ds<br /> <span style="color: rgb(0,0,255);">return</span> res<br /> <span style="color: rgb(102,204,0);"># use this methord to do background correction</span><br /> <span style="color: rgb(0,0,255);">def</span> '''do_bkg'''(ds):<br /> <span style="color: rgb(0,0,255);">for</span> i <span style="color: rgb(0,0,255);">in</span> xrange(len(ds)) :<br /> <span style="color: rgb(0,0,255);">if</span> i &lt; len(background_ds) :<br /> ds[i] -= background_ds[i]<br /> <span style="color: rgb(102,204,0);"># remove negative values</span><br /> it = ds.item_iter()<br /> <span style="color: rgb(0,0,255);">while</span> it.has_next() :<br /> value = it.next_value()<br /> <span style="color: rgb(0,0,255);">if</span> value &lt; <span style="color: rgb(128,0,0);">0</span> :<br /> it.set_current(<span style="color: rgb(128,0,0);">0</span>)<br /> <span style="color: rgb(0,0,255);">return</span> ds<br /> <span style="color: rgb(102,204,0);"># use this methord to do efficiency correction</span><br /> <span style="color: rgb(0,0,255);">def</span> '''do_eff'''(ds):<br /> ds /= efficiency_ds<br /> <span style="color: rgb(0,0,255);">return</span> ds<br /> <span style="color: rgb(102,204,0);"># use this methord to do data stitching</span><br /> <span style="color: rgb(0,0,255);">def</span> '''stitch'''(ds):<br /> nshape = [ds.shape[<span style="color: rgb(128,0,0);">1</span>], ds.shape[<span style="color: rgb(128,0,0);">0</span>] * ds.shape[<span style="color: rgb(128,0,0);">2</span>]]<br /> res = dataset.instance(nshape)<br /> rhaxis = simpledata.instance([nshape[<span style="color: rgb(128,0,0);">1</span>]])<br /> haxis = ds.axes[-<span style="color: rgb(128,0,0);">1</span>]<br /> rhaxis.title = haxis.title<br /> sth = ds.sth<br /> i_frame = ds.shape[<span style="color: rgb(128,0,0);">0</span>]<br /> <span style="color: rgb(0,0,255);">for</span> i <span style="color: rgb(0,0,255);">in</span> xrange(ds.shape[<span style="color: rgb(128,0,0);">0</span>]) :<br /> res[:, slice(i, res.shape[<span style="color: rgb(128,0,0);">1</span>], ds.shape[<span style="color: rgb(128,0,0);">0</span>])] = ds[i]<br /> rhaxis[slice(i, rhaxis.size, ds.shape[<span style="color: rgb(128,0,0);">0</span>])] = haxis + sth[i]<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">''' ... '''</span>,<br /> raxes = [ds.axes[-<span style="color: rgb(128,0,0);">2</span>], rhaxis]<br /> res.set_axes(raxes)<br /> <span style="color: rgb(0,0,255);">return</span> res<br /> <span style="color: rgb(102,204,0);"># use this methord to do vertical integration</span><br /> <span style="color: rgb(0,0,255);">def</span> '''v_intg'''(ds):<br /> <span style="color: rgb(0,0,255);">return</span> ds.sum(<span style="color: rgb(128,0,0);">1</span>)<br /><br /><br /> <span style="color: rgb(102,204,0);">#######################################################################</span><br /> <span style="color: rgb(102,204,0);"># testReduction.py</span><br /> <span style="color: rgb(102,204,0);"># batch reducing data 4918 to 4963 in Echidna data source path</span><br /> <span style="color: rgb(102,204,0);">#######################################################################</span><br /> <span style="color: rgb(0,0,255);">from</span> gumpy.echidna.reduction <span style="color: rgb(0,0,255);">import</span> *<br /> start_id = <span style="color: rgb(128,0,0);">4918</span><br /> stop_id = <span style="color: rgb(128,0,0);">4964</span><br /> viewer = browser.DataBrowser(<span style="color: rgb(0,0,255);">True</span>)<br /> ress = []<br /> <span style="color: rgb(0,0,255);">for</span> id <span style="color: rgb(0,0,255);">in</span> xrange(start_id, stop_id + <span style="color: rgb(128,0,0);">1</span>) :<br /> ds = ECH[id]<br /> <span style="color: rgb(0,0,255);">print</span> ds.title + <span style="color: rgb(0,170,0);">''' loaded'''</span><br /> viewer.add(ds)<br /> res = reduce(ds)<br /> new_title = ds.title.split(<span style="color: rgb(0,170,0);">'''.'''</span>)[<span style="color: rgb(128,0,0);">0</span>] + <span style="color: rgb(0,170,0);">'''.reduced.hdf'''</span><br /> res.title = new_title<br /> viewer.add(res)<br /> ress.append(res)<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''export result ... '''</span>,<br /> res.save_copy(save_path + <span style="color: rgb(0,170,0);">'''<br />'''</span> + new_title)<br /> <span style="color: rgb(0,0,255);">print</span> <span style="color: rgb(0,170,0);">'''done'''</span>
+
+= <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721021" class="confluence-anchor-link"></span> Plotting – Engine of Curve and Image Plot =
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721022" class="confluence-anchor-link"></span>Overview ==
+
+The Python interface for plotting in Gumtree provides scientific plot functionality for one-dimensional curve plot and two-dimensional image plot. The interface creates plot objects in Java and provides convenient access with Python syntax.<br /> Curve plot:<br /> The curve plot is also called plot 1D. The plot takes vector datasets as input. The dataset may have axis information. The axis will be used to scale the horizontal axis of the plot. It is Ok to plot multiple datasets. Each dataset in the plot will be assigned with a unique colour. The interface provide interface for managing the datasets and how they are rendered.<br /> Image plot:<br /> The image plot is also called image 2D. The image plot takes a single two-dimensional dataset as input. The dataset may have up to two axes information. The axis will be used to scale the vertical axis and horizontal axis of the plot. The plot render the dataset as a 2D histogram image.<br /> The Python plot interface is depending on the Gumtree workbench environment, although the Java plot engine is not.
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721023" class="confluence-anchor-link"></span>Curve Plot Interface – Plot ==
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721024" class="confluence-anchor-link"></span>Create Curve Plot ===
+
+The curve plot interface is called Plot. A convenient way of creating an empty plot is:<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.vis.plot1d <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> p1 = plot()<br /> To create a plot that has a dataset, use<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> dataset<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds = dataset.rand(100)<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> p1 = plot(ds)<br /><br /> An example of the curve plot is shown in the following picture.<br /> [[Image:attachments/230400516/230564809.png]]
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721025" class="confluence-anchor-link"></span>Dataset Management ===
+
+The Python interface provides convenient functions to manage datasets in plot.
+
+* set_dataset(ds) : set a single dataset to the plot. All existing datasets get removed and the given dataset gets added to the plot.
+* add_dataset(ds) : add a single dataset to the plot. Existing datasets in the plot are intact. A update event will be triggered and the plot is automatically re-ranging in both axes.
+* remove_dataset(ds) : the referred dataset gets removed from the plot. The plot does a re-ranging afterwards. If the given dataset does not exist in the plot, the plot does nothing.
+* Select_dataset(ds) : select a dataset in the plot will make it highlighted.
+* get_datasets() : quick access to the datasets. This returns a shallow copy of the datasets in the plot as a list. Modifying this list will not affect the datasets property of the plot.
+* *[plot].datasets : use the attribute to access the datasets the same way as get_datasets(). It makes a shallow copy of the real datasets as well.
+* *[plot].ds : access the first dataset in the plot.
+
+ 
+
+<ul>
+<li><p>[plot] means an instance of Plot.<br /></p>
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721026" class="confluence-anchor-link"></span>Axis Control ===
+</li>
+<li>set_x_label(text) : change the label text of the horizontal axis.</li>
+<li>set_y_label(text) : change the label text of the vertical axis.</li>
+<li>set_log_x_on(flag) : change horizontal axis from linear scale to logarithm scale.</li>
+<li>set_log_y_on(flag) : change vertical axis from linear scale to logarithm scale.</li>
+<li>set_x_flipped(flag) : flip the curve horizontally.</li>
+<li>set_y_flipped(flag) : flip the curve vertically.</li>
+<li>set_x_range(min, max) : set the zooming range in the horizontal axis.</li>
+<li>set_y_range(min, max) : set the zooming range in the vertical axis.</li>
+<li>set_bounds(x_min, x_max, y_min, y_max) : set the zooming range in both axes.</li>
+<li>restore_x_range() : reset the zooming in horizontal axis.</li>
+<li>restore_x_range() : reset the zooming in vertical axis.</li>
+<li>restore_bounds() : reset the zooming in both axes.</li></ul>
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721027" class="confluence-anchor-link"></span>Rendering Control ===
+
+* set_error_bar_on(flag) : control whether to show the error bar for all the curve.
+* set_marker_on(flag) : control whether to show marker for all the curves.
+* set_color(ds, color) : change the colour of the curve that represents the specific dataset.
+* set_marker_shape(ds, marker_shape) : change the marker shape of the curve that represents the specific dataset.
+* set_marker_filled(ds, flag) : set whether to fill the marker of the curve that represents the specific dataset.
+* set_legend_on(flag) : control whether to show the legend.
+* set_legend_title(ds, text) : change the title of the curve that is shown in the legend.
+* set_title(text) : change the title text of the plot.
+* update() : apply all the changes and re-render the plot.
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721028" class="confluence-anchor-link"></span>Mask Control ===
+
+* add_mask(x_min, x_max, name, is_inclusive) : add a region mask to the plot, with the given limit values. Optionally, one can provide a name for the mask. By default the mask is used with inclusive purpose unless the is_inclusive is set to be false.
+* select_mask(obj) : select a mask in the plot either by the reference or by name. This will highlight the mask in the plot and make it targe for change.
+* remove_mask(obj) : remove a mask from the plot either by the reference or by name. The plot will update itself afterwards.
+* *[plot].masks : access the masks as an attribute. It will make a shallow copy of the mask list of the plot. Changing this copy list will not affect the original mask list in the plot.
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721029" class="confluence-anchor-link"></span>I/O Control ===
+
+* save_as_png(filename) : save the plot as a picture in PNG format.
+* save_as_jpg(filename) : save the plot as a picture in JPEG format.
+
+ 
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721030" class="confluence-anchor-link"></span>Image Plot Interface – Image ==
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721031" class="confluence-anchor-link"></span>Create Image Plot ===
+
+The image plot interface is called Image. A convenient way of creating an empty image is:<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.vis.image2d <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> i1 = image()<br /> To create a image with a dataset, use<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> <span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> dataset<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> ds = dataset.rand([100, 100])<br /> <span style="color: rgb(0,255,0);">&gt;&gt;&gt;</span> i2 = image(ds)<br /><br /> An example of the image plot is shown in the following picture.<br /> [[Image:attachments/230400516/230564810.png]]
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721032" class="confluence-anchor-link"></span>Dataset Management ===
+
+The Python interface provides convenient functions to manage datasets in the image.
+
+* set_dataset(ds) : set a dataset to the image. The existing dataset gets removed and the given dataset gets rendered in the image.
+* get_dataset() : quick access to the datasets.
+* *[image].ds : use the attribute to access the dataset the same way as get_dataset().
+
+ 
+
+<ul>
+<li><p>[image] is an instance of Image.<br /></p>
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721033" class="confluence-anchor-link"></span>Axis Control ===
+</li>
+<li>set_x_label(text) : change the label text of the horizontal axis.</li>
+<li>set_y_label(text) : change the label text of the vertical axis.</li>
+<li>set_x_flipped(flag) : flip the curve horizontally.</li>
+<li>set_y_flipped(flag) : flip the curve vertically.</li>
+<li>set_x_range(min, max) : set the zooming range in the horizontal axis.</li>
+<li>set_y_range(min, max) : set the zooming range in the vertical axis.</li>
+<li>set_bounds(x_min, x_max, y_min, y_max) : set the zooming range in both axes.</li>
+<li>restore_x_range() : reset the zooming in horizontal axis.</li>
+<li>restore_x_range() : reset the zooming in vertical axis.</li>
+<li>restore_bounds() : reset the zooming in both axes.</li></ul>
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721034" class="confluence-anchor-link"></span>Rendering Control ===
+
+* set_color_scale(ds, color_scale) : change the rendering colour scale.
+* set_log_scale_on(flag) : set whether to use a logarithm colour scale.
+* set_marker_filled(ds, flag) : set whether to fill the marker of the curve that represents the specific dataset.
+* set_title(text) : change the title text of the image.
+* update() : apply all the changes and re-render the image.
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721035" class="confluence-anchor-link"></span>Mask Control ===
+
+* add_mask(x_min, x_max, y_min, y_max, name, is_inclusive, shape) : add a region mask to the image plot, with the given limit values of a rectangle frame. Optionally, one can provide a name for the mask. By default the mask is used with inclusive purpose unless the is_inclusive is set to be false. By default the mask will be in a rectangle shape unless it is set to be 'ellipse' shape.
+* select_mask(obj) : select a mask in the image either by the reference or by name. This will highlight the mask in the image and make it targe for change.
+* remove_mask(obj) : remove a mask from the plot either by the reference or by name. The image will update itself afterwards.
+* *[image].masks : access the masks as an attribute. It will make a shallow copy of the mask list of the image. Changing this copy list will not affect the original mask list in the image.
+
+ 
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721036" class="confluence-anchor-link"></span>I/O Control ===
+
+* save_as_png(filename) : save the image as a picture in PNG format.
+* save_as_jpg(filename) : save the image as a picture in JPEG format.
+
+ 
+
+== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721037" class="confluence-anchor-link"></span>Examples ==
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721038" class="confluence-anchor-link"></span>Plot 1D ===
+
+<span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(0,0,255);">from</span> <span style="text-decoration: underline;">echidna</span> <span style="color: rgb(0,0,255);"><span style="text-decoration: underline;">import</span></span> <span style="text-decoration: underline;">*</span><br /> <span style="color: rgb(0,0,255);">from</span> gumpy.<span style="text-decoration: underline;">vis.plot1d</span> <span style="color: rgb(0,0,255);"><span style="text-decoration: underline;">import</span></span> <span style="text-decoration: underline;">*</span><br /> <span style="color: rgb(102,204,0);"># load Echidna data with a reference number id.</span><br /> d1 = ECH[<span style="color: rgb(128,0,0);">4918</span>]<br /> <span style="color: rgb(102,204,0);"># reduce the data to 3d if it's 4d.</span><br /> d2 = d1.get_reduced()<br /> <span style="color: rgb(102,204,0);"># do a vertical integration for the first frame of data. Result is a 1d dataset.</span><br /> d3 = d2[<span style="color: rgb(128,0,0);">0</span>].sum(<span style="color: rgb(128,0,0);">1</span>)<br /> <span style="color: rgb(102,204,0);"># open a plot with given dataset.</span><br /> p1 = plot(d3, <span style="color: rgb(0,170,0);">'''1D Plot'''</span>)<br /> <span style="color: rgb(102,204,0);"># make another 1d dataset.</span><br /> d4 = d2[<span style="color: rgb(128,0,0);">1</span>].sum(<span style="color: rgb(128,0,0);">1</span>)<br /> <span style="color: rgb(102,204,0);"># add the dataset to the plot.</span><br /> p1.add_dataset(d4)<br /> <span style="color: rgb(102,204,0);"># set title to the plot.</span><br /> p1.set_title(<span style="color: rgb(0,170,0);">'''Plot Example'''</span>)<br />
+
+=== <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721039" class="confluence-anchor-link"></span>Image 2D ===
+
+<span style="color: rgb(0,0,255);">from</span> gumpy.nexus <span style="color: rgb(0,0,255);">import</span> *<br /> <span style="color: rgb(0,0,255);">from</span> <span style="text-decoration: underline;">echidna</span> <span style="color: rgb(0,0,255);"><span style="text-decoration: underline;">import</span></span> <span style="text-decoration: underline;">*</span><br /> <span style="color: rgb(0,0,255);">from</span> gumpy.<span style="text-decoration: underline;">vis.image2d</span> <span style="color: rgb(0,0,255);"><span style="text-decoration: underline;">import</span></span> <span style="text-decoration: underline;">*</span><br /> <span style="color: rgb(102,204,0);"># load Echidna data with a reference number id.</span><br /> d1 = ECH[<span style="color: rgb(128,0,0);">4918</span>]<br /> <span style="color: rgb(102,204,0);"># reduce the data to 3d if it's 4d.</span><br /> d2 = d1.get_reduced()<br /> <span style="color: rgb(102,204,0);"># get the first frame of the data as a 2d dataset.</span><br /> d3 = d2[<span style="color: rgb(128,0,0);">0</span>]<br /> <span style="color: rgb(102,204,0);"># open a image with given dataset.</span><br /> p2 = image(d3, <span style="color: rgb(0,170,0);">'''2D Plot'''</span>)
+
+= <span id="PythonScriptingInterfaceofGumtree-Programmer'sGuide-_Toc299721040" class="confluence-anchor-link"></span> Appendix – Architecture Diagram =
+
+<br /> [[Image:attachments/230400516/230564811.png]]
+
+
+</div>
+<div class="pageSection group">
+
+<div class="pageSectionHeader">
+
+== Attachments: ==
+
+
+</div>
+<div class="greybox" align="left">
+
+[[Image:images/icons/bullet_blue.gif]] [[attachments/230400516/230564809.png|worddav811786dc7ed519cf111d03d3bd7353fe.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/230400516/230564810.png|worddav9079995c56716b2fc381c55ded480343.png]] (image/png)<br /> [[Image:images/icons/bullet_blue.gif]] [[attachments/230400516/230564811.png|worddav4aa5c7875832ddabc5e049aabbe86a30.png]] (image/png)<br />
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div id="footer" role="contentinfo">
+
+Document generated by Confluence on Apr 01, 2015 00:11
+
+<div id="footer-logo">
+
+[http://www.atlassian.com/ Atlassian]
+
+</div>
+
+</div>
+
+</div>
