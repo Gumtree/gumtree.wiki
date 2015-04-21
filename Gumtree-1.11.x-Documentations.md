@@ -7,13 +7,13 @@ This document lays out the development priorities and plans for the Gumtree soft
 
 | Phase | Start | End | Duration | Release | 
 |---|---|---|---|---|---|
-| Planning | 23/03/2014 | 28/03/2014 | 1w | 1.11.0 |
-| Iteration 0 | 31/03/2014 | 02/05/2014 | 5w | 1.10.1 |
-| Iteration 1 | 04/05/2014 | 30/05/2014 | 4w | 1.10.2 |
-| Iteration 2 | 01/06/2014 | 27/06/2014 | 4w | 1.10.3 |
-| Iteration 3 | 30/06/2014 | 25/07/2014 | 4w | 1.10.4 |
-| Iteration 4 | 28/07/2014 | 29/08/2014 | 5w | 1.10.5 |
-| Endgame | 01/09/2014 | 19/09/2014 | 3w | 1.10.5 | 
+| Planning | 20/04/2015 | 24/04/2015 | 1w | |
+| Iteration 0 | 27/04/2015 | 29/05/2015 | 5w | 1.11.0 |
+| Iteration 1 | 01/06/2015 | 30/05/2015 | 4w | 1.11.1 |
+| Iteration 2 | 01/06/2015 | 26/06/2015 | 4w | 1.11.2 |
+| Iteration 3 | 29/06/2015 | 25/07/2015 | 4w | 1.11.3 |
+| Iteration 4 | 28/07/2015 | 29/08/2015 | 5w | 1.11.4 |
+| Endgame | 01/09/2015 | 19/09/2015 | 3w | 1.11.5 | 
 
 # Plan Items
 
