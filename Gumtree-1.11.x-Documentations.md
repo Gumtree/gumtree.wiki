@@ -11,62 +11,37 @@ This document lays out the development priorities and plans for the Gumtree soft
 | Iteration 0 | 27/04/2015 | 29/05/2015 | 5w | 1.11.0 |
 | Iteration 1 | 01/06/2015 | 30/05/2015 | 4w | 1.11.1 |
 | Iteration 2 | 01/06/2015 | 26/06/2015 | 4w | 1.11.2 |
-| Iteration 3 | 29/06/2015 | 25/07/2015 | 4w | 1.11.3 |
-| Iteration 4 | 28/07/2015 | 29/08/2015 | 5w | 1.11.4 |
-| Endgame | 01/09/2015 | 19/09/2015 | 3w | 1.11.5 | 
+| Iteration 3 | 29/06/2015 | 24/07/2015 | 4w | 1.11.3 |
+| Iteration 4 | 27/07/2015 | 28/08/2015 | 5w | 1.11.4 |
+| Endgame | 31/08/2015 | 18/09/2015 | 3w | 1.11.5 | 
 
 # Plan Items
 
 ## Gumtree Server
 	
-
-    Plan and try solutions for communications between Gumtree server and Client.
-    Run Python scripts / commands in Gumtree server.√
     Publish Gumtree client status to instrument status webpage.
-    Automatically publish sample environment status.√
+    Automatically publish sample environment status.
 
-## Launching
+## Time Estimation
 	
-
-    Remove unnecessary perspective from instrument applications.√
-    New way to launch perspective and switch between perspectives. 
-    Clean menu and buttons for the perspectives.√
+    Provide time estimation for TCL scripts.
+    Dynamically adapt the time estimation. 
+    Publish time estimation on status servers of all instruments.
 
 ## SICS Proxy
 	
-
-    Merge views related to SICS.√
-    Make standard SICS GUI to all instruments.
     Evaluate message between SICS and Gumtree.
-    Provide system test framework that includes Gumtree, SICS and Histogram server.
 
-## Scripting
+## Electronic Journal
 	
+    Provide generic electronic journal framework.
+    Implement electronic journal for 1 instrument.
 
-    Enrich auto GUI scripting viewer. √
-    Support large dataset in Python scripting feature. 
-    Allow Python debugging in Gumtree client.
-
-## Bilby
+## Python
 	
-
-    Multi-sample workflow.
-
-## Pelican
-	
-
-    Improve the instrument configuration page.√
-
-## Kookaburra
-	
-
-    Multi-sample workflow.
-
-## Taipan
-	
-
-    Static window for live data support.
-    Put nickel alignment in a single page.
+    Review and update Python interface of SICS module.
+    Update fitting interface.
+    Update data access interface.
 
 ## Future Plan
 	
