@@ -24,7 +24,7 @@ This document lays out the development priorities and plans for the Gumtree soft
     
 ## Real-time Plot
 
-    ▲ Add automatic logging feature.
+    Add automatic logging feature.
     Add drag-n-drop SICS component feature.
 
 ## Time Estimation
@@ -41,7 +41,7 @@ This document lays out the development priorities and plans for the Gumtree soft
 ## Electronic Journal
 	
     ▲ Provide generic electronic journal framework.
-    ▲ Implement electronic journal for 1 instrument.
+    Implement electronic journal for 1 instrument.
 
 ## Python
 	
@@ -49,6 +49,10 @@ This document lays out the development priorities and plans for the Gumtree soft
     Update fitting interface.
     Update data access interface.
     ▼ Enable debugging in Gumtree.
+
+## Documentation
+
+    ▲ Migrate Gumtree documents to other content management server
 
 ## Future Plan
 	
