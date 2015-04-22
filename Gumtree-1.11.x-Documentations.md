@@ -19,33 +19,35 @@ This document lays out the development priorities and plans for the Gumtree soft
 
 ## Gumtree Server
 	
-    Publish Gumtree client status to instrument status webpage.
-    Automatically publish sample environment status.
+    ▲ Display buffer queue information in the status page.
+    ▼ Access instrument control log from server.
+    
 
 ## Time Estimation
 	
-    Provide time estimation for TCL scripts.
-    Dynamically adapt the time estimation. 
+    ▲ Provide time estimation for TCL scripts.
+    ▼ Dynamically adapt the time estimation. 
     Publish time estimation on status servers of all instruments.
 
 ## SICS Proxy
 	
-    Evaluate message between SICS and Gumtree.
+    ▲ Reload Hipadaba model when reconnecting to SICS.
+    ▼ Evaluate message between SICS and Gumtree.
 
 ## Electronic Journal
 	
-    Provide generic electronic journal framework.
-    Implement electronic journal for 1 instrument.
+    ▲ Provide generic electronic journal framework.
+    ▲ Implement electronic journal for 1 instrument.
 
 ## Python
 	
-    Review and update Python interface of SICS module.
+    ▲ Review and update Python interface of SICS module.
     Update fitting interface.
     Update data access interface.
+    ▼ Enable debugging in Gumtree.
 
 ## Future Plan
 	
-
     Instrument model feature. 
     White paper for Gumtree 2.0.
 
