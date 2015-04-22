@@ -22,12 +22,16 @@ This document lays out the development priorities and plans for the Gumtree soft
     ▲ Display buffer queue information in the status page.
     ▼ Access instrument control log from server.
     
+## Real-time Plot
+
+    ▲ Add automatic logging feature.
+    Add drag-n-drop SICS component feature.
 
 ## Time Estimation
 	
     ▲ Provide time estimation for TCL scripts.
-    ▼ Dynamically adapt the time estimation. 
     Publish time estimation on status servers of all instruments.
+    ▼ Dynamically adapt the time estimation. 
 
 ## SICS Proxy
 	
