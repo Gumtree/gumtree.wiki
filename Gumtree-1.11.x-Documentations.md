@@ -44,17 +44,19 @@ This document lays out the development priorities and plans for the Gumtree soft
 
     ▲ Provide generic MSW framework.
     ▲ Implement and deploy Quokka MSW.
+    Implement and deploy Kookaburra MSW.
+    Implement and deploy Bilby MSW.
 
 ## Electronic Journal
 	
     ▲ Provide generic electronic journal framework.
-    ▲ Implement electronic journal for Quokka.
+    ▲ Implement electronic journal for Quokka. V1.11.1
 
 ## Python
 	
+    ▲ Build a Gumtree workbench that support Python debugging.
     Review and update Python interface of SICS module.
     Update fitting interface.
-    ▼ Enable debugging in Gumtree.
 
 ## Documentation
 
