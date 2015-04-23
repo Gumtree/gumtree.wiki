@@ -20,34 +20,40 @@ This document lays out the development priorities and plans for the Gumtree soft
 ## Gumtree Server
 	
     ▲ Display buffer queue information in the status page.
+    ▲ Plan and try solutions for communications between Gumtree server and Client.
     ▼ Access instrument control log from server.
     
 ## Real-time Plot
 
     Add automatic logging feature.
-    Add drag-n-drop SICS component feature.
+    ▼ Add drag-n-drop SICS component feature.
 
 ## Time Estimation
 	
-    ▲ Provide time estimation for TCL scripts.
+    Provide time estimation for TCL scripts.
     Publish time estimation on status servers of all instruments.
     ▼ Dynamically adapt the time estimation. 
 
 ## SICS Proxy
 	
-    ▲ Reload Hipadaba model when reconnecting to SICS.
-    ▼ Evaluate message between SICS and Gumtree.
+    ▼ Reload Hipadaba model when reconnecting to SICS.
+    ▼ Provide system test framework that includes Gumtree, SICS and Histogram server.
+    ▼ Develop a standard for the communication between Gumtree and SICS.
+
+## Multi-Sample Workflow
+
+    ▲ Provide generic MSW framework.
+    ▲ Implement and deploy Quokka MSW.
 
 ## Electronic Journal
 	
     ▲ Provide generic electronic journal framework.
-    Implement electronic journal for 1 instrument.
+    ▲ Implement electronic journal for Quokka.
 
 ## Python
 	
-    ▲ Review and update Python interface of SICS module.
+    Review and update Python interface of SICS module.
     Update fitting interface.
-    Update data access interface.
     ▼ Enable debugging in Gumtree.
 
 ## Documentation
