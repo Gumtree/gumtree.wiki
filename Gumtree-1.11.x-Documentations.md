@@ -43,14 +43,14 @@ This document lays out the development priorities and plans for the Gumtree soft
 ## Multi-Sample Workflow
 
     ▲ Provide generic MSW framework.
-    ▲ Implement and deploy Quokka MSW.
+    ▲ Implement and deploy Quokka MSW. V1.11.1
     Implement and deploy Kookaburra MSW.
     Implement and deploy Bilby MSW.
 
-## Electronic Journal
+## Electronic Notebook
 	
-    ▲ Provide generic electronic journal framework.
-    ▲ Implement electronic journal for Quokka. V1.11.1
+    ▲ Provide generic electronic notebook framework.
+    ▲ Implement electronic notebook for Quokka. V1.11.1
 
 ## Python
 	
