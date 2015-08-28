@@ -16,6 +16,7 @@ To be discussed.
 ## Process event data with Gumtree Python scripts
 
     ▲ Make reduction script for Pelican.
+    ▼ Run real-time scripts in server side.
 
 ## Real-time Plot
 
