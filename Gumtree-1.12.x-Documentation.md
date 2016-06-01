@@ -48,4 +48,14 @@ To be discussed.
     Instrument model feature. 
     White paper for Gumtree 2.0.
 
- 
+# Release Schedule
+
+| Phase | Start | End | Duration | Release | 
+|---|---|---|---|---|---|
+| Planning | 07/12/2015 | 11/12/2015 | 1w | |
+| Iteration 0 | 14/12/2015 | 22/01/2016 | 5w | 1.12.0 |
+| Iteration 1 | 25/01/2016 | 26/02/2016 | 5w | 1.12.1 |
+| Iteration 2 | 29/02/2016 | 01/04/2016 | 5w | 1.12.2 |
+| Iteration 3 | 04/04/2016 | 29/04/2016 | 4w | 1.12.3 |
+| Iteration 4 | 02/05/2016 | 27/05/2016 | 4w | 1.12.4 |
+| Endgame | 30/05/2016 | 17/05/2016 | 3w | 1.12.5 |  
