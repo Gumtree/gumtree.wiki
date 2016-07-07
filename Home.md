@@ -4,8 +4,7 @@ Gumtree is a scientific software suite for performing beamline experiments.
 
 ## Download
 
-* [Stable Release (v1.7.5)](http://gumtree.codehaus.org/downloads#Downloads-stable)
-* [Beta Release (v1.8.4)](http://gumtree.codehaus.org/downloads#Downloads-beta)
+* [Stable Release (v1.12.5)](https://bintray.com/ansto/Gumtree/GumtreeWorkbench-1.12)
 
 ## Documentation
 * [[Developer Guide]]
