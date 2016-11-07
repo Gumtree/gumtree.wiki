@@ -5,13 +5,27 @@ This document lays out the development priorities and plans for the Gumtree soft
 
 # Release Schedule
 
-To be discussed.
+# Release Schedule
+
+| Phase | Start | End | Duration | Release | 
+|---|---|---|---|---|---|
+| Planning | 07/11/2016 | 11/11/2016 | 1w | |
+| Iteration 0 | 14/11/2016 | 09/12/2016 | 4w | 1.13.0 |
+| Iteration 1 | 12/12/2016 | 03/02/2016 | 8w | 1.13.1 |
+| Iteration 2 | 06/02/2016 | 03/03/2017 | 4w | 1.13.2 |
+| Iteration 3 | 06/03/2017 | 31/03/2017 | 4w | 1.13.3 |
+| Iteration 4 | 03/04/2017 | 05/05/2017 | 5w | 1.13.4 |
+| Endgame | 08/05/2017 | 26/05/2017 | 3w | 1.13.5 | 
+
 
 # Plan Items
 
 ## Gumtree Server
 	
     ▲ Create a data catalog page for the current proposal of each instrument.
+    ▲ Provide Gumtree server authentication service. 
+    ▲ Make a Homepage for users, which has shortcut to all services provided by Gumtree.
+    ▲ Improve Notebook service according to user's feedback.
     
 ## Process event data with Gumtree Python scripts
 
@@ -39,14 +53,3 @@ To be discussed.
     Instrument model feature. 
     White paper for Gumtree 2.0.
 
-# Release Schedule
-
-| Phase | Start | End | Duration | Release | 
-|---|---|---|---|---|---|
-| Planning | 27/06/2016 | 01/07/2016 | 1w | |
-| Iteration 0 | 04/07/2016 | 29/07/2016 | 4w | 1.13.0 |
-| Iteration 1 | 01/08/2016 | 26/08/2016 | 4w | 1.13.1 |
-| Iteration 2 | 29/08/2016 | 23/09/2016 | 4w | 1.13.2 |
-| Iteration 3 | 26/09/2016 | 21/10/2016 | 4w | 1.13.3 |
-| Iteration 4 | 24/10/2016 | 25/11/2016 | 5w | 1.13.4 |
-| Endgame | 28/11/2016 | 16/12/2016 | 3w | 1.13.5 | 
