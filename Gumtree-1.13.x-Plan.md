@@ -26,19 +26,19 @@ This document lays out the development priorities and plans for the Gumtree soft
     ▲ Provide Gumtree server authentication service. 
     ▲ Make a Homepage for users, which has shortcut to all services provided by Gumtree.
     ▲ Improve Notebook service according to user's feedback.
+    ▼ Allow Gumtree client to run script in Gumtree server.
     
-## Process event data with Gumtree Python scripts
+## Python Scripting in Workbench
 
-    ▼ Run real-time scripts in server side.
+    ▲ Validate Python code for Workflow configuration or data collection scripts.
 
 ## Real-time Plot
 
-    ▼ Add automatic logging feature.
-    ▼ Add drag-n-drop SICS component feature.
+    ▼ Add realtime logging support.
 
 ## Time Estimation
 	
-    ▲ Provide time estimation for TCL scripts.
+    ▼ Provide time estimation for TCL scripts.
 
 ## SICS Proxy
 	
@@ -46,10 +46,16 @@ This document lays out the development priorities and plans for the Gumtree soft
     
 ## Data Treatment
 	
-    ▲ Add Apache Commons Mathematics lib to Gumtree.
+    ▼ Add Apache Commons Mathematics lib to Gumtree.
+    ▼ Adopt lazy-loading interface for CDMA.
+
+## Instrument Specifics
+	
+    ▲ Provide Emu calibration scripts.
+    ▲ Improve Be Filter workbench features and layout.
 
 ## Future Plan
 	
-    Instrument model feature. 
+    Allow Python debugging in Gumtree workbench. 
     White paper for Gumtree 2.0.
 
