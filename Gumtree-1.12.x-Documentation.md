@@ -11,37 +11,38 @@ To be discussed.
 
 ## Gumtree Server
 	
-    ▲ Implement communications between Gumtree server and Client.
+    ▲ Implement communications between Gumtree server and Client. ✔ 
     
 ## Process event data with Gumtree Python scripts
 
-    ▲ Make reduction script for Pelican.
-    ▼ Run real-time scripts in server side.
+    ▲ Make reduction script for Pelican. 
+    ▼ Run real-time scripts in server side. ✔ 
 
 ## Real-time Plot
 
-    ▼ Add automatic logging feature.
-    ▼ Add drag-n-drop SICS component feature.
+    ▼ Add automatic logging feature. ✔ 
+    ▼ Add drag-n-drop SICS component feature. ✔ 
 
 ## Time Estimation
 	
-    Provide time estimation for TCL scripts.
-    Publish time estimation on status servers of all instruments.
-    ▼ Dynamically adapt the time estimation. 
+    Provide time estimation for TCL scripts. 
+    Publish time estimation on status servers of all instruments. 
+    ▼ Dynamically adapt the time estimation. ✔ 
 
 ## SICS Proxy
 	
-    ▼ Reload Hipadaba model when reconnecting to SICS.
+    ▼ Reload Hipadaba model when reconnecting to SICS. x
     
 ## Multi-Sample Workflow
 
-    Implement and deploy Kookaburra MSW.
+    Provide Workflow script for Bilby. ✔ 
+    Implement and deploy Kookaburra MSW. 
 
 ## Python
 	
-    ▲ Build a Gumtree workbench that support Python debugging.
-    Review and update Python interface of SICS module.
-    Update fitting interface.
+    ▲ Build a Gumtree workbench that support Python debugging. 
+    Review and update Python interface of SICS module. ✔ 
+    Update fitting interface. ✔ 
 
 ## Future Plan
 	
