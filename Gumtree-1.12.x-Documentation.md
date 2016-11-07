@@ -11,16 +11,19 @@ To be discussed.
 
 ## Gumtree Server
 	
-    ▲ Implement communications between Gumtree server and Client. ✔ 
+    ▲ Implement communications between Gumtree server and Client. ✔ 1.12.1
+    ▲ Provide E-logbook service for Quokka. ✔ 1.12.3
     
 ## Process event data with Gumtree Python scripts
 
     ▲ Make reduction script for Pelican. 
-    ▼ Run real-time scripts in server side. ✔ 
+    ▼ Run real-time scripts in server side. ✔ 1.12.2
+    ▼ Provide online data reduction for Kowari, Echidna and Taipan. ✔ 1.12.4
+
 
 ## Real-time Plot
 
-    ▼ Add automatic logging feature. ✔ 
+    ▼ Add automatic logging feature. 
     ▼ Add drag-n-drop SICS component feature. ✔ 
 
 ## Time Estimation
@@ -32,24 +35,27 @@ To be discussed.
 ## SICS Proxy
 	
     ▼ Reload Hipadaba model when reconnecting to SICS. x
+    ▼ Automatically re-launch Gumtree server when Sics is restarted. ✔ 1.12.5
     
 ## Multi-Sample Workflow
 
-    Provide Workflow script for Bilby. ✔ 
+    Provide Workflow script for Bilby. ✔ 1.12.4
     Implement and deploy Kookaburra MSW. 
 
 ## Python
 	
     ▲ Build a Gumtree workbench that support Python debugging. 
+    ▲ Provide data treatment scripts for Be Filter. ✔ 
     Review and update Python interface of SICS module. ✔ 
-    Update fitting interface. ✔ 
+    Update fitting interface. ✔ 1.12.2
+
 
 ## Future Plan
 	
     Instrument model feature. 
     White paper for Gumtree 2.0.
 
-# Release Schedule
+# Release Table
 
 | Phase | Start | End | Duration | Release | 
 |---|---|---|---|---|---|
@@ -60,3 +66,4 @@ To be discussed.
 | Iteration 3 | 04/04/2016 | 19/05/2016 | 6w | 1.12.3 |
 | Iteration 4 | 20/05/2016 | 30/06/2016 | 6w | 1.12.4 |
 | Endgame | 04/07/2016 | 22/07/2016 | 3w | 1.12.5 |  
+| Service Pack 1 | | 04/11/2016 |  | 1.12.6 | 
