@@ -16,7 +16,7 @@ To be discussed.
     
 ## Process event data with Gumtree Python scripts
 
-    ▲ Make reduction script for Pelican. 
+    ▲ Make reduction script for Pelican. **X**
     ▼ Run real-time scripts in server side. ✔ 1.12.2
     ▼ Provide online data reduction for Kowari, Echidna and Taipan. ✔ 1.12.4
 
@@ -34,7 +34,7 @@ To be discussed.
 
 ## SICS Proxy
 	
-    ▼ Reload Hipadaba model when reconnecting to SICS. x
+    ▼ Reload Hipadaba model when reconnecting to SICS. **X**
     ▼ Automatically re-launch Gumtree server when Sics is restarted. ✔ 1.12.5
     
 ## Multi-Sample Workflow
