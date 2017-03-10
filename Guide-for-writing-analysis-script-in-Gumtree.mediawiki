@@ -12,7 +12,7 @@
 
 
 </div>
-= <span id="title-text"> Gumtree : Guide for writing analysis script in Gumtree </span> =
+= <span id="title-text"> Guide for writing analysis script in Gumtree </span> =
 
 
 </div>
