@@ -67,7 +67,7 @@ Here is a summary of high level components in the Gumtree Framework and Bragg Ex
 | **Bilby** |Support for Gumtree on [2nd small-angle neutron scattering](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/bilby-small) |
 | **Dingo** |Support for Gumtree on [neutron radiography/imaging/tomography](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/dingo) |
 | **Emu** |Support for Gumtree on [high-resolution backscattering spectrometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/emu-high) |
-| **Spatz** |Support for Gumtree on [neutron reflectometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/spatz) |
+| **Spatz** |Support for Gumtree on [2nd neutron reflectometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/spatz) |
 | **Koala** |Support for Gumtree on [Laue diffractometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/koala-laue) |
 
 ## Architectural Styles
