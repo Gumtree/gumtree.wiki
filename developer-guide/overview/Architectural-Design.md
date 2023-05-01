@@ -14,7 +14,7 @@ The desktop version of Gumtree is built on the [Eclipse Rich Client Platform](ht
   <tr><td><b>Java Virtual Machine</b></td></tr>
 </table>
 
-On the server side, Gumtree uses [Jetty](http://www.eclipse.org/jetty/) web server to serve HTTP requests.  It combines with [Restlet](http://www.restlet.org/) for [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) style web service support and [Vaadin](https://vaadin.com/home) for creating [Rich Internet Applications](http://en.wikipedia.org/wiki/Rich_Internet_application) (RIA).
+On the server side, Gumtree uses [Jetty](http://www.eclipse.org/jetty/) web server to serve HTTP requests.  It combines with [Restlet](https://restlet.talend.com/) for [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) style web service support and [Vaadin](https://vaadin.com/home) for creating [Rich Internet Applications](http://en.wikipedia.org/wiki/Rich_Internet_application) (RIA).
 
 <table border="0" cellborder="1" cellspacing="0">
   <tr><td><b>Restlet Service</b></td><td><b>Vaadin RIA</b></td></tr>
