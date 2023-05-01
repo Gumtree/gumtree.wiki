@@ -56,17 +56,19 @@ Here is a summary of high level components in the Gumtree Framework and Bragg Ex
 | Component | Notes |
 | --------- | ----- |
 | **NBI** | Common Gumtree application library for all Bragg Institute instruments |
-| **Echidna** |Support for Gumtree on [high-resolution powder diffractometer](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/echidna) |
-| **Wombat** | Support for Gumtree on [high-intensity powder diffractometer](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/wombat) |
-| **Kowari** |Support for Gumtree on [strain scanner](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kowari) |
-| **Quokka** |Support for Gumtree on [small-angle neutron scattering](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/quokka) |
-| **Platypus** |Support for Gumtree on [neutron reflectometer](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/platypus) |
-| **Pelican** |Support for Gumtree on [time-of-flight sepectormeter](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/pelican) |
-| **Taipan** |Support for Gumtree on [thermal 3-axis spectrometer](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/taipan) |
-| **Kookaburra** |Support for Gumtree on [ultra small-angle neutron scattering](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/kookaburra) |
-| **Bilby** |Support for Gumtree on [2nd small-angle neutron scattering](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/bilby_-_2nd_small-angle_neutron_scattering_instrument) |
-| **Dingo** |Support for Gumtree on [neutron radiography/imaging/tomography](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/dingo) |
-| **Emu** |Support for Gumtree on [high-resolution backscattering spectrometer](http://www.ansto.gov.au/research/bragg_institute/facilities/instruments/emu_-_high-resolution_backscattering_spectrometer) |
+| **Echidna** |Support for Gumtree on [high-resolution powder diffractometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/echidna-high) |
+| **Wombat** | Support for Gumtree on [high-intensity powder diffractometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/wombat-high) |
+| **Kowari** |Support for Gumtree on [strain scanner](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/kowari) |
+| **Quokka** |Support for Gumtree on [small-angle neutron scattering](https://www.ansto.gov.au/facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/quokka-small) |
+| **Platypus** |Support for Gumtree on [neutron reflectometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/platypus) |
+| **Pelican** |Support for Gumtree on [time-of-flight sepectormeter](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/pelican-time) |
+| **Taipan** |Support for Gumtree on [thermal 3-axis spectrometer](https://www.ansto.gov.au/facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/taipan-thermal) |
+| **Kookaburra** |Support for Gumtree on [ultra small-angle neutron scattering](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/kookaburra) |
+| **Bilby** |Support for Gumtree on [2nd small-angle neutron scattering](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/bilby-small) |
+| **Dingo** |Support for Gumtree on [neutron radiography/imaging/tomography](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/dingo) |
+| **Emu** |Support for Gumtree on [high-resolution backscattering spectrometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/emu-high) |
+| **Spatz** |Support for Gumtree on [neutron reflectometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/spatz) |
+| **Koala** |Support for Gumtree on [Laue diffractometer](https://www.ansto.gov.au/our-facilities/australian-centre-for-neutron-scattering/neutron-scattering-instruments/koala-laue) |
 
 ## Architectural Styles
 
