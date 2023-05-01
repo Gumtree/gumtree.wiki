@@ -38,6 +38,8 @@ In depth coverage of the Gumtree application framework
 * [[Gumtree Extensions]]
 * [[Gumtree Server]]
 * [[Gumtree Workbench]]
+* [[Gumtree E-Notebook Service]]
+* [[Gumtree Catalogue Service]]
 
 ### Part IV - Bragg Extensions
 Details on supported Bragg Institute instruments
