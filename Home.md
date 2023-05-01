@@ -1,10 +1,10 @@
-Gumtree is a scientific software suite for performing beamline experiments.
+Gumtree is a scientific software suite for performing neutron scattering experiments.
 
 [[images/GumtreeCoverFlow.png]]
 
 ## Download
 
-* [Stable Release (v1.12.5)](https://bintray.com/ansto/Gumtree/GumtreeWorkbench-1.12)
+* [Stable Release (v1.13)](https://github.com/Gumtree/gumtree/releases)
 
 ## Documentation
 * [[Developer Guide]]
