@@ -6,7 +6,7 @@ This document lays out the development priorities and plans for the Gumtree soft
 # Release Schedule
 
 | Phase | Start | End | Release | 
-|---|---|---|---|---|
+|---|---|---|---|
 | Planning | May 2025 | Jun 2025 | |
 | Iteration 0 | Jun 2025 | Nov 2025 | 1.14.0 |
 | Iteration 1 | Dec 2025 | May 2026 | 1.14.1 |
