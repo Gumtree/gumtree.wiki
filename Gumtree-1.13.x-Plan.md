@@ -6,7 +6,7 @@ This document lays out the development priorities and plans for the Gumtree soft
 # Release Schedule
 
 | Phase | Start | End | Duration | Release | 
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Planning | 07/11/2016 | 11/11/2016 | 1w | |
 | Iteration 0 | 14/11/2016 | 09/12/2016 | 4w | 1.13.0 |
 | Iteration 1 | 12/12/2016 | 03/02/2016 | 8w | 1.13.1 |
