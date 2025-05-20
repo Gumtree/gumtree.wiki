@@ -17,50 +17,24 @@ This document lays out the development priorities and plans for the Gumtree soft
 
 # Plan Items
 
-## Koala Instrument Control Workbench
-
-    ▲ Add Gumtree workbench for Koala 2.0.
-    ▲ Enable all services on the Gumtree server for Koala instrument.
-
 ## Gumtree Server
 	
-    ▲ Create a data catalog page for the current proposal of each instrument.
-    ▲ Provide Gumtree server authentication service. 
-    ▲ Make a Homepage for users, which has shortcut to all services provided by Gumtree.
-    ▲ Improve Notebook service according to user's feedback.
-    ▲ Allow Gumtree client to run script in Gumtree server.
-    ▲ Add Python support on Gumtree server.
+    ▲ Add AI Llama support on Gumtree server.
 
 ## Python Scripting in Workbench
 
-    ▲ Validate Python code for Workflow configuration or data collection scripts.
-
-## Real-time Plot
-
-    ▼ Add realtime logging support.
-
-## Time Estimation
-	
-    ▼ Provide time estimation for TCL scripts.
+    ▲ Allow user to run CPython script on Gumtree.
 
 ## SICS Proxy
 	
-    ▼ Put SICS run queue in the server side.
-    ▲ Use ZeroMQ library for communication with SICS.
-    ▲ Convert Python script for SICS control to use new communication lib.
+    ▲ Apply new ZeroMQ based proxy on all instrument.
     
-## Data Treatment
+## Instrument Specific
 	
-    ▼ Add Apache Commons Mathematics lib to Gumtree.
-    ▼ Adopt lazy-loading interface for CDMA.
-
-## Instrument Specifics
-	
-    ▲ Provide Emu calibration scripts.
-    ▲ Improve Be Filter workbench features and layout.
+    ▲ Improve Kookaburra workflow GUI.
 
 ## Future Plan
-	
+
     Allow Python debugging in Gumtree workbench. 
     White paper for Gumtree 2.0.
 
