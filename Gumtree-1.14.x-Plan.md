@@ -17,6 +17,18 @@ This document lays out the development priorities and plans for the Gumtree soft
 
 # Plan Items
 
+## Developer environment
+
+    ▲ Upgrade Java runtime version to a more recent one.
+    ▲ Upgrade OSGI dependencies.
+    ▲ Upgrade Eclipse IDE.
+    ▲ Evaluate AI support in Eclipse IDE and compare it with other platform such as VS Code.
+    ▲ Generate Javadoc and inline comments with AI agent.
+
+## Jenkins Build System
+
+    ▲ Upgrade Java and OSGI target platform.
+
 ## Gumtree Server
 	
     ▲ Add AI Llama support on Gumtree server.
