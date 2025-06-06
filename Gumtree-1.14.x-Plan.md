@@ -32,6 +32,7 @@ This document lays out the development priorities and plans for the Gumtree soft
 ## Gumtree Server
 	
     ▲ Add AI Llama support on Gumtree server.
+    ▲ Make the new product for user to seek trouble shooting guide.
 
 ## Python Scripting in Workbench
 
